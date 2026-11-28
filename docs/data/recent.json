@@ -2,6 +2,85 @@
   "items": [
     {
       "person": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "date": "2026-11-28",
+      "first_seen": "2026-11-28T23:39:31.283168+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison发现2026年下半年的新模型写代码画图已经很好用，比如让Gemini 4 Neon写一张1970年代风格的SVG海报，几轮修改后就很像样。关键好处是图是代码定义的，文字、元素都能直接改，不像图像模型那样只能整张重来。如果你常需要做图表、示意图或海报，这篇会改变你选工具的思路。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清楚了用大模型写代码来生成海报、图表、游戏素材为什么比专门的图像模型更好改，有具体实例，直接影响日常怎么用AI做设计。"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "偏工具实操，与锚点母题关联不强。"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-charts-pie 0.1a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "date": "2026-11-28",
+      "first_seen": "2026-11-28T23:39:31.283497+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的datasette小插件的首个预发布版本，与AI无关。"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无关。"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "link": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "date": "2026-11-28",
+      "first_seen": "2026-11-28T23:39:32.151359+00:00",
+      "source_type": "blog",
+      "summary": "这期AI新闻简报把重点放在编程训练数据这门生意上，有好几家成立一年左右的公司，每年从前沿模型公司手里拿到约一亿美元的数据合同。配套播客请来G2i的CEO，讲工程师怎么设计任务、选起始数据、写验证器给结果打分，以及模型公司什么时候愿意多花钱买对手买不到的数据。想知道模型是怎么被训练出编程能力的，可以点开听听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AINews日报，主打编程训练数据市场的行业叙事，偏宏观，实操价值有限。"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
       "title": "datasette-charts 0.4a0",
       "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
       "date": "2026-11-27",
@@ -26,7 +105,7 @@
         "eval": "low"
       },
       "is_company": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -54,7 +133,7 @@
         "eval": "medium"
       },
       "is_company": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Andrew Huberman",
@@ -77,7 +156,7 @@
         "eval": "low"
       },
       "is_company": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -235,8 +314,7 @@
         "eval": "high"
       },
       "is_company": true,
-      "is_new": false,
-      "image": "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg"
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -259,8 +337,7 @@
         "eval": "low"
       },
       "is_company": false,
-      "is_new": false,
-      "image": "https://img.youtube.com/vi/9RKrSF9d2SE/maxresdefault.jpg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -334,8 +411,7 @@
         "eval": "medium"
       },
       "is_company": true,
-      "is_new": false,
-      "image": "https://claude.dev/blog/the-work-after-you-open-a-pr/og.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -599,34 +675,6 @@
       ],
       "tiers": {
         "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Riemann Hypothesis proved...twice independently",
-      "link": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
-      "date": "2026-11-21",
-      "first_seen": "2026-11-21T23:13:49.007530+00:00",
-      "source_type": "blog",
-      "summary": "这期AI新闻日报的头条是，Anthropic的一位研究员宣布用Claude写出了黎曼猜想的证明，同一天另一位数学家也放出了自己花十二年写的人工证明。前者附带巨大的机器可验证代码，大概率正确却没有人能读完，后者好懂却可能有错。这个对比挺值得想一想，不过结论还要等数年验证。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI新闻日报，头条是Claude辅助的黎曼猜想证明声明，偏宏观新闻，难度较高。"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "AI写出的证明可能正确却无人读得懂，对应认知系统不能外包的母题，二手转述。"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
         "anchor": "medium",
         "eval": "low"
       },

@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "date": "2026-11-28",
+      "first_seen": "2026-11-28T23:39:31.283168+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison发现2026年下半年的新模型写代码画图已经很好用，比如让Gemini 4 Neon写一张1970年代风格的SVG海报，几轮修改后就很像样。关键好处是图是代码定义的，文字、元素都能直接改，不像图像模型那样只能整张重来。如果你常需要做图表、示意图或海报，这篇会改变你选工具的思路。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清楚了用大模型写代码来生成海报、图表、游戏素材为什么比专门的图像模型更好改，有具体实例，直接影响日常怎么用AI做设计。"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Dan Koe",
       "title": "The deep work routine that changed my life",
       "link": "https://letters.thedankoe.com/p/the-deep-work-routine-that-changed-651",
@@ -15,7 +32,7 @@
           "reason": "谈深度专注与每天留一小时给自己，沾慢与清净的边，但带强烈个人品牌与成功学色彩"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -37,7 +54,7 @@
           "reason": "详述迁移中如何验证正确性：测试被改弱、覆盖不全，改用线上流量对比做验证，直接对应agent时代怎么测"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
