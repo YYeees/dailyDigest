@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具",
+      "language": "Python",
+      "difficulty": "beginner",
+      "worth_tier": "high",
+      "recommend_reason": "面向长视频自动找亮点剪短视频的桌面/Web/CLI三合一工具，用字幕或多模态视觉分析给片段打分选出“高光”，支持云端(Qwen/OpenAI/Gemini等)或本地(Ollama/LM Studio)模型，剪辑渲染留在本地、只有分析样本上云。功能齐全、多平台发布，是“AI辅助内容创作”类应用里可直接上手用的代表。",
+      "first_seen_date": "2026-09-28",
+      "stars_total": 18803,
+      "stars_period": 5298,
+      "last_snapshot_date": "2026-11-30"
+    },
+    {
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
@@ -9,9 +22,22 @@
       "worth_tier": "high",
       "recommend_reason": "让agent跨Reddit、X、YouTube、HN、Polymarket检索某话题并按互动/真金白银信号综合排序的skill，代码、测试、CI齐全，多宿主打包。是'给agent补充最新社区上下文'的代表性实现。",
       "first_seen_date": "2026-11-16",
-      "stars_total": 72838,
-      "stars_period": 4731,
-      "last_snapshot_date": "2026-11-23"
+      "stars_total": 77607,
+      "stars_period": 4898,
+      "last_snapshot_date": "2026-11-30"
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 Train a 64M-parameter LLM from scratch in just 2h!",
+      "language": "Python",
+      "difficulty": "beginner",
+      "worth_tier": "high",
+      "recommend_reason": "MiniMind让用户能用单张GPU、约3美元成本、2小时内从零训练一个6400万参数的语言模型，完整覆盖预训练、SFT、LoRA、蒸馏、DPO/PPO/GRPO强化学习等全流程，架构对齐Qwen3（RoPE+SwiGLU+预归一化）。项目坦诚讨论了小模型的能力局限和RL奖励稀疏问题，教学意图明确、文档详尽，是理解LLM训练全链路最好的平民化入门项目之一，非常适合AI实践学习者上手。",
+      "first_seen_date": "2026-09-07",
+      "stars_total": 73100,
+      "stars_period": 4471,
+      "last_snapshot_date": "2026-11-30"
     },
     {
       "full_name": "anthropics/skills",
@@ -22,9 +48,9 @@
       "worth_tier": "high",
       "recommend_reason": "Anthropic官方维护的Agent Skills参考库，用Markdown+YAML就能定义Claude可动态加载的技能，门槛很低。包含48+个覆盖创意、文档处理、企业工作流的示例，部分（如docx/pdf处理）附带可读源码。是理解Claude技能扩展机制、学习如何给AI助手写可复用指令模块的权威一手资料，不是玩具项目。",
       "first_seen_date": "2026-08-15",
-      "stars_total": 199068,
-      "stars_period": 3864,
-      "last_snapshot_date": "2026-11-23"
+      "stars_total": 202404,
+      "stars_period": 3478,
+      "last_snapshot_date": "2026-11-30"
     },
     {
       "full_name": "milind-soni/OpenMausBot",
@@ -35,48 +61,22 @@
       "worth_tier": "high",
       "recommend_reason": "把本机 Claude、Codex 和 Grok 组织成聊天联系人式的代理团队，提供操作批准、共享频道和可导入团队配置。README 给出桌面安装、已有登录复用及可选云电脑的清楚路径，适合尝试多代理协作；不同系统的电脑控制能力仍有差异，云电脑和应用连接也依赖第三方服务。",
       "first_seen_date": "2026-11-02",
-      "stars_total": 26890,
-      "stars_period": 3728,
-      "last_snapshot_date": "2026-11-23"
+      "stars_total": 29122,
+      "stars_period": 2355,
+      "last_snapshot_date": "2026-11-30"
     },
     {
-      "full_name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "difficulty": "intermediate",
-      "worth_tier": "high",
-      "recommend_reason": "阿里内部实战打磨出的AI代码审查CLI，用「确定性工程层+Agent层」的混合架构：文件筛选、规则匹配走可控的模板引擎,动态决策交给LLM agent，兼顾稳定性和深度。README给出了50个仓库、200个PR、80+资深工程师参与的benchmark，对比通用agent精度更高、token消耗只有约1/9，不是自吹自擂的demo。适合想学习「如何用deterministic pipeline约束LLM agent」这类工程化AI工具设计思路的人。",
-      "first_seen_date": "2026-09-21",
-      "stars_total": 55448,
-      "stars_period": 3700,
-      "last_snapshot_date": "2026-11-23"
-    },
-    {
-      "full_name": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "full_name": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
       "difficulty": "intermediate",
       "worth_tier": "high",
-      "recommend_reason": "AG-UI是连接AI Agent与前端应用的开放事件流协议，1.0规范已冻结，有TS/Python/.NET SDK、Dojo演示和脚手架CLI。解决的是不同Agent框架对接前端时重复造轮子的问题，是理解Agent应用前后端交互的代表性样本。需要一定前端/Agent开发背景，但文档和quick-start清晰。",
-      "first_seen_date": "2026-11-23",
-      "stars_total": 21226,
-      "stars_period": 3620,
-      "last_snapshot_date": "2026-11-23"
-    },
-    {
-      "full_name": "GoogleChrome/modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "language": "TypeScript",
-      "difficulty": "intermediate",
-      "worth_tier": "high",
-      "recommend_reason": "Chrome团队维护的agent skills源码：TypeScript CLI加约250个Web特性、200个用例的指南库，并有eval工具校准内容，帮助编码agent避免过时写法。是'用evals打磨agent知识内容'的优秀实践。",
-      "first_seen_date": "2026-11-16",
-      "stars_total": 10256,
-      "stars_period": 3575,
-      "last_snapshot_date": "2026-11-23"
+      "recommend_reason": "n8n出品的开源本地个人Agent，自带Linux沙箱和Chromium浏览器，跨Gmail/日历/Slack等执行任务，行动前需用户批准。架构上把策略检查、凭证保险库、支出上限放在服务端而非prompt里，并公开了评测套件和自报的安全数据，是学习Agent安全边界与权限设计的好样本。仍是research preview，基准为模拟环境自测。",
+      "first_seen_date": "2026-11-30",
+      "stars_total": 5302,
+      "stars_period": 2065,
+      "last_snapshot_date": "2026-11-30"
     }
   ]
 }
