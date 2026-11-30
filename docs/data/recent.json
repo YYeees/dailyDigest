@@ -2,6 +2,85 @@
   "items": [
     {
       "person": "Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "date": "2026-11-29",
+      "first_seen": "2026-11-30T00:09:39.993210+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison第二次上Lenny的播客，聊过去一年编码agent把软件工程改成了什么样。他的看法是只有敲代码这一项在消失，判断做什么、怎么权衡、怎么保证安全这些工程师的责任还在，正因为有这些功底他才用得快。文章附了带时间点的话题索引，可以直接挑感兴趣的段落听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Simon谈过去一年编码agent如何改变软件工程，面向工程师且好懂，附话题索引方便挑着看"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及护城河消失和人还要保留工程判断力，是本人一手看法，但以访谈形式呈现"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "sqlite-utils 4.2.2",
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "date": "2026-11-29",
+      "first_seen": "2026-11-30T00:09:39.993388+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新日志，与AI实操无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Dan Koe",
+      "title": "Bonus: The One-Person Business Starter Pack",
+      "link": "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter",
+      "date": "2026-11-29",
+      "first_seen": "2026-11-30T00:09:38.599587+00:00",
+      "source_type": "blog",
+      "summary": "Dan Koe趁黑色星期五发的一期附赠内容，主题是一人公司的入门资料包。目前只能看到一句促销性质的副标题，具体包含什么要点进去才知道。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "只有促销副标题，看不出与主干的连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "date": "2026-11-28",
@@ -13,11 +92,6 @@
           "track": "ai",
           "tier": "high",
           "reason": "讲清楚了用大模型写代码来生成海报、图表、游戏素材为什么比专门的图像模型更好改，有具体实例，直接影响日常怎么用AI做设计。"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "偏工具实操，与锚点母题关联不强。"
         }
       ],
       "tiers": {
@@ -26,36 +100,7 @@
         "eval": "low"
       },
       "is_company": false,
-      "is_new": true,
-      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-charts-pie 0.1a0",
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "date": "2026-11-28",
-      "first_seen": "2026-11-28T23:39:31.283497+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的datasette小插件的首个预发布版本，与AI无关。"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无关。"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -70,34 +115,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "AINews日报，主打编程训练数据市场的行业叙事，偏宏观，实操价值有限。"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-charts 0.4a0",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "date": "2026-11-27",
-      "first_seen": "2026-11-28T01:27:15.663096+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison更新了他的图表插件datasette-charts，并给它做了一个官网，有写插件的教程和图表样例库。这次改动的起因是他让Claude Opus 5.5随手写了个实验插件来试用接口，结果暴露出一堆不好用的地方。想看看怎么让AI帮你检验自己的设计，可以看看这个例子。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新，但提到让Claude Opus 5.5试用插件接口来发现设计问题"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
         }
       ],
       "tiers": {
@@ -285,6 +302,39 @@
       "is_new": false
     },
     {
+      "person": "Hugo Bowne-Anderson",
+      "title": "What Happens to the Org Chart When Agents Do the Work?",
+      "link": "https://hugobowne.substack.com/p/what-the-amish-can-teach-us-about",
+      "date": "2026-11-25",
+      "first_seen": "2026-11-30T00:09:41.581800+00:00",
+      "source_type": "blog",
+      "summary": "Hugo在一场分享里讲了同时指挥好几个agent是什么体验，他每天跟六到八个agent干活，到上午就累垮了，因为所有决定最后都要自己一个个做。他提的办法是先想清楚哪些事agent能自己检查，让它回来时带着证据，而不是人去盯过程。如果你也在被agent的产出追着跑，这篇能帮你想想该把关的点放在哪。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讲同时指挥多个agent的实际负担和组织方式，偏经验谈和观点，有可借鉴的做法但不是直接的操作指南"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "触及认知系统不能外包和人在agent时代的判断负荷，是作者一手经历，但主题偏组织管理"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "提到验证驱动开发和让agent自己出证据，沾测试实践在agent时代怎么变，但偏轻"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
       "person": "Anthropic",
       "title": "Migrating our Messages API to Rust",
       "link": "https://www.anthropic.com/research/migrating-api-to-rust",
@@ -315,8 +365,7 @@
         "eval": "high"
       },
       "is_company": true,
-      "is_new": false,
-      "image": "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg"
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -339,8 +388,7 @@
         "eval": "low"
       },
       "is_company": false,
-      "is_new": false,
-      "image": "https://img.youtube.com/vi/9RKrSF9d2SE/maxresdefault.jpg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -414,8 +462,7 @@
         "eval": "medium"
       },
       "is_company": true,
-      "is_new": false,
-      "image": "https://claude.dev/blog/the-work-after-you-open-a-pr/og.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -573,108 +620,6 @@
           "track": "anchor",
           "tier": "medium",
           "reason": "灵修老师谈活在当下，属于自我认识主题但是二手访谈"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Working with AI",
-      "link": "https://www.anthropic.com/research/working-with-ai",
-      "date": "2026-11-23",
-      "first_seen": "2026-11-24T03:58:06.448845+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic访谈了58家用Claude的公司，看AI到底怎么改变工作。结论是真正因AI裁员的很少，但招人变少了，而且最有价值的用法往往是重新组织工作方式，而不是单纯省钱。想知道企业里AI落地卡在哪，这篇可以看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Anthropic访谈企业客户的研究报告，宏观叙事偏多，对日常用法的直接帮助有限"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "How to design an agent harness",
-      "link": "https://www.youtube.com/shorts/LrJ4RYRQSpk",
-      "date": "2026-11-22",
-      "first_seen": "2026-11-22T23:36:00.261327+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg访谈Gamma的联合创始人，聊agent外壳以及围绕它的创业机会。Gamma今年把产品重做成一个创作型agent，做一份演示稿背后要调用大约二十个模型。偏访谈，适合想看产品怎么落地的人。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "按正文判断，偏观点或推广或需背景"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "沾边缘主题"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "OpenAI",
-      "title": "Perplexity and Intelligence",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
-      "date": "2026-11-22",
-      "first_seen": "2026-11-22T23:38:19.072037+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI讲困惑度这个指标怎么衡量模型进步，并提议开发者可以用它建立统一的评估方式。偏技术概念，有一定门槛，但和评估模型能力有关。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "按正文判断，偏观点或推广或需背景"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "讲怎么测/评估agent"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": true,
-      "is_new": false
-    },
-    {
-      "person": "Craig Mod",
-      "title": "[RODEN] A Jazz Walk Incoming",
-      "link": "https://craigmod.com/roden/120/",
-      "date": "2026-11-22",
-      "first_seen": "2026-11-24T03:57:56.070506+00:00",
-      "source_type": "blog",
-      "summary": "Craig Mod这期Roden通讯聊了他最近一个月的日常，昼夜颠倒地深夜工作，中午起来干活，配上简单的饮食和每天走路。字里行间有自己雇自己的自在，也顺带吐槽了一句世界正在疯狂加速。预告了接下来的爵士徒步，喜欢他这种慢节奏写法的可以随手读读。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "high",
-          "reason": "作者本人一手的生活与工作节奏记录，贴近质朴慢的构建者活法，但不直接讨论母题"
         }
       ],
       "tiers": {
