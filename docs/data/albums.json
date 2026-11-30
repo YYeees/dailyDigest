@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T23:40:11+00:00",
+ "updated_at": "2026-11-30T00:10:23+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -130,6 +130,13 @@
    "bio": "写「一人企业」和自我教育的作者。他的看法是：AI 能生成一切听起来不错的句子，最后剩下的护城河，是只有你能看见的那个视角。",
    "tracks": [
     {
+     "title": "Bonus: The One-Person Business Starter Pack",
+     "link": "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter",
+     "date": "2026-11-29",
+     "kind": "blog",
+     "note": "Dan Koe趁黑色星期五发的一期附赠内容，主题是一人公司的入门资料包。目前只能看到一句促销性质的副标题，具体包含什么要点进去才知道。"
+    },
+    {
      "title": "The deep work routine that changed my life",
      "link": "https://letters.thedankoe.com/p/the-deep-work-routine-that-changed-651",
      "date": "2026-11-25",
@@ -191,18 +198,11 @@
      "date": "2026-08-19",
      "kind": "blog",
      "note": "这篇把人的思维分成三个层次，盲从权威的NPC、靠自己判断的主角、能同时装着好几种视角灵活切换的programmer，核心论点是认知灵活度而不是智商决定你过得好不好。作者认为短视频喂养的碎片信息会把人困在低层次思维里，解药是刻意筛选信息来源、多问问题、多读长文章。这个话题沾着深度自我认识这条主干的边，但讲法是他惯常的自助鸡汤风格，不是一手经历反思。"
-    },
-    {
-     "title": "The Art Of Strategic Thinking (How To Become Wildly Successful)",
-     "link": "https://letters.thedankoe.com/p/strategy-vs-tactics-how-to-actually",
-     "date": "2026-08-08",
-     "kind": "blog",
-     "note": "这篇用下棋打比方讲策略思维，核心是先把自己摆到更有利的位置，机会和战术才会自己冒出来。作者借宫本武藏的几条原则，搭了一套从愿景、调研、准备到执行、适应的人生策略框架。内容偏通用的个人发展和商业鸡汤，跟AI、锚点清单里的主题都没有直接关系。"
     }
    ],
-   "latest": "2026-11-25",
-   "latest_title": "The deep work routine that changed my life",
-   "latest_link": "https://letters.thedankoe.com/p/the-deep-work-routine-that-changed-651"
+   "latest": "2026-11-29",
+   "latest_title": "Bonus: The One-Person Business Starter Pack",
+   "latest_link": "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter"
   },
   {
    "person": "Teo Crawford",
@@ -466,6 +466,13 @@
    "bio": "吴恩达。Coursera 联合创始人，DeepLearning.AI 和 AI Fund 的创办人，曾带领 Google Brain、做过百度首席科学家。每周在 The Batch 写一封「Dear friends」，讲 AI 工程、产品和职业。",
    "tracks": [
     {
+     "title": "Changing Problems and Solutions in 2026 and Beyond",
+     "link": "https://www.deeplearning.ai/the-batch/gratitude-for-the-ai-community",
+     "date": "2026-11-27",
+     "kind": "blog",
+     "note": ""
+    },
+    {
      "title": "How Nvidia's founder saw opportunities other people couldn't",
      "link": "https://www.deeplearning.ai/the-batch/jensen-huangs-legacy-and-future",
      "date": "2026-11-20",
@@ -527,18 +534,11 @@
      "date": "2026-09-25",
      "kind": "blog",
      "note": "吴恩达总结了一个很难学的能力：判断项目现在处在哪个阶段，再选合适的打法。从零到一的早期项目和成熟项目，做法几乎相反。这是他技能地图系列的收尾，篇幅短，很快能读完。"
-    },
-    {
-     "title": "Separating Out AI Facts, Fears, and Fiction",
-     "link": "https://www.deeplearning.ai/the-batch/whos-responsible-for-irresponsible-ai",
-     "date": "2026-09-18",
-     "kind": "blog",
-     "note": ""
     }
    ],
-   "latest": "2026-11-20",
-   "latest_title": "How Nvidia's founder saw opportunities other people couldn't",
-   "latest_link": "https://www.deeplearning.ai/the-batch/jensen-huangs-legacy-and-future"
+   "latest": "2026-11-27",
+   "latest_title": "Changing Problems and Solutions in 2026 and Beyond",
+   "latest_link": "https://www.deeplearning.ai/the-batch/gratitude-for-the-ai-community"
   },
   {
    "person": "Benedict Evans",

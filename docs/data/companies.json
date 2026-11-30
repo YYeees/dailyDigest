@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T23:40:11+00:00",
+ "updated_at": "2026-11-30T00:10:23+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -35,33 +35,6 @@
    "summary": "这篇讲Claude Code新增的/ship命令，开完PR之后，它会自动提交推送、跑代码审查、修复有效意见，还会盯着PR最多七天处理失败的检查和冲突。文中给了怎么调审查力度、指定PR、加额外机器人的写法。另外提醒了只在信得过的仓库用，规则文件要自己手动提交。每天用Claude Code的人值得读。",
    "image": "https://claude.dev/blog/the-work-after-you-open-a-pr/og.png",
    "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Working with AI",
-   "link": "https://www.anthropic.com/research/working-with-ai",
-   "date": "2026-11-23",
-   "summary": "Anthropic访谈了58家用Claude的公司，看AI到底怎么改变工作。结论是真正因AI裁员的很少，但招人变少了，而且最有价值的用法往往是重新组织工作方式，而不是单纯省钱。想知道企业里AI落地卡在哪，这篇可以看看。",
-   "image": "https://assets.claude.com/cd30ce2e82eb423476801098073b39e025839018.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "Perplexity and Intelligence",
-   "link": "https://openai.com/index/perplexity-and-intelligence",
-   "date": "2026-11-22",
-   "summary": "OpenAI讲困惑度这个指标怎么衡量模型进步，并提议开发者可以用它建立统一的评估方式。偏技术概念，有一定门槛，但和评估模型能力有关。",
-   "image": null,
-   "priority": "medium",
    "tags": [
     "AI",
     "Eval"
