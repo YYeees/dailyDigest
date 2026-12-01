@@ -147,6 +147,8 @@
          display: flex; flex-wrap: wrap; gap: 4px; align-items: center; line-height: 1.6; }
   .src .who { color: var(--who); font-weight: 500; }
   .src .sep { margin: 0 2px; color: var(--faint); }
+  .src .paid { margin-left: 6px; padding: 0 4px; border: 1px solid currentColor; border-radius: 3px;
+    font-size: 9.5px; line-height: 14px; letter-spacing: .08em; color: var(--faint); }
   .src .tracks { display: inline-flex; align-items: center; }
   .src .tracks .tg { color: var(--faint); }
   .src .tracks .tg:hover { color: var(--ink); }
@@ -454,7 +456,7 @@ function leadHTML(i) {
   const pic = i.image && topTier(i) === 'high' ? `<span class="pic"><img src="${esc(i.image)}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>` : '';
   return `<div class="lead t-${topTier(i)}${pic ? ' has-pic' : ''}" data-link="${esc(i.link)}" ${delay()}>
     <div class="body">
-      <div class="src">${who(i)}<span class="sep">·</span><span class="tracks">${tags(i)}</span>
+      <div class="src">${who(i)}${i.paywalled ? '<span class="paid" title="付费文，原文只能看开头">Paid</span>' : ''}<span class="sep">·</span><span class="tracks">${tags(i)}</span>
         <span class="acts">${labelBtns(i)}${noteBtn(i)}</span></div>
       <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
       <p>${esc(summaryOf(i))}</p>

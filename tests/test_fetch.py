@@ -5,7 +5,7 @@ from pathlib import Path
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from fetch import normalize_entry, parsed_time_to_iso  # noqa: E402
+from fetch import normalize_entry, parsed_time_to_iso, wanted_categories  # noqa: E402
 
 
 class TestParsedTimeToIso(unittest.TestCase):
@@ -90,3 +90,24 @@ class TestWantedCategories(unittest.TestCase):
         self.assertTrue(wanted_categories(source, {"tags": [{"term": "Research"}]}))
         self.assertFalse(wanted_categories(source, {"tags": [{"term": "Company"}]}))
         self.assertFalse(wanted_categories(source, {}))  # 没分类的客户案例
+
+
+class TestPaywallAndAuthors(unittest.TestCase):
+    """2026-12-01 加Henrik Karlsson(付费文只给开头)和Paul Ford(Aboard合写博客只收他的)。"""
+    PAYWALL = {"person": "H", "name": "H", "type": "blog",
+               "paywall_teaser_re": r">\s*Read more\s*</a>\s*</p>\s*$"}
+
+    def test_substack_teaser_is_not_full_text(self):
+        teaser = '<p>Opening.</p>\n<p>\n  <a href="https://x/p/a">\n    Read more\n  </a>\n</p>'
+        entry = {"link": "https://x/p/a", "content": [{"value": teaser}]}
+        self.assertEqual(normalize_entry(self.PAYWALL, entry)["has_full_text"], 0)
+
+    def test_free_post_stays_full_text(self):
+        entry = {"link": "https://x/p/b", "content": [{"value": "<p>All of it. Read more books.</p>"}]}
+        self.assertEqual(normalize_entry(self.PAYWALL, entry)["has_full_text"], 1)
+
+    def test_include_authors(self):
+        src = {"include_authors": ["Paul Ford"]}
+        self.assertTrue(wanted_categories(src, {"author": "Paul Ford"}))
+        self.assertFalse(wanted_categories(src, {"author": "Rich Ziade"}))
+        self.assertTrue(wanted_categories({}, {"author": "Rich Ziade"}))

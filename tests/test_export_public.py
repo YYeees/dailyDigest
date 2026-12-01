@@ -13,7 +13,7 @@ def item(**kw):
     base = {
         "person": "Simon Willison", "title": "T", "link": "https://x/1", "date": "2026-09-01",
         "first_seen": "2026-09-01T00:00:00+00:00", "source_type": "blog",
-        "summary": "摘要", "is_new": True, "tracks": [],
+        "summary": "摘要", "is_new": True, "paywalled": False, "tracks": [],
     }
     base.update(kw)
     return base

@@ -113,6 +113,22 @@ SOURCES = [
     {"person": "Benedict Evans", "type": "blog", "name": "Benedict Evans (Essays)",
      "url": "https://www.ben-evans.com/benedictevans?format=rss"},
 
+    # 2026-12-01 加Henrik Karlsson(Escaping Flatland)。Substack挂在自己域名上，feed每条作者都是
+    # "Henrik Karlsson"。约两周一篇，讲写作、注意力、怎么过有意思的一生，大多不碰AI。
+    # 付费文feed里只给开头，结尾固定一个指向原文的"Read more"链接——paywall_teaser_re认这个，
+    # fetch.py据此把has_full_text记成0，export_recent.py给这条打"paywalled"，Recent页显示Paid。
+    {"person": "Henrik Karlsson", "type": "blog", "name": "Henrik Karlsson (Escaping Flatland)",
+     "url": "https://www.henrikkarlsson.xyz/feed",
+     "paywall_teaser_re": r">\s*Read more\s*</a>\s*</p>\s*$"},
+
+    # 同天加Paul Ford，跟的是他和Rich Ziade合办的Aboard公司博客，不是他的老站ftrain.com。
+    # WordPress的/feed/：用浏览器那种User-Agent去请求会被Cloudflare拦(403)，feedparser和
+    # requests的默认UA都放行。feed里还有Rich Ziade的文章("Meet Aboard Sign"这类产品稿)，
+    # include_authors只收Paul本人的；他自己写的产品公告(Mouse Party之类)照常进来，交给排序判断。
+    {"person": "Paul Ford", "type": "blog", "name": "Paul Ford (Aboard)",
+     "url": "https://aboard.com/feed/",
+     "include_authors": ["Paul Ford"]},
+
     {"person": "Google", "type": "blog", "name": "Google DeepMind (官方博客)",
      "url": "https://deepmind.google/blog/rss.xml"},
     # 2026-11-14 先删后又加回(同一天)：用户改主意，继续跟DeepMind。

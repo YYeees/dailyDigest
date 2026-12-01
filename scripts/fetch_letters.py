@@ -185,15 +185,12 @@ def _rss_items(root):
             "link": (item.findtext("link") or "").strip(),
             "subtitle": (item.findtext("description") or "").strip(),
             "content": item.findtext(CONTENT_NS) or "",
-            "sender": item.findtext("{http://purl.org/dc/elements/1.1/}creator") or "",
         }
 
 
 def _atom_items(root):
     for entry in root.iter(ATOM + "entry"):
         when = entry.findtext(ATOM + "published") or entry.findtext(ATOM + "updated")
-        author = entry.find(ATOM + "author")
-        sender = " ".join((author.findtext(ATOM + t) or "") for t in ("name", "email")) if author is not None else ""
         link = entry.find(ATOM + "link[@rel='alternate']")
         if link is None:
             link = entry.find(ATOM + "link")
@@ -203,7 +200,6 @@ def _atom_items(root):
             "link": link.get("href", "") if link is not None else "",
             "subtitle": "",
             "content": entry.findtext(ATOM + "content") or "",
-            "sender": sender,
         }
 
 

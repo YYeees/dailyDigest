@@ -44,7 +44,7 @@ SITE_CONFIG_SCRIPT = "<script>window.PUBLIC_SITE = true;</script>"
 
 # 公开条目只搬这些字段。私有导出里的`first_seen`(第一次抓到的时间)不在列——前端不用它,
 # 那就没有理由发出去。
-PUBLIC_ITEM_FIELDS = ("person", "title", "link", "date", "source_type", "summary", "is_new")
+PUBLIC_ITEM_FIELDS = ("person", "title", "link", "date", "source_type", "summary", "is_new", "paywalled")
 
 # 原样搬运的数据文件:内容本身已经满足公开边界,不需要过滤。
 COPY_AS_IS = ("trending.json", "run_log.json")

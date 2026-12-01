@@ -24,6 +24,44 @@ class TestBestTier(unittest.TestCase):
         self.assertEqual(best_tier("high", "high"), "high")
 
 
+class TestPaywalled(unittest.TestCase):
+    """Paid只对配了paywall_teaser_re的源算数；别的源has_full_text=0只是feed不给正文。"""
+
+    def _export(self, tmp, rows):
+        import sqlite3, json
+        from datetime import datetime, timezone
+        import fetch, export_recent
+        db = Path(tmp) / "t.db"
+        conn = sqlite3.connect(db)
+        fetch.init_db(conn)
+        now = datetime.now(timezone.utc).isoformat()
+        for i, (source_name, full) in enumerate(rows):
+            conn.execute(
+                "INSERT INTO items (guid, person, source_name, source_type, title, link, published,"
+                " summary, has_full_text, first_seen_at, ai_tier, anchor_tier, digest_summary, ranked_at)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                (f"g{i}", "P", source_name, "blog", "T", f"https://x/{i}", now, "s", full, now,
+                 "high", "low", "摘要", now))
+        conn.commit()
+        conn.close()
+        orig = export_recent.DB_PATH, export_recent.OUT_DIR
+        export_recent.DB_PATH, export_recent.OUT_DIR = str(db), Path(tmp) / "out"
+        try:
+            export_recent.export(pipeline_run=False)
+            items = json.loads((Path(tmp) / "out" / "recent.json").read_text(encoding="utf-8"))["items"]
+        finally:
+            export_recent.DB_PATH, export_recent.OUT_DIR = orig
+        return {i["link"]: i["paywalled"] for i in items}
+
+    def test_only_paywall_sources_marked(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            got = self._export(tmp, [("Henrik Karlsson (Escaping Flatland)", 0),
+                                     ("Henrik Karlsson (Escaping Flatland)", 1),
+                                     ("OpenAI (官方技术与发布)", 0)])
+        self.assertEqual(got, {"https://x/0": True, "https://x/1": False, "https://x/2": False})
+
+
 if __name__ == "__main__":
     unittest.main()
 

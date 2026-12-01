@@ -94,6 +94,27 @@ ALBUMS = [
         "bio": "独立科技分析师，做过 a16z 合伙人，之前多年在做移动和媒体行业的研究分析。每周给近二十万人写一封周报，"
                "挑出一周里真正要紧的科技新闻，放进更长的历史和产业背景里讲。不追次日热点，看长期。",
     },
+    {
+        # 2026-12-01加。照片是他About页上那张(雾里抬头的黑白竖幅，原图就是黑白，用户点名要的)，
+        # 页面object-fit居中裁方形，头部正好在中间。最初用的是刊物标志图(蒙克风格的林间红土路)，用户换掉了
+        "person": "Henrik Karlsson", "pub": "Escaping Flatland", "cover": "spiral", "verb": "Read",
+        "home": "https://www.henrikkarlsson.xyz",
+        # 原图3.9MB，走Substack CDN缩到900宽(约140KB)
+        "image": "https://substackcdn.com/image/fetch/$s_!RJBe!,w_900,c_limit,f_auto,q_auto:good,"
+                 "fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F"
+                 "4ed5811f-d68f-43dd-bdf5-9ad3431d172f_2000x3000.jpeg",
+        "bio": "瑞典的随笔作者，写 Escaping Flatland。"
+               "写怎么写作、怎么注意、怎么养孩子、怎么过一种有意思的生活——慢慢读，常常会改变你看事情的角度。",
+    },
+    {
+        # 同天加。曲目是Aboard博客里他本人写的(sources.py里按作者筛过)。
+        # 封面是用户自己找来的黑底白线头像插画(跟Dan Koe那张一个路子)，裁成900px正方形存在docs/img/。之前试过官网照片、水彩肖像、
+        # Aboard配色字标、手画头像，都没留。注意cover别写"wordmark"，页面上它优先于image
+        "person": "Paul Ford", "pub": "Aboard", "cover": "nodes", "image": "img/paul-ford.jpg",
+        "verb": "Read", "home": "https://aboard.com",
+        "bio": "写软件和互联网的作家，写过那篇四万字的长文《What Is Code?》。和 Rich Ziade 先后合办了 Postlight 和 Aboard，"
+               "每周在公司博客上写一篇：AI 怎么改变做软件这件事、网络还能是什么样，幽默又有人味。",
+    },
 ]
 
 

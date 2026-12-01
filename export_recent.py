@@ -35,7 +35,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from sources import X_SOURCES
+from sources import SOURCES, X_SOURCES
 from config import (
     ALWAYS_ARCHIVE_PERSONS, COMPANY_PERSONS, DB_PATH, HIGH_ONLY_PERSON_LIMIT, HIGH_ONLY_PERSONS,
     HIGH_ONLY_RECENT_DAYS, RECENT_WINDOW_DAYS, X_HIGH_ONLY_PERSONS,
@@ -47,6 +47,9 @@ OUT_DIR = Path("docs/data")
 X_HANDLES = {s["person"]: s["x_username"] for s in X_SOURCES}
 TRACKS = (("ai", "ai_tier", "ai_reason"), ("anchor", "anchor_tier", "anchor_reason"),
           ("eval", "eval_tier", "eval_reason"))
+
+
+PAYWALL_SOURCES = {s["name"] for s in SOURCES if s.get("paywall_teaser_re")}
 
 
 def best_tier(ai_tier, anchor_tier):
@@ -129,6 +132,9 @@ def export(pipeline_run=False):
             "tiers": {"ai": row["ai_tier"], "anchor": row["anchor_tier"], "eval": row["eval_tier"]},
             # 大公司的条目：私有站 Recent 页不显示(只在「大公司」页)；公开站照常(白名单不带这个字段)
             "is_company": row["person"] in COMPANY_PERSONS,
+            # 付费文(feed里只有开头)，页面上标Paid。只对配了paywall_teaser_re的源算数——别的源
+            # has_full_text=0只是feed本来不给正文(比如OpenAI)，不代表要付费(2026-12-01)。
+            "paywalled": row["source_name"] in PAYWALL_SOURCES and not row["has_full_text"],
         })
 
     recent_items.sort(key=lambda i: i["date"], reverse=True)

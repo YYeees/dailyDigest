@@ -4,6 +4,7 @@
 """
 
 import calendar
+import re
 import sqlite3
 import sys
 from datetime import datetime, timezone
@@ -72,6 +73,10 @@ def normalize_entry(source, entry):
     guid = entry.get("id") or entry.get("link")
     published_struct = entry.get("published_parsed") or entry.get("updated_parsed")
     has_full_text = 1 if entry.get("content") else 0
+    teaser_re = source.get("paywall_teaser_re")
+    if has_full_text and teaser_re and re.search(teaser_re, entry["content"][0].get("value", "")):
+        # 付费文：feed里只有开头(Substack结尾一个"Read more")，不算全文。export_recent.py据此打Paid标记
+        has_full_text = 0
     summary = entry.get("summary", "")
     title = entry.get("title", "(无标题)")
     published = parsed_time_to_iso(published_struct)
@@ -96,7 +101,11 @@ def normalize_entry(source, entry):
 
 
 def wanted_categories(source, entry):
-    """配了include_categories的源，只收带白名单分类标签的条目(OpenAI的feed靠这个滤掉客户案例)。"""
+    """配了include_categories的源，只收带白名单分类标签的条目(OpenAI的feed靠这个滤掉客户案例)；
+    配了include_authors的源，只收这几位作者的。"""
+    authors = source.get("include_authors")
+    if authors and entry.get("author") not in authors:
+        return False   # 多人合写的博客只收这个人的(Aboard的feed里还有Rich Ziade)
     allowed = source.get("include_categories")
     if not allowed:
         return True
