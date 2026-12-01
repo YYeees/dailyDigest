@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T00:10:23+00:00",
+ "updated_at": "2026-12-01T05:12:15+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -214,6 +214,13 @@
    "bio": "拍胶片和街头摄影的 YouTuber，镜头里多是日本的日常与慢下来的生活。从 2013 年开始做视频，十年如一日地拍。",
    "tracks": [
     {
+     "title": "I took a train to Italy (to do street photography).",
+     "link": "https://www.youtube.com/watch?v=je7lymeIceo",
+     "date": "2026-11-30",
+     "kind": "youtube",
+     "note": "Teo这期去意大利维罗纳做街头摄影，带着镜头一路走一路拍。是一条轻松的旅行视频，适合想看看他怎么观察街头的时候点开。"
+    },
+    {
      "title": "How to shoot better photos on cloudy days.",
      "link": "https://www.youtube.com/watch?v=lmdWvjN8xqE",
      "date": "2026-11-24",
@@ -275,18 +282,11 @@
      "date": "2026-08-31",
      "kind": "youtube",
      "note": "Teo Crawford带你去奥地利阿尔卑斯山拍胶片，记录了一个夏日里的山间胶片摄影过程，偏风光纪实。"
-    },
-    {
-     "title": "The simple habit to become a better photographer.",
-     "link": "https://www.youtube.com/watch?v=WEwg9gL9oGo",
-     "date": "2026-08-31",
-     "kind": "youtube",
-     "note": "Teo Crawford聊了一个他认为能让摄影变好的简单习惯，是一期比较随性的闲聊分享，没有具体操作步骤。"
     }
    ],
-   "latest": "2026-11-24",
-   "latest_title": "How to shoot better photos on cloudy days.",
-   "latest_link": "https://www.youtube.com/watch?v=lmdWvjN8xqE"
+   "latest": "2026-11-30",
+   "latest_title": "I took a train to Italy (to do street photography).",
+   "latest_link": "https://www.youtube.com/watch?v=je7lymeIceo"
   },
   {
    "person": "Maggie Appleton",
