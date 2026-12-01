@@ -5,6 +5,9 @@ on:
     # 每天UTC 18:17(北京时间凌晨2:17)跑一次，赶在用户早上打开网页之前把当天内容准备好。
     # 2026-11-15从UTC 22:17提前4小时：GitHub定时触发实际常晚3-6小时(之前常拖到北京10-12点)，留足缓冲。
     - cron: '17 18 * * *'
+    # 2026-12-01加兜底：GitHub偶尔会直接丢掉定时触发(11-30那次过了11小时都没起)。
+    # 晚3.5小时再排一次；gate job看到12小时内已经真跑过就跳过，不会重复花钱。
+    - cron: '47 21 * * *'
   workflow_dispatch: {}
 
 concurrency:
@@ -15,7 +18,46 @@ permissions:
   contents: write
 
 jobs:
+  # 两个cron谁先到谁跑，后到的那个跳过。判据是logs/digest.jsonl最后一条digest记录的时间：
+  # 只有真正跑过Claude的run才会写这条(记账步骤always()执行，跑挂了也写)，被跳过的run不写。
+  # 手动触发(workflow_dispatch)不受限，永远跑。
+  # 窗口取12小时：两次cron各自延迟后最近也就隔几小时；而相邻两天最早的触发间隔远大于12小时。
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # 取main最新而不是触发时的commit：排队等前一次跑完时，要能看到它刚push的记录
+          ref: main
+          sparse-checkout: logs
+      - id: check
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          from datetime import datetime, timezone, timedelta
+          last = None
+          p = pathlib.Path("logs/digest.jsonl")
+          if p.exists():
+              for line in p.read_text(encoding="utf-8").splitlines():
+                  try:
+                      e = json.loads(line)
+                  except ValueError:
+                      continue
+                  if e.get("label") == "digest" and e.get("timestamp"):
+                      last = e["timestamp"]
+          recent = last and datetime.now(timezone.utc) - datetime.fromisoformat(last) < timedelta(hours=12)
+          print(f"run={'false' if recent else 'true'}")
+          import sys; print(f"last digest run: {last}, skip={bool(recent)}", file=sys.stderr)
+          PY
+
   digest:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
