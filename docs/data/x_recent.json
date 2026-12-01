@@ -2,6 +2,19 @@
   "items": [
     {
       "person": "Andrej Karpathy",
+      "title": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress…",
+      "link": "https://x.com/karpathy/status/2127439959070277764",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-01T05:11:42.619856+00:00",
+      "source_type": "x",
+      "summary": "Karpathy转发了Dario Amodei的新文章，Dario在里面提出要把AI前沿的推进速度放慢到安全研究能跟上的程度。Karpathy本人没有加评论，只是转发。",
+      "tier": "medium",
+      "text": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now…",
+      "handle": "karpathy",
+      "is_new": true
+    },
+    {
+      "person": "Andrej Karpathy",
       "title": "I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downlo…",
       "link": "https://x.com/karpathy/status/2125779541952246039",
       "date": "2026-11-26",

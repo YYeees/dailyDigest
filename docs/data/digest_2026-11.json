@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Teo Crawford",
+      "title": "I took a train to Italy (to do street photography).",
+      "link": "https://www.youtube.com/watch?v=je7lymeIceo",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-01T05:11:27.271276+00:00",
+      "source_type": "youtube",
+      "summary": "Teo这期去意大利维罗纳做街头摄影，带着镜头一路走一路拍。是一条轻松的旅行视频，适合想看看他怎么观察街头的时候点开。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "街拍旅行vlog，质朴的一手创作，沾周边领域"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Simon Willison",
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -15,7 +32,7 @@
           "reason": "Simon谈过去一年编码agent如何改变软件工程，面向工程师且好懂，附话题索引方便挑着看"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -32,7 +49,7 @@
           "reason": "只有促销副标题，看不出与主干的连接"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",

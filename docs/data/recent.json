@@ -1,6 +1,154 @@
 {
   "items": [
     {
+      "person": "Ethan Mollick",
+      "title": "The Organizational AI Gap",
+      "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-01T05:11:29.220404+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Mollick谈组织如何用好AI，宏观偏管理，实操性有限"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-01T05:11:30.112893+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI行业宏观叙事与投资视角"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Week Progress",
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-01T05:11:29.459887+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison做了个很小的网页工具，用来看自己这一周的Claude Code额度用了多少。他的额度每周三上午11点重置，而Claude Code只显示百分比，所以他把进度和时间对照起来画出来。如果你也经常担心额度花得太快，这个思路可以借来用。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己的小工具，用来可视化Claude Code额度用量，偏轻"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无关"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Open Source + AI is Creating Millionaires",
+      "link": "https://www.youtube.com/watch?v=MVUWsJIktdA",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-01T05:11:27.367354+00:00",
+      "source_type": "youtube",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "开源商业模式讨论，沾AI但偏创业"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Teo Crawford",
+      "title": "I took a train to Italy (to do street photography).",
+      "link": "https://www.youtube.com/watch?v=je7lymeIceo",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-01T05:11:27.271276+00:00",
+      "source_type": "youtube",
+      "summary": "Teo这期去意大利维罗纳做街头摄影，带着镜头一路走一路拍。是一条轻松的旅行视频，适合想看看他怎么观察街头的时候点开。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "街拍旅行vlog，质朴的一手创作，沾周边领域"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "link": "https://latent.space/p/canva/",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-01T05:11:30.114624+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space采访Canva的AI研究负责人，聊他们新发布的两个图像生成和编辑模型，以及怎么接入各种AI助手。里面讲到他们靠用户在编辑器里的细致操作来持续评测模型，比简单的点赞点踩信息多得多，也坦白了榜单名次很快就掉了下来。想了解传统软件公司怎么在大模型时代找位置，可以看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Canva谈自家图像模型、用户反馈评测和MCP，偏行业动态"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "涉及用真实用户反馈做持续评测，但偏轻"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "is_new": true
+    },
+    {
       "person": "Simon Willison",
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -13,11 +161,6 @@
           "track": "ai",
           "tier": "high",
           "reason": "Simon谈过去一年编码agent如何改变软件工程，面向工程师且好懂，附话题索引方便挑着看"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "涉及护城河消失和人还要保留工程判断力，是本人一手看法，但以访谈形式呈现"
         }
       ],
       "tiers": {
@@ -26,36 +169,7 @@
         "eval": "medium"
       },
       "is_company": false,
-      "is_new": true,
-      "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
-    },
-    {
-      "person": "Simon Willison",
-      "title": "sqlite-utils 4.2.2",
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "date": "2026-11-29",
-      "first_seen": "2026-11-30T00:09:39.993388+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新日志，与AI实操无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -78,7 +192,7 @@
         "eval": "low"
       },
       "is_company": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -101,8 +215,7 @@
         "eval": "low"
       },
       "is_company": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -334,7 +447,7 @@
         "eval": "medium"
       },
       "is_company": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -367,8 +480,7 @@
         "eval": "high"
       },
       "is_company": true,
-      "is_new": false,
-      "image": "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg"
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -391,8 +503,7 @@
         "eval": "low"
       },
       "is_company": false,
-      "is_new": false,
-      "image": "https://img.youtube.com/vi/9RKrSF9d2SE/maxresdefault.jpg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -466,173 +577,6 @@
         "eval": "medium"
       },
       "is_company": true,
-      "is_new": false,
-      "image": "https://claude.dev/blog/the-work-after-you-open-a-pr/og.png"
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "$1.1B robotics founder: millions of robots will exist in 10 years",
-      "link": "https://www.youtube.com/shorts/RV9JbYtfCOo",
-      "date": "2026-11-24",
-      "first_seen": "2026-11-25T02:24:46.495791+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg访谈一位机器人公司联合创始人，聊机器人创业除了拿大额融资之外还有哪些小切口。比如数据、供应链、远程操控、保险和软件工具。适合对物理AI方向的创业机会感兴趣的人。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "机器人与物理AI创业访谈片段，偏宏观"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "link": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
-      "date": "2026-11-24",
-      "first_seen": "2026-11-25T02:24:49.758064+00:00",
-      "source_type": "blog",
-      "summary": "这期AI News汇总了一天的行业动态，头条是英伟达黄仁勋在宣布辞职十一天后回归担任CEO，以及OpenAI公布了预训练的进展曲线。另外还提到Sierra估值翻了三倍、智谱发布了新模型。适合想快速扫一眼行业大事的时候看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI行业新闻汇总，偏宏观叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "Arvind Narayanan & Sayash Kapoor",
-      "title": "Management consulting is not a thin wrapper on intelligence",
-      "link": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
-      "date": "2026-11-23",
-      "first_seen": "2026-11-24T03:57:59.852021+00:00",
-      "source_type": "blog",
-      "summary": "这篇文章反驳了咨询业要被AI取代的说法，认为咨询不只是处理信息。客户买的还有判断、协调、信誉和担责，这些恰恰是AI最难替代的。想看一个不人云亦云的AI就业分析，值得读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "以咨询业为例讨论AI对知识工作的影响，宏观分析"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "偏认识论的批判思考，主题沾边但是周边内容"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "Andrew Huberman",
-      "title": "Happiness Isn't the World's Job | Eckhart Tolle",
-      "link": "https://www.youtube.com/shorts/t09qO4lQ6y8",
-      "date": "2026-11-23",
-      "first_seen": "2026-11-24T03:57:55.279399+00:00",
-      "source_type": "youtube",
-      "summary": "这是Huberman和Eckhart Tolle对谈的另一部分，核心是幸福不该指望世界来给。Tolle继续用现场练习带着听众体会当下的感受。和上一集是同一场谈话，择一先看即可。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "同一期Tolle访谈的后半，谈幸福与外部世界的关系，二手内容"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Robots are the new apps (and you’re early)",
-      "link": "https://www.youtube.com/watch?v=TXzJ4pGW59o",
-      "date": "2026-11-23",
-      "first_seen": "2026-11-24T03:57:55.373980+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg和一家机器人公司的联合创始人聊物理AI怎么入场。重点是部署中积累的数据最值钱，以及不靠几亿美元融资也能切入的方向，比如数据、保险、遥操作和小众机器人。想了解机器人这个新赛道有哪些小机会，可以听听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "机器人与物理AI创业访谈，偏商业趋势"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "Google",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "date": "2026-11-23",
-      "first_seen": "2026-11-24T03:58:06.894061+00:00",
-      "source_type": "blog",
-      "summary": "DeepMind和Google Quantum AI让多组AI agent各自琢磨怎么改进已有的量子算法，每个想法都要先用定理证明器验证，也就是用数学证明它没错，才能进入共享笔记。结果是聚变能相关计算的成本降到原来的十二分之一左右。想看agent加严格验证能做到什么程度，这篇是个好例子。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "DeepMind研究成果，用agent团队加形式化验证优化量子算法，偏研究门槛较高"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "is_new": false
-    },
-    {
-      "person": "Andrew Huberman",
-      "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
-      "link": "https://www.youtube.com/watch?v=brzkTni-nTQ",
-      "date": "2026-11-23",
-      "first_seen": "2026-11-24T03:57:55.279796+00:00",
-      "source_type": "youtube",
-      "summary": "Huberman请Eckhart Tolle聊如何活在当下，Tolle在节目里现场示范怎么进入这种状态。话题偏向觉察和内心平静，不涉及科学实验。想听听这类自我观察的路子可以点开。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "灵修老师谈活在当下，属于自我认识主题但是二手访谈"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
       "is_new": false
     }
   ]
