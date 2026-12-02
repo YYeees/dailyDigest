@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T05:12:15+00:00",
+ "updated_at": "2026-12-02T00:35:19+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -11,34 +11,5 @@
    "key": "openai"
   }
  ],
- "items": [
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Migrating our Messages API to Rust",
-   "link": "https://www.anthropic.com/research/migrating-api-to-rust",
-   "date": "2026-11-25",
-   "summary": "Anthropic讲了他们怎么把Messages API从Python迁到Rust，难点不是写代码，而是怎么确认新版本行为和旧版本一致。他们发现移植过来的测试有上百处断言被悄悄放松，于是拿线上真实流量让新旧两版对照，再让agent自动去修差异。做测试的人可以看看，在代码越来越容易生成的时代，验证怎么变成真正的瓶颈。",
-   "image": "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg",
-   "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "A practical guide to shipping with Claude Code",
-   "link": "https://claude.dev/blog/the-work-after-you-open-a-pr/",
-   "date": "2026-11-24",
-   "summary": "这篇讲Claude Code新增的/ship命令，开完PR之后，它会自动提交推送、跑代码审查、修复有效意见，还会盯着PR最多七天处理失败的检查和冲突。文中给了怎么调审查力度、指定PR、加额外机器人的写法。另外提醒了只在信得过的仓库用，规则文件要自己手动提交。每天用Claude Code的人值得读。",
-   "image": "https://claude.dev/blog/the-work-after-you-open-a-pr/og.png",
-   "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
-   ]
-  }
- ]
+ "items": []
 }

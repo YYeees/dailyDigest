@@ -22,7 +22,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png"
     },
     {
       "person": "Simon Willison",
@@ -162,7 +163,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
     },
     {
       "person": "Google",
@@ -364,7 +366,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
     },
     {
       "person": "Dan Koe",
@@ -412,7 +415,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
     },
     {
       "person": "Latent Space",

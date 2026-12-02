@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T05:12:15+00:00",
+ "updated_at": "2026-12-02T00:35:19+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -550,6 +550,13 @@
    "bio": "独立科技分析师，做过 a16z 合伙人，之前多年在做移动和媒体行业的研究分析。每周给近二十万人写一封周报，挑出一周里真正要紧的科技新闻，放进更长的历史和产业背景里讲。不追次日热点，看长期。",
    "tracks": [
     {
+     "title": "Benedict's Newsletter: No. 671",
+     "link": "https://www.ben-evans.com/newsletter",
+     "date": "2026-12-01",
+     "kind": "letter",
+     "note": "0 处去向"
+    },
+    {
      "title": "AI, tools and transformation",
      "link": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
      "date": "2026-09-03",
@@ -611,18 +618,158 @@
      "date": "2025-03-14",
      "kind": "blog",
      "note": ""
+    }
+   ],
+   "latest": "2026-12-01",
+   "latest_title": "Benedict's Newsletter: No. 671",
+   "latest_link": "https://www.ben-evans.com/newsletter"
+  },
+  {
+   "person": "Henrik Karlsson",
+   "pub": "Escaping Flatland",
+   "cover": "spiral",
+   "verb": "Read",
+   "home": "https://www.henrikkarlsson.xyz",
+   "image": "https://substackcdn.com/image/fetch/$s_!RJBe!,w_900,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ed5811f-d68f-43dd-bdf5-9ad3431d172f_2000x3000.jpeg",
+   "bio": "瑞典的随笔作者，写 Escaping Flatland。写怎么写作、怎么注意、怎么养孩子、怎么过一种有意思的生活——慢慢读，常常会改变你看事情的角度。",
+   "tracks": [
+    {
+     "title": "You learn more about writing from close reading than from writing advice",
+     "link": "https://www.henrikkarlsson.xyz/p/you-learn-more-about-writing-from",
+     "date": "2026-11-15",
+     "kind": "blog",
+     "note": "Henrik认为写作建议里那些抽象规则几乎没用，像是只写了“左转右转”的路线笔记。他的办法是精读好文章，文中以David Foster Wallace怎样让文章往前推进作例子。适合想练写作的人。"
     },
     {
-     "title": "The Deep Research problem",
-     "link": "https://www.ben-evans.com/benedictevans/2025/2/17/the-deep-research-problem",
-     "date": "2025-02-18",
+     "title": "Four useful questions",
+     "link": "https://www.henrikkarlsson.xyz/p/four-useful-questions",
+     "date": "2026-11-03",
+     "kind": "blog",
+     "note": "Henrik说他遇到问题时，妻子通常用四个问题帮他解决。第一个是“为什么觉得不舒服”，把模糊的不对劲说具体，往往就能找到症结。是一套很朴素又好上手的思考工具。"
+    },
+    {
+     "title": "A project of one’s own",
+     "link": "https://www.henrikkarlsson.xyz/p/a-project-of-ones-own",
+     "date": "2026-10-22",
+     "kind": "blog",
+     "note": ""
+    },
+    {
+     "title": "How is music possible",
+     "link": "https://www.henrikkarlsson.xyz/p/music",
+     "date": "2026-10-15",
+     "kind": "blog",
+     "note": "Henrik从一次开车时收到远方电台的信号写起，追问音乐为什么能改变我们对画面的感受。比如给恐怖片配上搞笑音乐，杀手立刻变得滑稽。是一篇关于听觉和感受的长随笔。"
+    },
+    {
+     "title": "The hyperlocal",
+     "link": "https://www.henrikkarlsson.xyz/p/the-hyperlocal",
+     "date": "2026-09-24",
+     "kind": "blog",
+     "note": "Henrik这篇是付费文章，只能看到副标题，说的是艺术、机器智能，以及留意身边环境。看起来是在讲注意力和就近观察，值得订阅的读者可以点开看看。"
+    },
+    {
+     "title": "Some remarks on being stuck, with digressions on David Hockney, developing style, and gardens",
+     "link": "https://www.henrikkarlsson.xyz/p/creative-block",
+     "date": "2026-09-10",
+     "kind": "blog",
+     "note": "Henrik坦白自己既充满创作能量又一篇文章也写不出来，像一百扇门都没有把手。他借画家David Hockney和花园的例子，讲怎样把卡住的原因说清楚，慢慢找到自己的风格。对写东西卡住过的人会很有共鸣。"
+    },
+    {
+     "title": "First we shape our feedback loops; then they shape us",
+     "link": "https://www.henrikkarlsson.xyz/p/feedback-loops",
+     "date": "2026-08-26",
+     "kind": "blog",
+     "note": "Henrik发现自己的写作在2019年突然进步很快，原因是那年开始给日记做索引。他的看法是，我们先塑造自己的反馈回路，然后这些回路再反过来塑造我们。想认真写东西或做笔记的人值得一读。"
+    },
+    {
+     "title": "On having more interesting ideas, pt. 2",
+     "link": "https://www.henrikkarlsson.xyz/p/interest-ideas-2",
+     "date": "2026-08-11",
+     "kind": "blog",
+     "note": "Henrik接着两年前的文章，又写了一批让自己有更多有趣想法的办法。比如故意给自己加上烦人的限制，拿丹麦电影运动Dogme 95的规则当例子，这些办法之间还会互相拉扯。适合想搞清楚自己为什么缺原创的人翻一翻。"
+    },
+    {
+     "title": "On child birth",
+     "link": "https://www.henrikkarlsson.xyz/p/child-birth",
+     "date": "2026-07-29",
+     "kind": "blog",
+     "note": "Henrik和妻子Johanna以对话的形式回顾两次生孩子的经历，从一位助产士的几句指导怎样彻底改变了体验谈起。他们聊到把痛苦硬扛过去和学会掌控它之间的差别，也聊到想把事情做得更好的那种停不下来的劲头。对关心人如何自处的读者，这是一篇很具体的一手经历。"
+    },
+    {
+     "title": "How can we rejuvenate the social fabric?",
+     "link": "https://www.henrikkarlsson.xyz/p/how-can-we-rejuvenate-the-social",
+     "date": "2026-07-08",
      "kind": "blog",
      "note": ""
     }
    ],
-   "latest": "2026-09-03",
-   "latest_title": "AI, tools and transformation",
-   "latest_link": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation"
+   "latest": "2026-11-15",
+   "latest_title": "You learn more about writing from close reading than from writing advice",
+   "latest_link": "https://www.henrikkarlsson.xyz/p/you-learn-more-about-writing-from"
+  },
+  {
+   "person": "Paul Ford",
+   "pub": "Aboard",
+   "cover": "nodes",
+   "image": "img/paul-ford.jpg",
+   "verb": "Read",
+   "home": "https://aboard.com",
+   "bio": "写软件和互联网的作家，写过那篇四万字的长文《What Is Code?》。和 Rich Ziade 先后合办了 Postlight 和 Aboard，每周在公司博客上写一篇：AI 怎么改变做软件这件事、网络还能是什么样，幽默又有人味。",
+   "tracks": [
+    {
+     "title": "Welcome to the Age of Receipts",
+     "link": "https://aboard.com/welcome-to-the-age-of-receipts/",
+     "date": "2026-11-18",
+     "kind": "blog",
+     "note": ""
+    },
+    {
+     "title": "Let’s Have a Mouse Party!",
+     "link": "https://aboard.com/lets-have-a-mouse-party/",
+     "date": "2026-11-11",
+     "kind": "blog",
+     "note": "Paul Ford做了一个开源的Mac小应用，拖进一个视频就生成链接，朋友打开链接就能一起看和聊天。关掉应用，服务器和聊天记录也一起消失。是个轻巧好玩的小项目。"
+    },
+    {
+     "title": "The Great Firmware Flowering",
+     "link": "https://aboard.com/the-great-firmware-flowering/",
+     "date": "2026-10-28",
+     "kind": "blog",
+     "note": "Paul Ford说vibe coding让他第一次顺利摸到了固件，也就是跑在芯片里的代码。他讲街头灯牌、3D打印机、汽车里都有固件，一旦人人都能改，什么都可以拿来折腾。读起来像是对下一波玩法的预告。"
+    },
+    {
+     "title": "The Web Is More Than Enough",
+     "link": "https://aboard.com/the-web-is-more-than-enough/",
+     "date": "2026-10-21",
+     "kind": "blog",
+     "note": "Paul Ford说上周发布的小工具引来几十万人访问，服务器都被挤垮了。他借这件事讲，浏览器能做出非常丰富的应用，而且如今做起来比以前容易得多。偏向构建者的随想。"
+    },
+    {
+     "title": "Introducing TinyLittleOffice.com",
+     "link": "https://aboard.com/introducing-tinylittleoffice-com/",
+     "date": "2026-10-14",
+     "kind": "blog",
+     "note": "Paul Ford和搭档重新做了一个把所有数据存在网址里的办公套件，链接本身就是文档，不需要服务器。六年前的老版本早已失效，这次重做成了更完整的一套。是个很有趣的小而美的做法。"
+    },
+    {
+     "title": "People Are Reclaiming the Computer",
+     "link": "https://aboard.com/people-are-reclaiming-the-computer/",
+     "date": "2026-09-30",
+     "kind": "blog",
+     "note": "Paul Ford逛了几场技术聚会，包括一个新工具Jev的发布会和一场AI与调查报道的大会。他观察到人们正在重新把电脑拿回自己手里，AI也成了记者的帮手。想了解行业气氛的人可以看。"
+    },
+    {
+     "title": "I Keep Accidentally Building Search Engines",
+     "link": "https://aboard.com/i-keep-accidentally-building-search-engines/",
+     "date": "2026-09-23",
+     "kind": "blog",
+     "note": "Paul Ford说自己不让AI替他写文章，但每天读上千字AI生成的文字，比如按他要求筛选行业新闻的日报。他一路做下来，发现自己总是不知不觉做出了搜索引擎。重点是AI泛滥反而让这类工具变得必要。"
+    }
+   ],
+   "latest": "2026-11-18",
+   "latest_title": "Welcome to the Age of Receipts",
+   "latest_link": "https://aboard.com/welcome-to-the-age-of-receipts/"
   }
  ]
 }
