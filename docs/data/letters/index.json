@@ -1,6 +1,17 @@
 {
  "letters": [
   {
+   "id": "be-671",
+   "series": "Benedict's Newsletter",
+   "author": "Benedict Evans",
+   "number": 671,
+   "title": "Benedict's Newsletter: No. 671",
+   "subtitle": "",
+   "link": "",
+   "date": "2026-12-01",
+   "links_count": 0
+  },
+  {
    "id": "jc-107",
    "series": "Joy & Curiosity",
    "author": "Thorsten Ball",
@@ -34,5 +45,5 @@
    "links_count": 16
   }
  ],
- "updated_at": "2026-11-21T23:13:40+00:00"
+ "updated_at": "2026-12-02T00:33:51+00:00"
 }
