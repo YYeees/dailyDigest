@@ -209,6 +209,10 @@
     <h2>本月精选</h2>
     <div id="contentTrack" class="track-items"></div>
   </section>
+  <section class="track" id="lettersSection" style="display:none">
+    <h2>每周来信</h2>
+    <div id="lettersTrack" class="track-items"></div>
+  </section>
   <section class="track">
     <h2>GitHub 高分项目</h2>
     <div id="githubTrack" class="track-items"></div>
@@ -399,6 +403,27 @@ function renderContentTrack(items) {
     : '<div class="empty">这个月没有归档内容</div>';
 }
 
+// 每周来信(2026-12-02加)：作者自己挑过的合集，不打分，收到的每一期都列上(见export_json.py)。
+// 没有来信的月份整块不显示。标题来自邮件主题，插进页面前转义。
+const escL = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function renderLetter(l) {
+  return `
+    <div class="item high">
+      <div class="item-meta">
+        <span class="meta-left">${escL(l.author)} · ${l.date}</span>
+        <span class="meta-right">${l.links_count ? `<span class="diff-tag">${l.links_count} 处去向</span>` : ''}</span>
+      </div>
+      <a class="title" href="${escL(l.link)}" target="_blank" rel="noopener">${escL(l.title)}</a>
+      <p>${escL(l.series)}</p>
+    </div>
+  `;
+}
+
+function renderLetters(letters) {
+  document.getElementById('lettersSection').style.display = letters.length ? '' : 'none';
+  document.getElementById('lettersTrack').innerHTML = letters.map(renderLetter).join('');
+}
+
 // "刚更新"高亮完全由导出脚本算好写进JSON的`is_new`字段决定，前端不做任何时间运算——
 // 页面什么时候打开高亮都一样，一次更新到下一次更新之间不会自己变。判定规则和踩过的坑
 // (日历日换日线、26小时滚动窗口跨了两次抓取)见项目根目录new_flags.py的文件头注释。
@@ -433,6 +458,7 @@ async function loadMonth(month) {
   const res = await fetch(`data/digest_${month}.json`);
   const data = await res.json();
   renderContentTrack(data.items);
+  renderLetters(data.letters || []);
   renderGithubTrack(data.github_track || []);
 }
 

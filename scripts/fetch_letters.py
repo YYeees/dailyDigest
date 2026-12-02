@@ -64,9 +64,18 @@ LETTER_SOURCES = [
         "number_re": r"\bNo\.?\s*(\d{3,4})\b",
         "store_html": False,
         "web_version_re": r"https?://(?:mailchi\.mp|[a-z0-9.-]*campaign-archive\.com)/[^\s\"'<>]+",
-        # 退订/偏好设置/付费会员/他自己网站导航，不算"他推荐的链接"
+        # 2026-12-02 第一期(No. 671)进来才发现：免费版邮件里根本没有"在浏览器中查看"链接，
+        # 而且所有链接都被换成了 us.list-manage.com/xxxx 的跳转短链。改成从退订链接里取这期的
+        # 活动ID(c=...)，拼出Mailchimp的公开存档页——不用登录，里面的链接也都是直链，
+        # 所以"他推荐的链接"也从存档页里取(links_from_link)，不用邮件里的短链。
+        "campaign_id_re": r"unsubscribe\?[^\"'<>\s]*?[?&](?:amp;)?c=([0-9a-f]{10})",
+        "archive_tpl": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id={cid}",
+        "links_from_link": True,
+        # 退订/偏好设置/付费会员/他自己网站导航/赞助商广告(链接带utm_medium=newsletter-sponsorship)，
+        # 不算"他推荐的链接"
         "drop_link_re": r"list-manage\.com|campaign-archive\.com|mailchi\.mp|memberful\.com|"
-                        r"kill-the-newsletter\.com|(?:www\.)?ben-evans\.com/(?:newsletter|privacy|contact|sponsorship)?/?$",
+                        r"kill-the-newsletter\.com|utm_medium=newsletter-sponsorship|"
+                        r"(?:www\.)?ben-evans\.com/(?:newsletter|privacy|contact|sponsorship|presentations)?/?$",
     },
 ]
 
@@ -231,6 +240,9 @@ def parse_feed(xml_text, source):
             # 邮件转feed服务给的link指向它自己那份(地址里带收件邮箱ID)，换成发件方的网页版；没找到就留空
             m = re.search(source["web_version_re"], it["content"])
             link = m.group(0).replace("&amp;", "&") if m else ""
+            if not link and source.get("campaign_id_re"):
+                m = re.search(source["campaign_id_re"], it["content"])
+                link = source["archive_tpl"].format(cid=m.group(1)) if m else ""
         if source.get("drop_link_re"):
             links = [x for x in links if not re.search(source["drop_link_re"], x["href"], re.I)]
             for i, x in enumerate(links):
@@ -255,6 +267,23 @@ def parse_feed(xml_text, source):
     return sorted(uniq.values(), key=lambda x: x["number"], reverse=True)
 
 
+def links_from_page(source, url):
+    """从这期的网页版里取外链(邮件里的是跳转短链)。拿不到就返回None，调用方保留原来的。"""
+    try:
+        resp = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0 (dailyDigest letters)"})
+        resp.raise_for_status()
+    except Exception as exc:
+        print(f"[WARN] {url} 取不到，外链清单先用邮件里的 — {exc}")
+        return None
+    _, links = clean_html(resp.text)
+    links = [x for x in links if not re.search(source.get("drop_link_re") or r"(?!)", x["href"], re.I)]
+    seen = set()
+    links = [x for x in links if not (x["href"] in seen or seen.add(x["href"]))]   # 同一链接只算一次
+    for i, x in enumerate(links):
+        x["i"] = i
+    return links
+
+
 def select_new(issues, stored_numbers):
     """第一次(什么都没存)只要最新一期；之后只要比已存最大期号新的。"""
     if not issues:
@@ -277,6 +306,7 @@ def main():
     index = load_index()
     failed = []
     added = 0
+    repaired = 0
     for source in LETTER_SOURCES:
         feed = source.get("feed") or os.environ.get(source.get("feed_env", ""), "")
         if not feed:
@@ -292,21 +322,33 @@ def main():
             print(f"[FAIL] {source['series']} — {exc}")
             failed.append(source["series"])
             continue
-        stored = [x["number"] for x in index["letters"] if x["id"].startswith(source["slug"] + "-")]
-        for issue in select_new(issues, stored):
+        mine = {x["number"]: x for x in index["letters"] if x["id"].startswith(source["slug"] + "-")}
+        # 已存但没有链接的期(比如上面那个修复之前存进来的No. 671)：feed里还在的话补一次
+        repair = [x for x in issues if x["number"] in mine and not mine[x["number"]]["link"] and x["link"]]
+        for issue in select_new(issues, list(mine)) + repair:
+            if source.get("links_from_link") and issue["link"]:
+                page_links = links_from_page(source, issue["link"])
+                if page_links is not None:
+                    issue["links"] = page_links
+            is_repair = issue["number"] in mine
+            if is_repair:
+                index["letters"].remove(mine[issue["number"]])
             (OUT_DIR / f"{issue['id']}.json").write_text(
                 json.dumps(issue, ensure_ascii=False, indent=1), encoding="utf-8")
             entry = {k: issue[k] for k in ("id", "series", "author", "number", "title",
                                            "subtitle", "link", "date")}
             entry["links_count"] = len(issue["links"])
             index["letters"].append(entry)
-            added += 1
-            print(f"[OK] {issue['title']} ({issue['date']}) — {len(issue['links'])}个链接")
+            if is_repair:
+                repaired += 1
+            else:
+                added += 1
+            print(f"[{'FIX' if is_repair else 'OK'}] {issue['title']} ({issue['date']}) — {len(issue['links'])}个链接")
         if added == added_before:
             print(f"[OK] {source['series']} — 没有新一期")
     index["letters"].sort(key=lambda x: x["date"], reverse=True)
     index["updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    if added or not (OUT_DIR / "index.json").exists():
+    if added or repaired or not (OUT_DIR / "index.json").exists():
         (OUT_DIR / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1),
                                             encoding="utf-8")
     if failed:

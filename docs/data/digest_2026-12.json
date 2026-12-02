@@ -35,5 +35,15 @@
       "is_new": true
     }
   ],
+  "letters": [
+    {
+      "author": "Benedict Evans",
+      "series": "Benedict's Newsletter",
+      "title": "Benedict's Newsletter: No. 671",
+      "link": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id=f49d58e7a2",
+      "date": "2026-12-01",
+      "links_count": 31
+    }
+  ],
   "github_track": []
 }

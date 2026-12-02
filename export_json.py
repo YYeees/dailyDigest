@@ -11,6 +11,11 @@
 `tracks`字段里带两条(而不是像之前那样`ai_track`/`anchor_track`两个独立结构里各出现一次)，
 前端用这个字段在卡片右上角画track徽章。
 
+`letters`字段(2026-12-02加)：每周来信(scripts/fetch_letters.py，Benedict Evans的周报、Thorsten
+Ball的Joy & Curiosity)按日期分进对应月份。来信不进digest.db、不打分——那是作者挑过一遍的合集，
+再筛一遍等于否定他的挑选——所以这里也不看tier，收到的每一期都列上。数据来自
+docs/data/letters/index.json(digest workflow里fetch_letters在Claude排序之前跑，导出时已是最新)。
+
 `github_track`字段：repos表里worth_tier='high'的仓库，按`first_seen_date`的月份归档
 (同样的道理：只归档high，medium只在Trending板块展示)。GitHub Trending本身是周期性快照
 (2026-08-15起每周跑一次)、不是增量流(同一仓库可能连续好几周都在榜上)，但"我们第一次发现它"
@@ -31,6 +36,16 @@ from new_flags import load_prev_items, mark_new
 
 
 OUT_DIR = Path("docs/data")
+LETTERS_INDEX = OUT_DIR / "letters" / "index.json"
+
+
+def load_letters():
+    if not LETTERS_INDEX.exists():
+        return []
+    letters = json.loads(LETTERS_INDEX.read_text(encoding="utf-8")).get("letters", [])
+    return [{"author": x["author"], "series": x["series"], "title": x["title"],
+             "link": x["link"], "date": x["date"], "links_count": x.get("links_count", 0)}
+            for x in letters if x.get("date") and x["date"] >= DIGEST_START_DATE[:10]]
 
 
 def item_dict(row):
@@ -74,7 +89,7 @@ def export():
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
 
-    months = defaultdict(lambda: {"items": [], "github_track": []})
+    months = defaultdict(lambda: {"items": [], "letters": [], "github_track": []})
 
     for row in conn.execute("""
         SELECT * FROM items
@@ -107,6 +122,9 @@ def export():
         entry["tracks"] = tracks
         months[month]["items"].append(entry)
 
+    for letter in load_letters():
+        months[letter["date"][:7]]["letters"].append(letter)
+
     for row in conn.execute("""
         SELECT * FROM repos
         WHERE ai_related = 1 AND worth_tier = 'high' AND first_seen_date >= ?
@@ -126,7 +144,9 @@ def export():
         # 高亮=跟上一份导出比这次才新出现的(见new_flags.py)，覆盖之前先读旧文件
         mark_new(data["items"], load_prev_items(path))
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"[OK] {path} — {len(data['items'])}条内容 github:{len(data['github_track'])}个")
+        data["letters"].sort(key=lambda x: x["date"], reverse=True)
+        print(f"[OK] {path} — {len(data['items'])}条内容 来信:{len(data['letters'])}期 "
+              f"github:{len(data['github_track'])}个")
 
     months_list = sorted(months.keys(), reverse=True)
     (OUT_DIR / "months.json").write_text(

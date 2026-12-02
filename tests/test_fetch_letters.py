@@ -117,5 +117,19 @@ class TestBenedictAtom(unittest.TestCase):
                          [(0, "https://techcrunch.com/x")])
 
 
+class TestBenedictArchiveLink(unittest.TestCase):
+    """真实的免费版邮件没有"在浏览器中查看"，链接全是跳转短链(2026-12-02，No. 671)。"""
+
+    def test_archive_link_from_campaign_id(self):
+        html_ = ("<p>Benedict's Newsletter NO. 671</p>"
+                 '<p><a href="https://us.list-manage.com/AbCdEf?e=1">LINK</a></p>'
+                 f'<a href="https://ben-evans.us6.list-manage.com/unsubscribe?u={MC_ID}&amp;id=4999ca107f'
+                 '&amp;t=b&amp;e=1&amp;c=f49d58e7a2">UNSUBSCRIBE</a>')
+        issue = parse_feed(atom(("Benedict's Newsletter: No. 671", "2026-12-01T20:13:13Z", html_)), BE)[0]
+        self.assertEqual(issue["link"],
+                         f"https://us6.campaign-archive.com/?u={MC_ID}&id=f49d58e7a2")
+        self.assertEqual(issue["links"], [])   # 短链全滤掉，外链改从存档页取(links_from_page)
+
+
 if __name__ == "__main__":
     unittest.main()

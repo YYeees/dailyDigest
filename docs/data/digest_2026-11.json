@@ -1059,6 +1059,32 @@
       "is_new": false
     }
   ],
+  "letters": [
+    {
+      "author": "Thorsten Ball",
+      "series": "Joy & Curiosity",
+      "title": "Joy & Curiosity #107",
+      "link": "https://registerspill.thorstenball.com/p/joy-and-curiosity-107",
+      "date": "2026-11-21",
+      "links_count": 18
+    },
+    {
+      "author": "Thorsten Ball",
+      "series": "Joy & Curiosity",
+      "title": "Joy & Curiosity #106",
+      "link": "https://registerspill.thorstenball.com/p/joy-and-curiosity-106",
+      "date": "2026-11-15",
+      "links_count": 32
+    },
+    {
+      "author": "Thorsten Ball",
+      "series": "Joy & Curiosity",
+      "title": "Joy & Curiosity #105",
+      "link": "https://registerspill.thorstenball.com/p/joy-and-curiosity-105",
+      "date": "2026-11-08",
+      "links_count": 16
+    }
+  ],
   "github_track": [
     {
       "full_name": "garrytan/gstack",
