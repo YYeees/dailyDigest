@@ -1,0 +1,20 @@
+# 准点触发 Daily Digest：Cloudflare Cron 按时到点，再调 GitHub 的 workflow_dispatch。
+# 原因：GitHub 自带的 schedule 常晚 5-14 小时，偶尔直接丢。部署见 cron-trigger/README.md。
+name = "digest-cron-trigger"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# 不开 *.workers.dev 地址：这个 Worker 只靠 cron 跑，不对外提供任何能触发跑批的 URL。
+workers_dev = false
+
+[triggers]
+# UTC 18:17 = 北京 2:17，跟 digest.yml 原来的主 cron 同一时刻
+crons = ["17 18 * * *"]
+
+[vars]
+REPO = "YYeees/dailyDigest"
+WORKFLOW = "digest.yml"
+REF = "main"
+
+# 机密：GITHUB_TOKEN（fine-grained PAT，只授权 YYeees/dailyDigest，Actions: Read and write）
+# 用 `npx wrangler secret put GITHUB_TOKEN` 设置，不进仓库。
