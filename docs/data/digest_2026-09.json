@@ -297,7 +297,7 @@
           "reason": "按正文判断，实操指南类"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Craig Mod",
@@ -664,7 +664,7 @@
           "reason": "讲怎么测/评估agent"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -890,7 +890,7 @@
           "reason": "按正文判断，实操指南类"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -1201,7 +1201,7 @@
           "reason": "按正文判断，实操指南类"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Boris Cherny",
@@ -1586,6 +1586,23 @@
         }
       ],
       "is_new": false
+    },
+    {
+      "person": "Henrik Karlsson",
+      "title": "Some remarks on being stuck, with digressions on David Hockney, developing style, and gardens",
+      "link": "https://www.henrikkarlsson.xyz/p/creative-block",
+      "date": "2026-09-10",
+      "first_seen": "2026-12-02T00:34:13.336444+00:00",
+      "source_type": "blog",
+      "summary": "Henrik坦白自己既充满创作能量又一篇文章也写不出来，像一百扇门都没有把手。他借画家David Hockney和花园的例子，讲怎样把卡住的原因说清楚，慢慢找到自己的风格。对写东西卡住过的人会很有共鸣。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "一手谈创作卡壳、风格形成，关联写作与自然生长"
+        }
+      ],
+      "is_new": true
     },
     {
       "person": "Latent Space",
@@ -2319,7 +2336,7 @@
           "reason": "讲怎么测/评估agent"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Martin Fowler",

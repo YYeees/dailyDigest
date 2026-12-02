@@ -110,7 +110,7 @@
           "reason": "讲怎么测/评估agent"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -144,7 +144,7 @@
           "reason": "按正文判断，实操指南类"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -390,6 +390,23 @@
       "is_new": false
     },
     {
+      "person": "Henrik Karlsson",
+      "title": "First we shape our feedback loops; then they shape us",
+      "link": "https://www.henrikkarlsson.xyz/p/feedback-loops",
+      "date": "2026-08-26",
+      "first_seen": "2026-12-02T00:34:13.337359+00:00",
+      "source_type": "blog",
+      "summary": "Henrik发现自己的写作在2019年突然进步很快，原因是那年开始给日记做索引。他的看法是，我们先塑造自己的反馈回路，然后这些回路再反过来塑造我们。想认真写东西或做笔记的人值得一读。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "一手经验：索引日记改变反馈回路，提升品味，踩中写作与认知系统"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Anthropic",
       "title": "Enabling independent research on how people use Claude",
       "link": "https://www.anthropic.com/research/enabling-independent-research",
@@ -421,7 +438,7 @@
           "reason": "按正文判断，实操指南类"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Martin Fowler",
@@ -601,7 +618,7 @@
           "reason": "按正文判断，实操指南类"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -1052,6 +1069,23 @@
         }
       ],
       "is_new": false
+    },
+    {
+      "person": "Henrik Karlsson",
+      "title": "On having more interesting ideas, pt. 2",
+      "link": "https://www.henrikkarlsson.xyz/p/interest-ideas-2",
+      "date": "2026-08-11",
+      "first_seen": "2026-12-02T00:34:13.337975+00:00",
+      "source_type": "blog",
+      "summary": "Henrik接着两年前的文章，又写了一批让自己有更多有趣想法的办法。比如故意给自己加上烦人的限制，拿丹麦电影运动Dogme 95的规则当例子，这些办法之间还会互相拉扯。适合想搞清楚自己为什么缺原创的人翻一翻。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "一手谈如何产生更有意思的想法，踩中上游原创与自然生长"
+        }
+      ],
+      "is_new": true
     },
     {
       "person": "Latent Space",

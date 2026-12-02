@@ -15,7 +15,7 @@
           "reason": "街拍旅行vlog，质朴的一手创作，沾周边领域"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -349,6 +349,23 @@
         }
       ],
       "is_new": false
+    },
+    {
+      "person": "Henrik Karlsson",
+      "title": "You learn more about writing from close reading than from writing advice",
+      "link": "https://www.henrikkarlsson.xyz/p/you-learn-more-about-writing-from",
+      "date": "2026-11-15",
+      "first_seen": "2026-12-02T00:34:13.333909+00:00",
+      "source_type": "blog",
+      "summary": "Henrik认为写作建议里那些抽象规则几乎没用，像是只写了“左转右转”的路线笔记。他的办法是精读好文章，文中以David Foster Wallace怎样让文章往前推进作例子。适合想练写作的人。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "一手写作经验：精读胜过写作建议，踩中写作与表达"
+        }
+      ],
+      "is_new": true
     },
     {
       "person": "Craig Mod",

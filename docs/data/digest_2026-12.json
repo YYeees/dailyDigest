@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-02T00:34:04.790053+00:00",
+      "source_type": "blog",
+      "summary": "Amazon在re:Invent上发布了开源权重模型Ergo，总参数1.1T，上下文最长1M。第三方评测里它是美国开源模型中得分最高的，但完成同样任务要多用十几倍的输出。价格和速度也是卖点，想跟进开源模型格局的人值得看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "新开源权重模型发布，讲清规格和价格并给出对比"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "date": "2026-12-01",
+      "first_seen": "2026-12-02T00:34:04.791298+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space采访了Google DeepMind的两位成员，聊Gemini 4怎样学会做真正的工程工作。内容包括不同任务该选哪个模型，以及为什么一个正确的补丁也可能不被合并。想了解agent做多天工程任务的人值得听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Gemini 4发布背景与agent工程能力的一手访谈，讲清楚怎么选模型"
+        }
+      ],
+      "is_new": true
+    }
+  ],
+  "github_track": []
+}
