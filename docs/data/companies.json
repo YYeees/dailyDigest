@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T00:35:19+00:00",
+ "updated_at": "2026-12-03T19:32:35+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -11,5 +11,71 @@
    "key": "openai"
   }
  ],
- "items": []
+ "items": [
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Looking back on the 2026 midterms",
+   "link": "https://www.anthropic.com/research/2026-midterms",
+   "date": "2026-12-03",
+   "summary": "Anthropic回顾了美国中期选举期间大家怎么用Claude，选举日当天大约一成对话和政治有关。多数人是来查投票信息，而在法官选举这类冷门选项上，更多人会请Claude帮忙权衡该投谁。想知道AI在公共事务里被怎么用，可以点开看。",
+   "image": "https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "The demand for frontier intelligence",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "date": "2026-12-02",
+   "summary": "OpenAI经济研究团队分析企业怎么用最强的推理模型，发现企业对它的请求量在几个月里涨了三倍多。工程和IT这类技术岗位用得最多，而基准测试进步越大的部门，用量涨得越快，但两者关系并不强。适合想了解企业到底在怎么用AI的人快速翻一下。",
+   "image": null,
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "Bringing dots to more people in ChatGPT",
+   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "date": "2026-12-02",
+   "summary": "OpenAI把主动式助手dots开放给全球ChatGPT Plus用户，它会长期记住你的偏好，在你开口之前就发现问题，比如账单涨价、商品降价可以申请退款。可以在ChatGPT、Slack里聊，也能通过iMessage联系，重要操作需要你批准。想知道AI助手往主动方向走到哪一步，可以点开看看。",
+   "image": null,
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-02",
+   "summary": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等八家公司联合发声，支持美国政府要求尽快迁移到抗量子密码标准。内容很短，核心就是呼吁各机构加速换掉现有的加密算法。结合同日AI实验室私下披露密码学发现的传闻，这件事值得留意后续。",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+   "link": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "date": "2026-12-02",
+   "summary": "Anthropic调查了大约2000位Claude用户，看他们的使用方式和生活状态有什么关系。结果是怎么用比用多少更重要，带着明确目的去用的人，状态往往更好。如果你在想自己和AI该保持什么距离，这篇可以对照着看。",
+   "image": "https://assets.claude.com/88a06e9ee9e95995aae05ded4557170f752e69de.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  }
+ ]
 }
