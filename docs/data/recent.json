@@ -1,6 +1,189 @@
 {
   "items": [
     {
+      "person": "Greg Isenberg",
+      "title": "Voice AI is getting too good",
+      "link": "https://www.youtube.com/watch?v=fEq_UxAnMVg",
+      "date": "2026-12-03",
+      "first_seen": "2026-12-03T19:31:15.017092+00:00",
+      "source_type": "youtube",
+      "summary": "Greg讨论语音AI已经好到什么程度，并给出了Google几款实时语音和翻译模型的试用链接。内容偏创业点子角度，适合想找语音AI切入点的人。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创作者推广与点评，偏轻量"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "date": "2026-12-03",
+      "first_seen": "2026-12-03T19:31:17.746697+00:00",
+      "source_type": "blog",
+      "summary": "美国国安局要求国家安全系统立刻加速迁移到抗量子密码，起因是前沿AI实验室私下披露了一些密码学发现。文章梳理了这几天的时间线，还提到各大公司联合表态，以及官方认为风险暂时还不到紧急的程度。想弄清这件事前后经过的话，这篇一次讲完。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI新闻汇总，宏观趋势"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Matthew Prince",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "date": "2026-12-03",
+      "first_seen": "2026-12-03T19:31:17.145644+00:00",
+      "source_type": "blog",
+      "summary": "Simon转引Cloudflare的CEO的话，说这次抗量子密码迁移的警告很重要，不要忽视，但细节暂时还不能公开。它是理解当天密码学警报的一手背景。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "转引一句话，信息量有限但关联当天热点"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与锚点无实质关联"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Looking back on the 2026 midterms",
+      "link": "https://www.anthropic.com/research/2026-midterms",
+      "date": "2026-12-03",
+      "first_seen": "2026-12-03T19:31:28.456112+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic回顾了美国中期选举期间大家怎么用Claude，选举日当天大约一成对话和政治有关。多数人是来查投票信息，而在法官选举这类冷门选项上，更多人会请Claude帮忙权衡该投谁。想知道AI在公共事务里被怎么用，可以点开看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "使用情况研究，偏宏观"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-03T19:31:17.145881+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Datasette插件介绍，与AI关系不大"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与锚点无实质关联"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette 1.0a47",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-03T19:31:17.145896+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与锚点无实质关联"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "OpenAI",
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-03T19:31:20.795234+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI经济研究团队分析企业怎么用最强的推理模型，发现企业对它的请求量在几个月里涨了三倍多。工程和IT这类技术岗位用得最多，而基准测试进步越大的部门，用量涨得越快，但两者关系并不强。适合想了解企业到底在怎么用AI的人快速翻一下。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "宏观使用趋势研究，偏商业叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
       "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
@@ -22,35 +205,82 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png"
+      "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "date": "2026-12-01",
-      "first_seen": "2026-12-02T00:34:03.555073+00:00",
+      "person": "OpenAI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-03T19:31:20.795847+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "OpenAI把主动式助手dots开放给全球ChatGPT Plus用户，它会长期记住你的偏好，在你开口之前就发现问题，比如账单涨价、商品降价可以申请退款。可以在ChatGPT、Slack里聊，也能通过iMessage联系，重要操作需要你批准。想知道AI助手往主动方向走到哪一步，可以点开看看。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "无实质关联"
+          "reason": "产品发布，影响日常用法但偏通稿"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-03T19:31:28.455774+00:00",
+      "source_type": "blog",
+      "summary": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等八家公司联合发声，支持美国政府要求尽快迁移到抗量子密码标准。内容很短，核心就是呼吁各机构加速换掉现有的加密算法。结合同日AI实验室私下披露密码学发现的传闻，这件事值得留意后续。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "行业联合声明，宏观叙事，信息量小"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "link": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-03T19:31:28.456891+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic调查了大约2000位Claude用户，看他们的使用方式和生活状态有什么关系。结果是怎么用比用多少更重要，带着明确目的去用的人，状态往往更好。如果你在想自己和AI该保持什么距离，这篇可以对照着看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "研究报告，偏宏观，非实操"
         },
         {
           "track": "anchor",
           "tier": "medium",
-          "reason": "无实质关联"
+          "reason": "沾“认知系统不能外包”的边，但是机构研究不是一手反思"
         }
       ],
       "tiers": {
-        "ai": "low",
-        "anchor": "low",
+        "ai": "medium",
+        "anchor": "medium",
         "eval": "low"
       },
-      "is_company": false,
+      "is_company": true,
       "paywalled": false,
       "is_new": true
     },
@@ -76,65 +306,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "ty 1.0",
-      "link": "https://simonwillison.net/2026/Dec/1/ty/",
-      "date": "2026-12-01",
-      "first_seen": "2026-12-02T00:34:03.555309+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "无实质关联"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无实质关联"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "date": "2026-12-01",
-      "first_seen": "2026-12-02T00:34:03.555332+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "协议更新，与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无实质关联"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -163,8 +335,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -188,36 +359,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Quoting Josh Dunsterville",
-      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-      "date": "2026-12-01",
-      "first_seen": "2026-12-02T00:34:03.555349+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "段子"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无实质关联"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Ethan Mollick",
@@ -366,8 +508,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -415,8 +556,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -518,141 +658,6 @@
       "tiers": {
         "ai": "medium",
         "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "link": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-      "date": "2026-11-25",
-      "first_seen": "2026-11-26T01:46:45.485825+00:00",
-      "source_type": "blog",
-      "summary": "Thariq Shihipar聊用编程agent以后，软件可以便宜到成批生产，同时人反而有更多时间把一件东西做得顺手。他用自己做的格斗游戏和Mac工具举例，讲他对agent看法的改变。关心怎么和agent共同做东西的人值得听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "编程agent实战与个人软件的访谈，偏理念和演示"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "谈软件作为手艺、人在其中的品味，和人机协作主题相连，清单外但值得注意"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-      "link": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
-      "date": "2026-11-25",
-      "first_seen": "2026-11-26T01:46:45.486252+00:00",
-      "source_type": "blog",
-      "summary": "这期AINews汇总了十一月AI辅助数学研究的进展，包括矩阵乘法指数的新结论和几份证明。文中也提到有论文因符号错误被撤回，说明论文数量会掩盖质量问题。同时预告了Thariq转去OpenAI的访谈。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI数学证明进展汇总，需要较强专业背景才看得懂"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Dan Koe",
-      "title": "The deep work routine that changed my life",
-      "link": "https://letters.thedankoe.com/p/the-deep-work-routine-that-changed-651",
-      "date": "2026-11-25",
-      "first_seen": "2026-11-26T01:46:43.075132+00:00",
-      "source_type": "blog",
-      "summary": "Dan Koe讲他的深度工作方法，核心是每天早上拿出一小时，只做最能推进理想生活的那件事，坚持半年以上。文章先讲为什么忙碌的人总做不成，最后才给出具体的做法。偏成功学口吻，但想养成专注习惯的人可以参考。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "high",
-          "reason": "谈深度专注与每天留一小时给自己，沾慢与清净的边，但带强烈个人品牌与成功学色彩"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "link": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-      "date": "2026-11-25",
-      "first_seen": "2026-11-26T01:46:45.487115+00:00",
-      "source_type": "blog",
-      "summary": "这期AINews的主题是谷歌Gemini 4系列，尤其是Neon在榜单和实际使用中口碑很好，大家开始重新看待谷歌作为前沿模型厂商的地位。内容以社区反应汇总为主。想快速了解最近模型格局的人可以扫一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "模型发布周报，Gemini 4系列表现受关注，偏新闻汇总"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Hugo Bowne-Anderson",
-      "title": "What Happens to the Org Chart When Agents Do the Work?",
-      "link": "https://hugobowne.substack.com/p/what-the-amish-can-teach-us-about",
-      "date": "2026-11-25",
-      "first_seen": "2026-11-30T00:09:41.581800+00:00",
-      "source_type": "blog",
-      "summary": "Hugo在一场分享里讲了同时指挥好几个agent是什么体验，他每天跟六到八个agent干活，到上午就累垮了，因为所有决定最后都要自己一个个做。他提的办法是先想清楚哪些事agent能自己检查，让它回来时带着证据，而不是人去盯过程。如果你也在被agent的产出追着跑，这篇能帮你想想该把关的点放在哪。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲同时指挥多个agent的实际负担和组织方式，偏经验谈和观点，有可借鉴的做法但不是直接的操作指南"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "触及认知系统不能外包和人在agent时代的判断负荷，是作者一手经历，但主题偏组织管理"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "提到验证驱动开发和让agent自己出证据，沾测试实践在agent时代怎么变，但偏轻"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
         "eval": "medium"
       },
       "is_company": false,
