@@ -20,7 +20,8 @@ permissions:
 
 jobs:
   # 两个cron谁先到谁跑，后到的那个跳过。判据是logs/digest.jsonl最后一条digest记录的时间：
-  # 只有真正跑过Claude的run才会写这条(记账步骤always()执行，跑挂了也写)，被跳过的run不写。
+  # 只认is_error=false的记录：被跳过的run不写记录；跑挂了的run会写(记账步骤always())但is_error=true，
+  # 不算数，让下一次触发重试。(2026-12-05/06订阅过期两天连挂，旧逻辑把失败也算"已跑"，兜底就没补上。)
   # 手动触发(workflow_dispatch)不受限，永远跑。
   # 窗口取20小时：Worker每天18:17准点dispatch，GitHub schedule最晚拖过14小时仍要能认出"今天已跑"；
   # 而Worker哪天没成功时，上一次真跑是~24小时前，兜底照常跑。
@@ -50,7 +51,7 @@ jobs:
                       e = json.loads(line)
                   except ValueError:
                       continue
-                  if e.get("label") == "digest" and e.get("timestamp"):
+                  if e.get("label") == "digest" and e.get("timestamp") and e.get("is_error") is False:
                       last = e["timestamp"]
           recent = last and datetime.now(timezone.utc) - datetime.fromisoformat(last) < timedelta(hours=20)
           print(f"run={'false' if recent else 'true'}")
