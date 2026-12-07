@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T00:00:27+00:00",
+ "updated_at": "2026-12-07T00:13:48+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -466,6 +466,13 @@
    "bio": "吴恩达。Coursera 联合创始人，DeepLearning.AI 和 AI Fund 的创办人，曾带领 Google Brain、做过百度首席科学家。每周在 The Batch 写一封「Dear friends」，讲 AI 工程、产品和职业。",
    "tracks": [
     {
+     "title": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
+     "link": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning",
+     "date": "2026-12-04",
+     "kind": "blog",
+     "note": "吴恩达介绍DeepLearning.AI新上线的课程，教你用大约一小时搭一个agent harness，也就是包在大模型外面提供上下文、工具和护栏的那层代码。课程里有个练习环境，一边让你让编程agent动手搭，一边有AI向导在旁边提示。想入门agent搭建可以试试。"
+    },
+    {
      "title": "Changing Problems and Solutions in 2026 and Beyond",
      "link": "https://www.deeplearning.ai/the-batch/gratitude-for-the-ai-community",
      "date": "2026-11-27",
@@ -527,18 +534,11 @@
      "date": "2026-10-02",
      "kind": "blog",
      "note": ""
-    },
-    {
-     "title": "Adjust Your Tactics to Fit Your Project's Maturity",
-     "link": "https://www.deeplearning.ai/the-batch/what-stage-is-your-project-takeaways-for-ai-engineering",
-     "date": "2026-09-25",
-     "kind": "blog",
-     "note": "吴恩达总结了一个很难学的能力：判断项目现在处在哪个阶段，再选合适的打法。从零到一的早期项目和成熟项目，做法几乎相反。这是他技能地图系列的收尾，篇幅短，很快能读完。"
     }
    ],
-   "latest": "2026-11-27",
-   "latest_title": "Changing Problems and Solutions in 2026 and Beyond",
-   "latest_link": "https://www.deeplearning.ai/the-batch/gratitude-for-the-ai-community"
+   "latest": "2026-12-04",
+   "latest_title": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
+   "latest_link": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning"
   },
   {
    "person": "Benedict Evans",
@@ -634,6 +634,13 @@
    "bio": "瑞典的随笔作者，写 Escaping Flatland。写怎么写作、怎么注意、怎么养孩子、怎么过一种有意思的生活——慢慢读，常常会改变你看事情的角度。",
    "tracks": [
     {
+     "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushing, crushing boredom",
+     "link": "https://www.henrikkarlsson.xyz/p/boredom",
+     "date": "2026-12-06",
+     "kind": "blog",
+     "note": "作者回忆自己十几年前在地下室的无窗隔间里连续十二个小时读文件的经历，借华莱士的话谈无聊如何通向专注和对活着的感激。这是一篇很个人的反思。想看看注意力和意义怎么相连的人值得读。"
+    },
+    {
      "title": "You learn more about writing from close reading than from writing advice",
      "link": "https://www.henrikkarlsson.xyz/p/you-learn-more-about-writing-from",
      "date": "2026-11-15",
@@ -695,18 +702,11 @@
      "date": "2026-07-29",
      "kind": "blog",
      "note": "Henrik和妻子Johanna以对话的形式回顾两次生孩子的经历，从一位助产士的几句指导怎样彻底改变了体验谈起。他们聊到把痛苦硬扛过去和学会掌控它之间的差别，也聊到想把事情做得更好的那种停不下来的劲头。对关心人如何自处的读者，这是一篇很具体的一手经历。"
-    },
-    {
-     "title": "How can we rejuvenate the social fabric?",
-     "link": "https://www.henrikkarlsson.xyz/p/how-can-we-rejuvenate-the-social",
-     "date": "2026-07-08",
-     "kind": "blog",
-     "note": ""
     }
    ],
-   "latest": "2026-11-15",
-   "latest_title": "You learn more about writing from close reading than from writing advice",
-   "latest_link": "https://www.henrikkarlsson.xyz/p/you-learn-more-about-writing-from"
+   "latest": "2026-12-06",
+   "latest_title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushing, crushing boredom",
+   "latest_link": "https://www.henrikkarlsson.xyz/p/boredom"
   },
   {
    "person": "Paul Ford",

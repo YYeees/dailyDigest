@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T00:00:28+00:00",
+ "updated_at": "2026-12-07T00:13:50+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,32 @@
   }
  ],
  "items": [
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-05",
+   "summary": "Anthropic和OpenAI联合发声明，说双方在测试未发布模型时各自发现了互联网加密算法里的数学弱点。声明强调这些不影响现行的后量子标准，也不构成眼前威胁，已经报告给美国政府。想知道AI在安全领域发现了什么可以看看。",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "date": "2026-12-04",
+   "summary": "Anthropic的联合创始人Kaplan公布了公司的预训练损失曲线，并讨论用损失来衡量前沿模型进展的好处和局限。他的核心观点是单看损失不够，要配合别的能力指标一起看。想了解各家实验室怎么给模型进展设“刹车线”的话可以读。",
+   "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
   {
    "company": "Anthropic",
    "key": "anthropic",
