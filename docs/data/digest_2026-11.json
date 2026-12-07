@@ -1102,7 +1102,7 @@
       "language": "Jupyter Notebook",
       "difficulty": "advanced",
       "recommend_reason": "Sebastian Raschka的经典项目，用PyTorch一步步从零实现类ChatGPT的LLM，配书和完整notebook。质量极高，但需要较深的深度学习背景，适合想真正理解模型内部机制时精读。",
-      "stars_total": 109305
+      "stars_total": 109647
     },
     {
       "full_name": "Leonxlnx/taste-skill",
@@ -1138,7 +1138,7 @@
       "language": "Python",
       "difficulty": "intermediate",
       "recommend_reason": "让agent跨Reddit、X、YouTube、HN、Polymarket检索某话题并按互动/真金白银信号综合排序的skill，代码、测试、CI齐全，多宿主打包。是'给agent补充最新社区上下文'的代表性实现。",
-      "stars_total": 77607
+      "stars_total": 81525
     }
   ]
 }

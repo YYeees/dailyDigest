@@ -1,17 +1,43 @@
 {
   "items": [
     {
-      "full_name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具",
-      "language": "Python",
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and VPS.",
+      "language": "TypeScript",
+      "difficulty": "intermediate",
+      "worth_tier": "high",
+      "recommend_reason": "面向多AI编程代理(Claude Code、Codex、Cursor等30+)并行编排的Agent开发环境，支持在独立git worktree中同时运行多个代理、跨桌面/移动/远程SSH使用，并带终端分屏、设计模式检查、GitHub/Linear集成等丰富IDE功能。8753次提交、多平台原生实现说明工程扎实，代表了\"多智能体并行开发工作流\"这一新兴实践的优秀样本。",
+      "first_seen_date": "2026-08-15",
+      "stars_total": 160839,
+      "stars_period": 15240,
+      "last_snapshot_date": "2026-12-07"
+    },
+    {
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "difficulty": "intermediate",
+      "worth_tier": "high",
+      "recommend_reason": "面向编码agent的方法论框架，把brainstorm-plan-TDD-review-merge整个软件开发流程结构化为可执行的skill库，支持14+个agent平台。文档专业、有实际skill实现和测试框架，体现出真实的工程严谨性，是“AI辅助软件开发方法论”方向有代表性的学习样本。",
+      "first_seen_date": "2026-09-14",
+      "stars_total": 334005,
+      "stars_period": 5642,
+      "last_snapshot_date": "2026-12-07"
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "The context API to search, scrape, and interact with the web at scale. 🔥",
+      "language": "TypeScript",
       "difficulty": "beginner",
       "worth_tier": "high",
-      "recommend_reason": "面向长视频自动找亮点剪短视频的桌面/Web/CLI三合一工具，用字幕或多模态视觉分析给片段打分选出“高光”，支持云端(Qwen/OpenAI/Gemini等)或本地(Ollama/LM Studio)模型，剪辑渲染留在本地、只有分析样本上云。功能齐全、多平台发布，是“AI辅助内容创作”类应用里可直接上手用的代表。",
-      "first_seen_date": "2026-09-28",
-      "stars_total": 18803,
-      "stars_period": 5298,
-      "last_snapshot_date": "2026-11-30"
+      "recommend_reason": "面向AI应用的网页搜索/抓取/交互API平台，将网页转为LLM友好的Markdown/JSON格式，并提供Agent式自主数据采集能力。多语言SDK(Python/Node/Go/Java等)、CLI、MCP集成一应俱全，开源(AGPL)加云服务双模式，是当前RAG/Agent应用构建网页数据管道时的代表性优秀工具，生态成熟度高。",
+      "first_seen_date": "2026-08-15",
+      "stars_total": 217639,
+      "stars_period": 5019,
+      "last_snapshot_date": "2026-12-07"
     },
     {
       "full_name": "mvanhorn/last30days-skill",
@@ -22,61 +48,35 @@
       "worth_tier": "high",
       "recommend_reason": "让agent跨Reddit、X、YouTube、HN、Polymarket检索某话题并按互动/真金白银信号综合排序的skill，代码、测试、CI齐全，多宿主打包。是'给agent补充最新社区上下文'的代表性实现。",
       "first_seen_date": "2026-11-16",
-      "stars_total": 77607,
-      "stars_period": 4898,
-      "last_snapshot_date": "2026-11-30"
+      "stars_total": 81525,
+      "stars_period": 4233,
+      "last_snapshot_date": "2026-12-07"
     },
     {
-      "full_name": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 Train a 64M-parameter LLM from scratch in just 2h!",
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具",
       "language": "Python",
       "difficulty": "beginner",
       "worth_tier": "high",
-      "recommend_reason": "MiniMind让用户能用单张GPU、约3美元成本、2小时内从零训练一个6400万参数的语言模型，完整覆盖预训练、SFT、LoRA、蒸馏、DPO/PPO/GRPO强化学习等全流程，架构对齐Qwen3（RoPE+SwiGLU+预归一化）。项目坦诚讨论了小模型的能力局限和RL奖励稀疏问题，教学意图明确、文档详尽，是理解LLM训练全链路最好的平民化入门项目之一，非常适合AI实践学习者上手。",
-      "first_seen_date": "2026-09-07",
-      "stars_total": 73100,
-      "stars_period": 4471,
-      "last_snapshot_date": "2026-11-30"
+      "recommend_reason": "面向长视频自动找亮点剪短视频的桌面/Web/CLI三合一工具，用字幕或多模态视觉分析给片段打分选出“高光”，支持云端(Qwen/OpenAI/Gemini等)或本地(Ollama/LM Studio)模型，剪辑渲染留在本地、只有分析样本上云。功能齐全、多平台发布，是“AI辅助内容创作”类应用里可直接上手用的代表。",
+      "first_seen_date": "2026-09-28",
+      "stars_total": 22737,
+      "stars_period": 4162,
+      "last_snapshot_date": "2026-12-07"
     },
     {
-      "full_name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "difficulty": "beginner",
-      "worth_tier": "high",
-      "recommend_reason": "Anthropic官方维护的Agent Skills参考库，用Markdown+YAML就能定义Claude可动态加载的技能，门槛很低。包含48+个覆盖创意、文档处理、企业工作流的示例，部分（如docx/pdf处理）附带可读源码。是理解Claude技能扩展机制、学习如何给AI助手写可复用指令模块的权威一手资料，不是玩具项目。",
-      "first_seen_date": "2026-08-15",
-      "stars_total": 202404,
-      "stars_period": 3478,
-      "last_snapshot_date": "2026-11-30"
-    },
-    {
-      "full_name": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "language": "TypeScript",
-      "difficulty": "beginner",
-      "worth_tier": "high",
-      "recommend_reason": "把本机 Claude、Codex 和 Grok 组织成聊天联系人式的代理团队，提供操作批准、共享频道和可导入团队配置。README 给出桌面安装、已有登录复用及可选云电脑的清楚路径，适合尝试多代理协作；不同系统的电脑控制能力仍有差异，云电脑和应用连接也依赖第三方服务。",
-      "first_seen_date": "2026-11-02",
-      "stars_total": 29122,
-      "stars_period": 2355,
-      "last_snapshot_date": "2026-11-30"
-    },
-    {
-      "full_name": "n8n-io/nod",
-      "url": "https://github.com/n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
       "difficulty": "intermediate",
       "worth_tier": "high",
-      "recommend_reason": "n8n出品的开源本地个人Agent，自带Linux沙箱和Chromium浏览器，跨Gmail/日历/Slack等执行任务，行动前需用户批准。架构上把策略检查、凭证保险库、支出上限放在服务端而非prompt里，并公开了评测套件和自报的安全数据，是学习Agent安全边界与权限设计的好样本。仍是research preview，基准为模拟环境自测。",
-      "first_seen_date": "2026-11-30",
-      "stars_total": 5302,
-      "stars_period": 2065,
-      "last_snapshot_date": "2026-11-30"
+      "recommend_reason": "通过7阶段自动化流程(分析GUI源码→设计命令→用Click实现CLI→测试→文档→发布)把GIMP、Blender、LibreOffice等18款专业软件转换成Agent可控的命令行工具，已产出2464个通过的测试且给出具体案例(Blender生成3D模型、自动字幕等)，是\"让任意软件Agent-native化\"这一新范式的具体可复现实践，代表性强。",
+      "first_seen_date": "2026-08-15",
+      "stars_total": 71532,
+      "stars_period": 3567,
+      "last_snapshot_date": "2026-12-07"
     }
   ]
 }

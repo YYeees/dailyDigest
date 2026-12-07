@@ -84,5 +84,33 @@
       "links_count": 31
     }
   ],
-  "github_track": []
+  "github_track": [
+    {
+      "full_name": "yc-software/qm",
+      "url": "https://github.com/yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
+      "language": "TypeScript",
+      "difficulty": "intermediate",
+      "recommend_reason": "面向团队的开源多人Agent框架，可在Slack和网页端使用，自部署并接入自选模型。README有架构、安全模型、CLI和部署指南，并提供一键部署选项，是学习团队协作型Agent落地的好样本；自部署需Postgres与连接器凭证。",
+      "stars_total": 16443
+    },
+    {
+      "full_name": "WhiteTowerAI/ohmygame",
+      "url": "https://github.com/WhiteTowerAI/ohmygame",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
+      "language": "TypeScript",
+      "difficulty": "beginner",
+      "recommend_reason": "开源AI游戏工作室：描述游戏后Agent完成策划、美术、代码、自动试玩修复并发布链接。已有桌面安装包、插件体系和大量提交，可接Claude Code/Codex，是端到端Agent创作的代表样本；官方标注beta，仍较粗糙。",
+      "stars_total": 5656
+    },
+    {
+      "full_name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "difficulty": "beginner",
+      "recommend_reason": "Figma官方的MCP server使用指南，教Claude Code/Cursor等读取设计变量、组件和布局来生成代码。含各客户端配置、提示词与规则示例、最佳实践，多数一条命令接入，对设计到代码的AI实操很有参考价值。",
+      "stars_total": 2483
+    }
+  ]
 }
