@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Henrik Karlsson",
+      "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushing, crushing boredom",
+      "link": "https://www.henrikkarlsson.xyz/p/boredom",
+      "date": "2026-12-06",
+      "first_seen": "2026-12-07T00:12:36.939132+00:00",
+      "source_type": "blog",
+      "summary": "作者回忆自己十几年前在地下室的无窗隔间里连续十二个小时读文件的经历，借华莱士的话谈无聊如何通向专注和对活着的感激。这是一篇很个人的反思。想看看注意力和意义怎么相连的人值得读。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "作者一手经历与反思，从极度无聊走向对存在的感恩，贴近深度自我认识"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
       "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
@@ -15,7 +32,7 @@
           "reason": "新开源权重模型发布，讲清规格和价格并给出对比"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -30,6 +47,28 @@
           "track": "ai",
           "tier": "high",
           "reason": "Gemini 4发布背景与agent工程能力的一手访谈，讲清楚怎么选模型"
+        }
+      ],
+      "is_new": false
+    },
+    {
+      "person": "Hugo Bowne-Anderson",
+      "title": "Verification-Driven Development: How Do You Know Your Agent Got It Right?",
+      "link": "https://hugobowne.substack.com/p/verification-driven-development-how",
+      "date": "2026-12-01",
+      "first_seen": "2026-12-07T00:12:28.513720+00:00",
+      "source_type": "blog",
+      "summary": "这期节目讨论用AI agent写代码时，你怎么知道它做对了。几位嘉宾聊了什么时候靠确定性测试，什么时候让另一个agent来检查，什么时候必须交给人看。如果你在用AI写代码又担心悄悄出错，值得点开看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清楚用agent写代码时怎么验证结果，对日常用AI很实用"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "直接讨论确定性测试、agent验证和人工核对怎么分工"
         }
       ],
       "is_new": true

@@ -1,6 +1,290 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "The Case for AI Systems Engineering",
+      "link": "https://latent.space/p/aisys/",
+      "date": "2026-12-06",
+      "first_seen": "2026-12-07T00:12:27.562551+00:00",
+      "source_type": "blog",
+      "summary": "这是swyx在AI工程师大会上的演讲文字版，他对满天吹捧的AI工程话题有些厌倦，想从系统工程的角度讲讲AI工程。他认为AI带来的生产力确实在出现，比如模型实验室的人均收入翻了三倍。想听听较冷静的行业判断可以读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "swyx的AI工程长文，偏观点与方法论"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "提到系统思维和认知，与AI作为认知方式沾边"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "date": "2026-12-06",
+      "first_seen": "2026-12-07T00:12:27.076598+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Datasette应用演示视频，与AI无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Henrik Karlsson",
+      "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushing, crushing boredom",
+      "link": "https://www.henrikkarlsson.xyz/p/boredom",
+      "date": "2026-12-06",
+      "first_seen": "2026-12-07T00:12:36.939132+00:00",
+      "source_type": "blog",
+      "summary": "作者回忆自己十几年前在地下室的无窗隔间里连续十二个小时读文件的经历，借华莱士的话谈无聊如何通向专注和对活着的感激。这是一篇很个人的反思。想看看注意力和意义怎么相连的人值得读。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "作者一手经历与反思，从极度无聊走向对存在的感恩，贴近深度自我认识"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "high",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "date": "2026-12-06",
+      "first_seen": "2026-12-07T00:12:27.563616+00:00",
+      "source_type": "blog",
+      "summary": "这期节目请alphaXiv团队聊他们今年最想回头读的论文。话题包括递归语言模型、自蒸馏和更快的推理，每个人给出了自己的推荐。想找论文阅读清单的人可以收藏。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "年度论文推荐，偏研究层面，门槛较高"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-05",
+      "first_seen": "2026-12-07T00:12:35.681968+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic和OpenAI联合发声明，说双方在测试未发布模型时各自发现了互联网加密算法里的数学弱点。声明强调这些不影响现行的后量子标准，也不构成眼前威胁，已经报告给美国政府。想知道AI在安全领域发现了什么可以看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "官方联合声明，新闻性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-07T00:12:27.564995+00:00",
+      "source_type": "blog",
+      "summary": "这期节目采访Ode的技术负责人，这家公司拿到Anthropic等投资的十五亿美元，想用AI做服务外包。他们聊了代码变便宜以后怎么选项目、怎么保持小团队和怎么定价。关心AI怎么改变软件服务行业的人可以听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讲AI服务公司的商业模式，偏行业叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-07T00:12:27.570802+00:00",
+      "source_type": "blog",
+      "summary": "这期节目请到Artificial Analysis的两位创始人，聊他们重做的AI排行榜。新版把六成权重放在不公开题目或答案的评测上，因为各家实验室都在针对公开测试训练。想知道榜单分数还能信几分可以听听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讲AI排行榜重构，偏行业与评测观察"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "讲评测集私有化与榜单设计，沾边但偏结果报道"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Andrew Ng",
+      "title": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
+      "link": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-07T00:12:36.520414+00:00",
+      "source_type": "blog",
+      "summary": "吴恩达介绍DeepLearning.AI新上线的课程，教你用大约一小时搭一个agent harness，也就是包在大模型外面提供上下文、工具和护栏的那层代码。课程里有个练习环境，一边让你让编程agent动手搭，一边有AI向导在旁边提示。想入门agent搭建可以试试。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "推广自家agent harness课程，创作者自己的项目介绍"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "harness主题沾边，但内容是课程推广"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-07T00:12:27.571018+00:00",
+      "source_type": "blog",
+      "summary": "这是一期AI新闻简报，主要讲Cognition和Baseten两家公司各自拿到数十亿美元融资。Cognition称其年化收入已超过十四亿美元。想快速了解行业资本动向可以扫一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI行业融资新闻简报，偏宏观"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-07T00:12:27.571979+00:00",
+      "source_type": "blog",
+      "summary": "这期节目聊一个能加入Slack讨论和会议的AI机器人，嘉宾分享了他用它直接回答新人入职问题的经历。重点是机器人从回答问题走到参与会议和跟进工作。想看团队里AI助手能做到什么程度可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Grok Bot的企业协作实战，偏演示性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-07T00:12:35.677695+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic的联合创始人Kaplan公布了公司的预训练损失曲线，并讨论用损失来衡量前沿模型进展的好处和局限。他的核心观点是单看损失不够，要配合别的能力指标一起看。想了解各家实验室怎么给模型进展设“刹车线”的话可以读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Anthropic公布预训练损失曲线，偏研究层面，门槛较高"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Greg Isenberg",
       "title": "Voice AI is getting too good",
       "link": "https://www.youtube.com/watch?v=fEq_UxAnMVg",
@@ -22,7 +306,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -46,36 +330,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Quoting Matthew Prince",
-      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "date": "2026-12-03",
-      "first_seen": "2026-12-03T19:31:17.145644+00:00",
-      "source_type": "blog",
-      "summary": "Simon转引Cloudflare的CEO的话，说这次抗量子密码迁移的警告很重要，不要忽视，但细节暂时还不能公开。它是理解当天密码学警报的一手背景。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "转引一句话，信息量有限但关联当天热点"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与锚点无实质关联"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -99,61 +354,32 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "person": "Hugo Bowne-Anderson",
+      "title": "Data Science in AI: The Rise of the AI Scientist",
+      "link": "https://hugobowne.substack.com/p/data-science-in-ai-the-rise-of-the",
       "date": "2026-12-02",
-      "first_seen": "2026-12-03T19:31:17.145881+00:00",
+      "first_seen": "2026-12-07T00:12:28.511936+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "这篇是播客内容的文字整理，讲为什么做AI产品更需要数据科学的功底。里面提到通过看单条运行记录发现错误，以及怎样判断模型是否真的好用。适合想了解评测思路的人先扫一眼。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "Datasette插件介绍，与AI关系不大"
+          "reason": "讲数据科学技能在AI开发中的价值，偏访谈整理"
         },
         {
-          "track": "anchor",
+          "track": "eval",
           "tier": "medium",
-          "reason": "与锚点无实质关联"
+          "reason": "提到看trace找错误和做可验证的AI产品，沾评测但偏概述"
         }
       ],
       "tiers": {
-        "ai": "low",
+        "ai": "medium",
         "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette 1.0a47",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "date": "2026-12-02",
-      "first_seen": "2026-12-03T19:31:17.145896+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新日志"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与锚点无实质关联"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
+        "eval": "medium"
       },
       "is_company": false,
       "paywalled": false,
@@ -181,7 +407,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -205,8 +431,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -230,7 +455,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -254,7 +479,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -283,7 +508,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Lex Fridman",
@@ -336,8 +561,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -362,6 +586,40 @@
       "is_company": false,
       "paywalled": false,
       "is_new": false
+    },
+    {
+      "person": "Hugo Bowne-Anderson",
+      "title": "Verification-Driven Development: How Do You Know Your Agent Got It Right?",
+      "link": "https://hugobowne.substack.com/p/verification-driven-development-how",
+      "date": "2026-12-01",
+      "first_seen": "2026-12-07T00:12:28.513720+00:00",
+      "source_type": "blog",
+      "summary": "这期节目讨论用AI agent写代码时，你怎么知道它做对了。几位嘉宾聊了什么时候靠确定性测试，什么时候让另一个agent来检查，什么时候必须交给人看。如果你在用AI写代码又担心悄悄出错，值得点开看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清楚用agent写代码时怎么验证结果，对日常用AI很实用"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及认知不能外包，自己要能判断对错，但偏实操"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "直接讨论确定性测试、agent验证和人工核对怎么分工"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "high"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
     },
     {
       "person": "Ethan Mollick",
@@ -477,186 +735,6 @@
           "track": "eval",
           "tier": "medium",
           "reason": "涉及用真实用户反馈做持续评测，但偏轻"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "date": "2026-11-29",
-      "first_seen": "2026-11-30T00:09:39.993210+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison第二次上Lenny的播客，聊过去一年编码agent把软件工程改成了什么样。他的看法是只有敲代码这一项在消失，判断做什么、怎么权衡、怎么保证安全这些工程师的责任还在，正因为有这些功底他才用得快。文章附了带时间点的话题索引，可以直接挑感兴趣的段落听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Simon谈过去一年编码agent如何改变软件工程，面向工程师且好懂，附话题索引方便挑着看"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "medium",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
-    },
-    {
-      "person": "Dan Koe",
-      "title": "Bonus: The One-Person Business Starter Pack",
-      "link": "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter",
-      "date": "2026-11-29",
-      "first_seen": "2026-11-30T00:09:38.599587+00:00",
-      "source_type": "blog",
-      "summary": "Dan Koe趁黑色星期五发的一期附赠内容，主题是一人公司的入门资料包。目前只能看到一句促销性质的副标题，具体包含什么要点进去才知道。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "high",
-          "reason": "只有促销副标题，看不出与主干的连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "date": "2026-11-28",
-      "first_seen": "2026-11-28T23:39:31.283168+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison发现2026年下半年的新模型写代码画图已经很好用，比如让Gemini 4 Neon写一张1970年代风格的SVG海报，几轮修改后就很像样。关键好处是图是代码定义的，文字、元素都能直接改，不像图像模型那样只能整张重来。如果你常需要做图表、示意图或海报，这篇会改变你选工具的思路。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "讲清楚了用大模型写代码来生成海报、图表、游戏素材为什么比专门的图像模型更好改，有具体实例，直接影响日常怎么用AI做设计。"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "link": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-      "date": "2026-11-28",
-      "first_seen": "2026-11-28T23:39:32.151359+00:00",
-      "source_type": "blog",
-      "summary": "这期AI新闻简报把重点放在编程训练数据这门生意上，有好几家成立一年左右的公司，每年从前沿模型公司手里拿到约一亿美元的数据合同。配套播客请来G2i的CEO，讲工程师怎么设计任务、选起始数据、写验证器给结果打分，以及模型公司什么时候愿意多花钱买对手买不到的数据。想知道模型是怎么被训练出编程能力的，可以点开听听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AINews日报，主打编程训练数据市场的行业叙事，偏宏观，实操价值有限。"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
-      "date": "2026-11-27",
-      "first_seen": "2026-11-28T01:27:16.239057+00:00",
-      "source_type": "blog",
-      "summary": "这期播客聊的是前沿AI实验室怎么向外部买训练数据，嘉宾是做这门生意的G2i创始人。里面讲了好的训练任务该出得比模型现在的水平稍难一点，资深工程师怎么出题，又怎么写一个能给结果打分的验证程序。想知道模型背后的数据是怎么来的，可以听听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI训练数据市场的行业访谈，偏行业内幕，离日常使用AI较远"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "讲训练任务怎么设计、怎么做能打分的verifier，沾评测边但不是教怎么测"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Andrew Huberman",
-      "title": "OPINIONS ARE CONCEPTS. IF THEY ARE STRONGLY LINKED TO YOUR EGO, YOU WILL BE EASILY OFFENDED.",
-      "link": "https://www.youtube.com/shorts/Ji-N7w1BhMw",
-      "date": "2026-11-27",
-      "first_seen": "2026-11-28T01:27:13.032201+00:00",
-      "source_type": "youtube",
-      "summary": "Eckhart Tolle在Huberman的播客里谈到，观点只是一些概念，一旦跟自我绑得太紧，别人不同意你就容易被冒犯。反过来，被人夸得太舒服也是同一个信号。他的建议不是抽离或一直冥想，而是看清楚自己为什么会被某件事刺到。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "谈观点与自我认同的关系，沾根一深度自我认识的边，但是二手短视频片段"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-      "date": "2026-11-26",
-      "first_seen": "2026-11-27T01:43:56.859028+00:00",
-      "source_type": "blog",
-      "summary": "Clay的AI负责人聊他们怎么给任何agent都能用的销售获客工具打基础，现在一半的使用已经来自外部的Claude Code这类工具。里面讲了他们的agent从固定工具循环改成会写代码的agent，当初的评测为什么没抓到真实问题，以及为什么大多数公司太早去训练自己的模型。做agent产品或者关心评测的人可以听听他们踩过的坑。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Clay讲自家agent基础设施的工程经验，有实操价值但偏业务场景"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "提到早期用大模型当裁判的评测漏掉了真实用法，以及agent还不能调试别的agent，有讨论价值但不是系统的测试方法"
         }
       ],
       "tiers": {

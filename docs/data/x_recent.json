@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "person": "Amanda Askell",
+      "title": "I've been heads down for a bit, what did I miss?",
+      "link": "https://x.com/AmandaAskell/status/2129255966562722047",
+      "date": "2026-12-05",
+      "first_seen": "2026-12-07T00:12:38.380627+00:00",
+      "source_type": "x",
+      "summary": "Amanda Askell说自己埋头忙了一阵，问大家这段时间错过了什么。",
+      "tier": "low",
+      "text": "I've been heads down for a bit, what did I miss?",
+      "handle": "AmandaAskell",
+      "is_new": true
+    },
+    {
       "person": "Andrej Karpathy",
       "title": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress…",
       "link": "https://x.com/karpathy/status/2127439959070277764",
