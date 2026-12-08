@@ -2,6 +2,35 @@
   "items": [
     {
       "person": "Simon Willison",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "date": "2026-12-07",
+      "first_seen": "2026-12-08T18:18:47.315225+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison用一段视频演示他的命令行工具LLM今年最重要的两个新功能。一个是能把模型的思考过程用灰色字显示出来并记入日志，另一个是一条命令就能对接任何兼容OpenAI接口的服务，比如本地跑的小模型，连图片都能直接传。想在终端里随手试各种模型的人，值得看一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "LLM命令行工具的功能演示，有实操价值但偏工具介绍，需要一定命令行基础"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
       "date": "2026-12-07",
@@ -27,36 +56,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "date": "2026-12-07",
-      "first_seen": "2026-12-08T00:45:32.062224+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison转介了一份清单，专门列出Claude生成界面时常见的套路痕迹，比如页面顶部那种全大写的小标题、给每个工具都加一句“文件只在本地处理”。这份清单可以直接贴给agent，让它对自己做的页面查一遍。如果你常用AI做界面，值得拿来对照一下自己的作品。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "实用的小技巧，用清单审查AI生成界面的套路痕迹，但篇幅短，主要是转介绍"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -85,7 +85,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -138,8 +138,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -490,8 +489,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -621,67 +619,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
-    },
-    {
-      "person": "Google",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "date": "2026-12-01",
-      "first_seen": "2026-12-02T00:34:13.819868+00:00",
-      "source_type": "blog",
-      "summary": "Google给Antigravity加了一组科研文献定制功能，能把论文变成数据集，并生成经过引用核验的稿件。主要面向做科研的人。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Google工具新定制，偏科研用途"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
       "is_new": false
-    },
-    {
-      "person": "Hugo Bowne-Anderson",
-      "title": "Verification-Driven Development: How Do You Know Your Agent Got It Right?",
-      "link": "https://hugobowne.substack.com/p/verification-driven-development-how",
-      "date": "2026-12-01",
-      "first_seen": "2026-12-07T00:12:28.513720+00:00",
-      "source_type": "blog",
-      "summary": "这期节目讨论用AI agent写代码时，你怎么知道它做对了。几位嘉宾聊了什么时候靠确定性测试，什么时候让另一个agent来检查，什么时候必须交给人看。如果你在用AI写代码又担心悄悄出错，值得点开看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "讲清楚用agent写代码时怎么验证结果，对日常用AI很实用"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "涉及认知不能外包，自己要能判断对错，但偏实操"
-        },
-        {
-          "track": "eval",
-          "tier": "high",
-          "reason": "直接讨论确定性测试、agent验证和人工核对怎么分工"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "medium",
-        "eval": "high"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!09IJ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F227308882%2F15846310-ef31-4e54-9976-787bba104a92%2Ftranscoded-1796113587.png"
     }
   ]
 }
