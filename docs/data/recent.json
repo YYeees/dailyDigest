@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "date": "2026-12-07",
+      "first_seen": "2026-12-08T00:45:32.062002+00:00",
+      "source_type": "blog",
+      "summary": "Cohere发布了新的语音转写模型Transcribe 2，分完整版和轻量版，都是Apache 2.0开源。Simon Willison在手机上远程指挥电脑里的Claude Code，当天就做出了一个能上传音频、也能实时转写的网页应用。想看看用手机驱动编码agent、一上午做完一个小工具是什么体验，可以点开看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "新语音转写模型发布加上用手机远程操控Claude Code做出应用的实战，偏演示性质"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "date": "2026-12-07",
+      "first_seen": "2026-12-08T00:45:32.062224+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison转介了一份清单，专门列出Claude生成界面时常见的套路痕迹，比如页面顶部那种全大写的小标题、给每个工具都加一句“文件只在本地处理”。这份清单可以直接贴给agent，让它对自己做的页面查一遍。如果你常用AI做界面，值得拿来对照一下自己的作品。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "实用的小技巧，用清单审查AI生成界面的套路痕迹，但篇幅短，主要是转介绍"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Can coding agents accelerate social science?",
+      "link": "https://www.anthropic.com/research/social-science-rct",
+      "date": "2026-12-07",
+      "first_seen": "2026-12-08T00:45:40.157476+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic做了一次随机对照实验，给400位社会科学研究者免费用Claude Code，跟踪了半年。结果是他们多开了14%的实证项目，但论文提交和发表的数量并没有变多，研究者自己说瓶颈在数据和写作，不在写代码。想知道编码agent在科研里到底帮了多少，这篇是少见的有对照组的实测。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Anthropic发布的随机对照实验，讲编码agent对科研产出的影响，偏研究报告，对日常用法的指导有限"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及AI作为认知与工作方式，但是二手研究数据，不是一手反思"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "The Case for AI Systems Engineering",
       "link": "https://latent.space/p/aisys/",
@@ -27,36 +114,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "date": "2026-12-06",
-      "first_seen": "2026-12-07T00:12:27.076598+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Datasette应用演示视频，与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Henrik Karlsson",
@@ -80,8 +138,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -105,7 +162,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -129,7 +186,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -153,7 +210,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -182,7 +239,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Andrew Ng",
@@ -211,7 +268,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -235,7 +292,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -259,7 +316,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -283,7 +340,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -384,7 +441,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -432,8 +489,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -563,8 +619,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -619,132 +674,6 @@
         "ai": "high",
         "anchor": "medium",
         "eval": "high"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true,
-      "image": "https://substackcdn.com/image/fetch/$s_!09IJ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F227308882%2F15846310-ef31-4e54-9976-787bba104a92%2Ftranscoded-1796113587.png"
-    },
-    {
-      "person": "Ethan Mollick",
-      "title": "The Organizational AI Gap",
-      "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "date": "2026-11-30",
-      "first_seen": "2026-12-01T05:11:29.220404+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Mollick谈组织如何用好AI，宏观偏管理，实操性有限"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-      "date": "2026-11-30",
-      "first_seen": "2026-12-01T05:11:30.112893+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI行业宏观叙事与投资视角"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Open Source + AI is Creating Millionaires",
-      "link": "https://www.youtube.com/watch?v=MVUWsJIktdA",
-      "date": "2026-11-30",
-      "first_seen": "2026-12-01T05:11:27.367354+00:00",
-      "source_type": "youtube",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "开源商业模式讨论，沾AI但偏创业"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Teo Crawford",
-      "title": "I took a train to Italy (to do street photography).",
-      "link": "https://www.youtube.com/watch?v=je7lymeIceo",
-      "date": "2026-11-30",
-      "first_seen": "2026-12-01T05:11:27.271276+00:00",
-      "source_type": "youtube",
-      "summary": "Teo这期去意大利维罗纳做街头摄影，带着镜头一路走一路拍。是一条轻松的旅行视频，适合想看看他怎么观察街头的时候点开。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "high",
-          "reason": "街拍旅行vlog，质朴的一手创作，沾周边领域"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-      "link": "https://latent.space/p/canva/",
-      "date": "2026-11-30",
-      "first_seen": "2026-12-01T05:11:30.114624+00:00",
-      "source_type": "blog",
-      "summary": "Latent Space采访Canva的AI研究负责人，聊他们新发布的两个图像生成和编辑模型，以及怎么接入各种AI助手。里面讲到他们靠用户在编辑器里的细致操作来持续评测模型，比简单的点赞点踩信息多得多，也坦白了榜单名次很快就掉了下来。想了解传统软件公司怎么在大模型时代找位置，可以看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Canva谈自家图像模型、用户反馈评测和MCP，偏行业动态"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "涉及用真实用户反馈做持续评测，但偏轻"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
       },
       "is_company": false,
       "paywalled": false,
