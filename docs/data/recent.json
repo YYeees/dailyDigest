@@ -1,6 +1,160 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "link": "https://latent.space/p/apify/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-08T18:18:49.076135+00:00",
+      "source_type": "blog",
+      "summary": "这期访谈聊的是当agent自己掏钱买服务时会发生什么，比如agent要用一个按结果收费的爬虫，却不知道该先预付多少钱。嘉宾是Apify的CEO，他们十月份付给开发者的钱已经是去年同期的四倍。想看agent商业化走到哪一步的人可以听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "agent自己付费调用API的行业趋势访谈，偏宏观叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Dominate Content through Scale",
+      "link": "https://www.youtube.com/shorts/b-KMSH-P6RM",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-08T18:18:45.148101+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg请Composio的增长负责人讲怎么靠短视频做到三亿多次自然播放。思路是把内容拆成供给和需求，找到需求高的格式再批量复制，过程中用Claude和Composio的工作流找格式、剪视频。做产品想要流量的人可以当作一份打法参考。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "增长营销访谈，里面用到Claude工作流，但主题是内容分发，AI只是配角"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "link": "https://latent.space/p/time-travel/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-08T18:18:49.076653+00:00",
+      "source_type": "blog",
+      "summary": "这篇讲的是怎么用网页的历史版本来训练模型做预测，也就是让模型只看到某个时间点之前的网页，再回答之后会发生什么。文章对比了四家公司的做法，还采访了其中一家的产品负责人。想了解预测类模型数据从哪来的人可以读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讲用网页历史快照做模型后训练，偏技术和行业趋势，需要一定背景"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Google",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-08T18:18:58.310888+00:00",
+      "source_type": "blog",
+      "summary": "Google发布了图像模型Nano Banana 3，重点放在精确修改图片而不是从零生成。可以点选一个物体只改它，把一张平面图拆成背景、物体和文字几层，还能用色号换颜色、指定字体改文字。做设计或经常处理图片的人可以看看，已经能在Gemini应用里用上。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "前沿图像模型发布，讲清了新能力，但偏创作工具，对日常用AI工作流影响有限"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Unhobbling agent harnesses",
+      "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-08T18:18:57.378059+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic总结了搭agent时几种如今反而拖后腿的写法，比如让模型反复自查、给每一步都加审核、把规则写得过死。他们的实测里，多余的自查让每单成本涨了约23%，准确率却没提高，Claude Code自己也删掉了八成多的系统提示词。如果你在写CLAUDE.md或者搭agent，这篇能帮你判断哪些规则该删。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Anthropic官方讲清楚agent harness里哪些旧写法现在反而有害，直接影响怎么写提示词和搭agent，且附自查命令"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "贴近“护城河在harness”这条母题，但是官方博客的经验总结，不是作者个人的一手反思"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "用成本和准确率的对照实验检验harness写法，并建议改动前后自己跑eval，沾agent质量保障的边"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "medium"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-08T18:18:49.077600+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space盘点了今年值得读的AI论文，并带来悉尼NeurIPS大会的现场观察。里面有几位嘉宾各自推荐的一篇论文，比如用采样数据改进微调的做法，以及一种让模型学到更规整表示的方法。想跟上研究动向但没时间翻论文的人，可以先看这份清单挑着读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "年度论文盘点和NeurIPS现场报告，偏研究论文级别，需要技术背景"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Simon Willison",
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "link": "https://simonwillison.net/2026/Dec/7/llm/",
@@ -27,7 +181,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",

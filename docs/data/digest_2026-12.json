@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Anthropic",
+      "title": "Unhobbling agent harnesses",
+      "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-08T18:18:57.378059+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic总结了搭agent时几种如今反而拖后腿的写法，比如让模型反复自查、给每一步都加审核、把规则写得过死。他们的实测里，多余的自查让每单成本涨了约23%，准确率却没提高，Claude Code自己也删掉了八成多的系统提示词。如果你在写CLAUDE.md或者搭agent，这篇能帮你判断哪些规则该删。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Anthropic官方讲清楚agent harness里哪些旧写法现在反而有害，直接影响怎么写提示词和搭agent，且附自查命令"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Henrik Karlsson",
       "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushing, crushing boredom",
       "link": "https://www.henrikkarlsson.xyz/p/boredom",
@@ -15,7 +32,7 @@
           "reason": "作者一手经历与反思，从极度无聊走向对存在的感恩，贴近深度自我认识"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -71,7 +88,7 @@
           "reason": "直接讨论确定性测试、agent验证和人工核对怎么分工"
         }
       ],
-      "is_new": true
+      "is_new": false
     }
   ],
   "letters": [
