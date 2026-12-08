@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T00:46:16+00:00",
+ "updated_at": "2026-12-08T18:20:13+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -550,6 +550,13 @@
    "bio": "独立科技分析师，做过 a16z 合伙人，之前多年在做移动和媒体行业的研究分析。每周给近二十万人写一封周报，挑出一周里真正要紧的科技新闻，放进更长的历史和产业背景里讲。不追次日热点，看长期。",
    "tracks": [
     {
+     "title": "Benedict's Newsletter: No. 672",
+     "link": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id=bd85b2feb3",
+     "date": "2026-12-08",
+     "kind": "letter",
+     "note": "34 处去向"
+    },
+    {
      "title": "Benedict's Newsletter: No. 671",
      "link": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id=f49d58e7a2",
      "date": "2026-12-01",
@@ -611,18 +618,11 @@
      "date": "2025-03-14",
      "kind": "blog",
      "note": ""
-    },
-    {
-     "title": "Apple innovation and execution",
-     "link": "https://www.ben-evans.com/benedictevans/2025/3/13/apple-innovation-and-execution",
-     "date": "2025-03-14",
-     "kind": "blog",
-     "note": ""
     }
    ],
-   "latest": "2026-12-01",
-   "latest_title": "Benedict's Newsletter: No. 671",
-   "latest_link": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id=f49d58e7a2"
+   "latest": "2026-12-08",
+   "latest_title": "Benedict's Newsletter: No. 672",
+   "latest_link": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id=bd85b2feb3"
   },
   {
    "person": "Henrik Karlsson",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T00:46:18+00:00",
+ "updated_at": "2026-12-08T18:20:14+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,20 @@
   }
  ],
  "items": [
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Unhobbling agent harnesses",
+   "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "date": "2026-12-08",
+   "summary": "Anthropic总结了搭agent时几种如今反而拖后腿的写法，比如让模型反复自查、给每一步都加审核、把规则写得过死。他们的实测里，多余的自查让每单成本涨了约23%，准确率却没提高，Claude Code自己也删掉了八成多的系统提示词。如果你在写CLAUDE.md或者搭agent，这篇能帮你判断哪些规则该删。",
+   "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png",
+   "priority": "high",
+   "tags": [
+    "AI",
+    "Eval"
+   ]
+  },
   {
    "company": "Anthropic",
    "key": "anthropic",
