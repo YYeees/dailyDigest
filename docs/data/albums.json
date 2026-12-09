@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:20:13+00:00",
+ "updated_at": "2026-12-09T18:19:57+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -718,6 +718,13 @@
    "bio": "写软件和互联网的作家，写过那篇四万字的长文《What Is Code?》。和 Rich Ziade 先后合办了 Postlight 和 Aboard，每周在公司博客上写一篇：AI 怎么改变做软件这件事、网络还能是什么样，幽默又有人味。",
    "tracks": [
     {
+     "title": "Don’t Ship Software!",
+     "link": "https://aboard.com/dont-ship-software/",
+     "date": "2026-12-09",
+     "kind": "blog",
+     "note": "Aboard是一家替企业做软件的公司，Paul Ford发现软件做得比以前快三四倍以后，客户反而拿到手却迟迟不上线。他认为这是人对剧烈变化的本能怀疑，而不是技术问题。想看一线从业者怎么感受AI带来的变化，可以读一读。"
+    },
+    {
      "title": "Welcome to the Age of Receipts",
      "link": "https://aboard.com/welcome-to-the-age-of-receipts/",
      "date": "2026-11-18",
@@ -767,9 +774,9 @@
      "note": "Paul Ford说自己不让AI替他写文章，但每天读上千字AI生成的文字，比如按他要求筛选行业新闻的日报。他一路做下来，发现自己总是不知不觉做出了搜索引擎。重点是AI泛滥反而让这类工具变得必要。"
     }
    ],
-   "latest": "2026-11-18",
-   "latest_title": "Welcome to the Age of Receipts",
-   "latest_link": "https://aboard.com/welcome-to-the-age-of-receipts/"
+   "latest": "2026-12-09",
+   "latest_title": "Don’t Ship Software!",
+   "latest_link": "https://aboard.com/dont-ship-software/"
   }
  ]
 }

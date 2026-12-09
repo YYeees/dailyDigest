@@ -51,7 +51,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
     },
     {
       "person": "Simon Willison",
@@ -379,7 +380,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
     },
     {
       "person": "Anthropic",
@@ -408,7 +410,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png"
     },
     {
       "person": "Latent Space",
@@ -538,7 +541,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
     },
     {
       "person": "Latent Space",
