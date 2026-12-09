@@ -1,6 +1,257 @@
 {
   "items": [
     {
+      "person": "Paul Ford",
+      "title": "Don’t Ship Software!",
+      "link": "https://aboard.com/dont-ship-software/",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-09T18:18:48.906386+00:00",
+      "source_type": "blog",
+      "summary": "Aboard是一家替企业做软件的公司，Paul Ford发现软件做得比以前快三四倍以后，客户反而拿到手却迟迟不上线。他认为这是人对剧烈变化的本能怀疑，而不是技术问题。想看一线从业者怎么感受AI带来的变化，可以读一读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "对AI时代软件交付的观察，偏评论"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "构建者视角的一手经历，有洞察"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-09T18:18:36.583229+00:00",
+      "source_type": "blog",
+      "summary": "Google DeepMind发布了Nano Banana 3，最大的变化是生成的图片带可编辑的图层，只要聊天就能改，不用学复杂的修图软件。文章还提到它在编辑类榜单上排到第二，并且在可编辑矢量图上排第一，Adobe和Figma也是发布合作方。想知道图像生成接下来往哪走的话，这篇是个不错的入口。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Google新图像模型发布及行业影响，讲清楚了可编辑图层这个变化"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette 1.0a48",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-09T18:18:35.696193+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无关"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-09T18:18:35.696431+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "SQLite分享平台，与AI关系不大"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无关"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "The political economy of multi-agent governance",
+      "link": "https://www.anthropic.com/research/multi-agent-governance",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-09T18:18:47.974438+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic用政治经济学的眼光看一群AI agent一起干活时出现的问题，比如抢着耗尽共享资源、规则越来越多、互相等着对方。他们发现直接给agent明确具体的指令很管用，而用钱或惩罚这类激励手段常常没效果。做多agent系统的人可以看看，里面的失败案例很实在。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Anthropic研究，用政治经济学看多agent协作失败，需要一定背景"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "认知系统与协作的视角，清单外但值得注意"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-09T18:18:35.696494+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己的小工具教程视频"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无关"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Andrew Huberman",
+      "title": "Use Reflection to Unlock Creative Insights | Dr. Vinod Menon",
+      "link": "https://www.youtube.com/shorts/93EWjJL_Lxg",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-09T18:18:33.527803+00:00",
+      "source_type": "youtube",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "聊创造力与专注，沾根一的边但是二手访谈"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Earshot: speech to text that stays on your device",
+      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-09T18:18:35.696520+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison介绍了一个叫Earshot的工具，语音转文字全部在自己设备上完成，不用上传到云端。他前一天刚试过Cohere的小型转写模型，这个工具把它做成了能实时用的应用。关心本地跑模型、隐私的人可以点开看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "本地语音转文字工具介绍，沾AI边"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无关"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-09T18:18:35.696545+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic更新了使用政策，禁止用Claude去开发新的或更好的方法来破解被广泛使用的加密技术。这是一条很短的转引，Simon Willison只是把原文摘了出来。了解模型厂商在安全上划了哪条线可以扫一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Anthropic使用政策新增禁止破解密码学的条款，偏新闻简讯"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无关"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
       "link": "https://latent.space/p/apify/",
@@ -22,7 +273,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -46,7 +297,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -70,7 +321,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Google",
@@ -94,7 +345,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -128,8 +379,36 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
+      "is_new": false
+    },
+    {
+      "person": "Anthropic",
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "link": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-09T18:18:48.070608+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic讲他们的代码合并量增长到原来七倍以后，怎么决定哪些改动必须有人看。做法是用分类器给每个改动评估风险，低风险的自动化检查通过就放行，涉及账单和安全的才要两个人审。他们还用真实的事故和回滚来做评测集，回滚率因此降了大约三分之二，做测试和质量保障的人很值得细读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Anthropic一手讲AI时代代码合并量暴涨后如何分级审查，讲清楚做法"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "讲怎么用真实事故和回滚做评测集、在历史数据上验证自动化关卡，对测试实践有直接参考价值"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "high"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
     },
     {
       "person": "Latent Space",
@@ -153,65 +432,31 @@
       },
       "is_company": false,
       "paywalled": false,
+      "is_new": false
+    },
+    {
+      "person": "Anthropic",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-09T18:18:47.979437+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic讲了一位做星系研究的博士生怎么用Claude在公开的望远镜档案里找到一颗矮行星候选天体。他以前从没找过矮行星，靠让Claude帮忙检索和筛选图像完成，同一时间MIT的团队也独立发现了它。想看AI怎么让外行进入新领域做研究的话，值得点开看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Claude用于科研发现的案例，偏演示性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
       "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "link": "https://simonwillison.net/2026/Dec/7/llm/",
-      "date": "2026-12-07",
-      "first_seen": "2026-12-08T18:18:47.315225+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison用一段视频演示他的命令行工具LLM今年最重要的两个新功能。一个是能把模型的思考过程用灰色字显示出来并记入日志，另一个是一条命令就能对接任何兼容OpenAI接口的服务，比如本地跑的小模型，连图片都能直接传。想在终端里随手试各种模型的人，值得看一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "LLM命令行工具的功能演示，有实操价值但偏工具介绍，需要一定命令行基础"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Simon Willison",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "date": "2026-12-07",
-      "first_seen": "2026-12-08T00:45:32.062002+00:00",
-      "source_type": "blog",
-      "summary": "Cohere发布了新的语音转写模型Transcribe 2，分完整版和轻量版，都是Apache 2.0开源。Simon Willison在手机上远程指挥电脑里的Claude Code，当天就做出了一个能上传音频、也能实时转写的网页应用。想看看用手机驱动编码agent、一上午做完一个小工具是什么体验，可以点开看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "新语音转写模型发布加上用手机远程操控Claude Code做出应用的实战，偏演示性质"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与主干无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -293,8 +538,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -622,162 +866,6 @@
       "is_company": true,
       "paywalled": false,
       "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-      "date": "2026-12-02",
-      "first_seen": "2026-12-02T00:34:04.790053+00:00",
-      "source_type": "blog",
-      "summary": "Amazon在re:Invent上发布了开源权重模型Ergo，总参数1.1T，上下文最长1M。第三方评测里它是美国开源模型中得分最高的，但完成同样任务要多用十几倍的输出。价格和速度也是卖点，想跟进开源模型格局的人值得看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "新开源权重模型发布，讲清规格和价格并给出对比"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png"
-    },
-    {
-      "person": "OpenAI",
-      "title": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "date": "2026-12-02",
-      "first_seen": "2026-12-03T19:31:20.795847+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI把主动式助手dots开放给全球ChatGPT Plus用户，它会长期记住你的偏好，在你开口之前就发现问题，比如账单涨价、商品降价可以申请退款。可以在ChatGPT、Slack里聊，也能通过iMessage联系，重要操作需要你批准。想知道AI助手往主动方向走到哪一步，可以点开看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "产品发布，影响日常用法但偏通稿"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "date": "2026-12-02",
-      "first_seen": "2026-12-03T19:31:28.455774+00:00",
-      "source_type": "blog",
-      "summary": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等八家公司联合发声，支持美国政府要求尽快迁移到抗量子密码标准。内容很短，核心就是呼吁各机构加速换掉现有的加密算法。结合同日AI实验室私下披露密码学发现的传闻，这件事值得留意后续。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "行业联合声明，宏观叙事，信息量小"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
-      "link": "https://www.anthropic.com/research/wellbeing-ai-use",
-      "date": "2026-12-02",
-      "first_seen": "2026-12-03T19:31:28.456891+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic调查了大约2000位Claude用户，看他们的使用方式和生活状态有什么关系。结果是怎么用比用多少更重要，带着明确目的去用的人，状态往往更好。如果你在想自己和AI该保持什么距离，这篇可以对照着看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "研究报告，偏宏观，非实操"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "沾“认知系统不能外包”的边，但是机构研究不是一手反思"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Lex Fridman",
-      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
-      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
-      "date": "2026-12-01",
-      "first_seen": "2026-12-02T00:33:57.636116+00:00",
-      "source_type": "podcast",
-      "summary": "Lex Fridman采访了写出AI 2027的Daniel Kokotajlo，聊超级智能AI可能怎样发展，以及对人类文明意味着什么。偏宏观情景推演，想了解AI风险讨论的人可以听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "关于超级智能风险的宏观访谈"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-      "date": "2026-12-01",
-      "first_seen": "2026-12-02T00:34:04.791298+00:00",
-      "source_type": "blog",
-      "summary": "Latent Space采访了Google DeepMind的两位成员，聊Gemini 4怎样学会做真正的工程工作。内容包括不同任务该选哪个模型，以及为什么一个正确的补丁也可能不被合并。想了解agent做多天工程任务的人值得听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Gemini 4发布背景与agent工程能力的一手访谈，讲清楚怎么选模型"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "提到补丁正确但仍通不过可合并性检验，沾agent质量"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png"
     }
   ]
 }
