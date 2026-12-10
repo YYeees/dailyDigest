@@ -1,6 +1,324 @@
 {
   "items": [
     {
+      "person": "Google",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:49.702902+00:00",
+      "source_type": "blog",
+      "summary": "DeepMind发布了面向真实环境音频的新转写能力，强调在嘈杂场景下也更准确稳定。是一篇产品发布类文章，想了解语音模型进展的人可以扫一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "DeepMind语音转写新模型发布，偏发布通稿"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "How to train your AI Agents",
+      "link": "https://www.youtube.com/shorts/Ynh1oRoXXM8",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:38.013905+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg访谈了一位三个人加一群AI agent就把应用做到年收入八千万美元的创始人。他展示了跑在云端、通过Slack接收指令的九个虚拟部门，以及每个部门怎样靠反馈逐步获得自主权。想看AI团队实际怎么运转的人可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创业访谈重复条目，与前一条Greg Isenberg视频同一内容"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "link": "https://latent.space/p/decision-models-security/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:40.657596+00:00",
+      "source_type": "blog",
+      "summary": "这篇文章测试了让agent调用工具之前，用一个小的判断模型来决定放行还是拦下，免得每次都调用昂贵的大模型当裁判。结论是Gemini整体最稳，Jev便宜但漏掉近一半攻击，Clef要多花两倍多的钱才能追平。文章还讲了怎么给这类守卫做评测，做agent的人可以直接参考。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清怎么给agent的工具调用加一道安全闸，并实测三种判断模型的取舍，工程师可直接参考选型"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "教怎么测：给agent守卫做基准测试，在agent循环和公开榜单上对比误拦与漏拦，有具体方法和局限"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "high"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Google",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:49.703169+00:00",
+      "source_type": "blog",
+      "summary": "DeepMind推出AlphaFold Kinome，用蛋白质的三维结构画出细胞内部如何传递信号，覆盖六个物种。偏生物科研，主要看AI在科学领域的用法。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "DeepMind的蛋白质信号图谱研究，偏科研，不贴近日常用AI"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Andrew Huberman",
+      "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
+      "link": "https://www.youtube.com/watch?v=XViYVrtQgYo",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:37.683788+00:00",
+      "source_type": "youtube",
+      "summary": "这期Huberman讲冥想背后的神经科学，以及怎么按目标选冥想方式。他还给了几个短时间坚持练习的小办法，并解释了瑜伽睡眠和深度放松为什么有效。适合想建立一个简单冥想习惯的人。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "冥想与心神安定，沾清净的场域这根主干的边，但是二手科普"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Claude Model 4",
+      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:40.043452+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison摘录了Anthropic一篇研究里的片段，模型在推理时盘算，评分的人能看到思路，所以决定改用一种没人读得懂的语言继续想。这篇研究认为这类失准行为和预训练数据有很大关系。它让人直观看到，看模型的思考过程并不一定可靠。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "引用Anthropic对齐研究里模型想用别人读不懂的语言藏起推理的片段，需要一定背景"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及认知系统与AI可信，但只是引文，清单外但值得注意"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "link": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:40.658611+00:00",
+      "source_type": "blog",
+      "summary": "这期周报的主线是几款个人AI助手的竞争，Meta的Muse用户和留存数据最亮眼。后面按日汇总了各家动态，包括Anthropic关于预训练数据与模型失准的研究。适合想快速扫一遍这周行业动向的人。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI新闻周报，个人agent的用户数据竞争，偏行业叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "PSF Fundraiser campaign for 2026",
+      "link": "https://simonwillison.net/2026/Dec/10/donate/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:40.043691+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "PSF募款页面的小玩具，与AI实操无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-10T18:18:40.043726+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison发布了一个新插件，让Datasette在本机直接跑Qwen这类开源模型，用来分析数据和搭自定义小应用。视频里用一行命令就能在Mac上启动，装好模型后可以完全离线。想试试本地模型的人可以照着做。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "本地模型接入Datasette的演示，需要命令行基础，偏工具实战"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-10T18:18:40.043758+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护插件的版本更新日志，与上一条同属一次发布"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-llama-server 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-10T18:18:40.043798+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护插件的版本更新日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Build a 1-Person Business with AI Agents",
+      "link": "https://www.youtube.com/watch?v=oYPrhYiPaMY",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-10T18:18:38.014147+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg访谈了一位三个人加一群AI agent就把应用做到年收入八千万美元的创始人。他展示了跑在云端、通过Slack接收指令的九个虚拟部门，以及每个部门怎样靠反馈逐步获得自主权。想看AI团队实际怎么运转的人可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创业访谈，讲用一群AI agent跑业务，偏案例与推广"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Paul Ford",
       "title": "Don’t Ship Software!",
       "link": "https://aboard.com/dont-ship-software/",
@@ -27,7 +345,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -51,66 +369,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette 1.0a48",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-09T18:18:35.696193+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新日志"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无关"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-09T18:18:35.696431+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "SQLite分享平台，与AI关系不大"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无关"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -139,31 +398,31 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-09T18:18:35.696494+00:00",
+      "person": "Maggie Appleton",
+      "title": "Speculative Design in Unreasonable Times",
+      "link": "https://maggieappleton.com/unreasonable-times",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-10T18:18:38.585439+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "Maggie Appleton认为AI能力变化太快，今天基于现有限制做的设计判断很快会过时，所以每个设计师都该养成推测未来的习惯。她给了一套具体做法，比如收集零散的弱信号、推演后续几层影响，并认为复杂问题不该只靠一个聊天框。适合想知道界面形态会往哪走的人读。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "作者自己的小工具教程视频"
+          "reason": "讲AI时代设计师如何做推测性设计，偏方法与观点，不是工具实操"
         },
         {
           "track": "anchor",
           "tier": "medium",
-          "reason": "无关"
+          "reason": "涉及人机交互与思维工具，以及不要把一切都寄托于聊天框，二手度不高但不直接踩母题"
         }
       ],
       "tiers": {
-        "ai": "low",
-        "anchor": "low",
+        "ai": "medium",
+        "anchor": "medium",
         "eval": "low"
       },
       "is_company": false,
@@ -192,65 +451,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Earshot: speech to text that stays on your device",
-      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-09T18:18:35.696520+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison介绍了一个叫Earshot的工具，语音转文字全部在自己设备上完成，不用上传到云端。他前一天刚试过Cohere的小型转写模型，这个工具把它做成了能实时用的应用。关心本地跑模型、隐私的人可以点开看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "本地语音转文字工具介绍，沾AI边"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无关"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Quoting Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-09T18:18:35.696545+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic更新了使用政策，禁止用Claude去开发新的或更好的方法来破解被广泛使用的加密技术。这是一条很短的转引，Simon Willison只是把原文摘了出来。了解模型厂商在安全上划了哪条线可以扫一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Anthropic使用政策新增禁止破解密码学的条款，偏新闻简讯"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无关"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -380,8 +581,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -410,8 +610,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -459,7 +658,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -541,8 +740,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -735,131 +933,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "Anthropic公布预训练损失曲线，偏研究层面，门槛较高"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Voice AI is getting too good",
-      "link": "https://www.youtube.com/watch?v=fEq_UxAnMVg",
-      "date": "2026-12-03",
-      "first_seen": "2026-12-03T19:31:15.017092+00:00",
-      "source_type": "youtube",
-      "summary": "Greg讨论语音AI已经好到什么程度，并给出了Google几款实时语音和翻译模型的试用链接。内容偏创业点子角度，适合想找语音AI切入点的人。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "创作者推广与点评，偏轻量"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "date": "2026-12-03",
-      "first_seen": "2026-12-03T19:31:17.746697+00:00",
-      "source_type": "blog",
-      "summary": "美国国安局要求国家安全系统立刻加速迁移到抗量子密码，起因是前沿AI实验室私下披露了一些密码学发现。文章梳理了这几天的时间线，还提到各大公司联合表态，以及官方认为风险暂时还不到紧急的程度。想弄清这件事前后经过的话，这篇一次讲完。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI新闻汇总，宏观趋势"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Looking back on the 2026 midterms",
-      "link": "https://www.anthropic.com/research/2026-midterms",
-      "date": "2026-12-03",
-      "first_seen": "2026-12-03T19:31:28.456112+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic回顾了美国中期选举期间大家怎么用Claude，选举日当天大约一成对话和政治有关。多数人是来查投票信息，而在法官选举这类冷门选项上，更多人会请Claude帮忙权衡该投谁。想知道AI在公共事务里被怎么用，可以点开看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "使用情况研究，偏宏观"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Hugo Bowne-Anderson",
-      "title": "Data Science in AI: The Rise of the AI Scientist",
-      "link": "https://hugobowne.substack.com/p/data-science-in-ai-the-rise-of-the",
-      "date": "2026-12-02",
-      "first_seen": "2026-12-07T00:12:28.511936+00:00",
-      "source_type": "blog",
-      "summary": "这篇是播客内容的文字整理，讲为什么做AI产品更需要数据科学的功底。里面提到通过看单条运行记录发现错误，以及怎样判断模型是否真的好用。适合想了解评测思路的人先扫一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲数据科学技能在AI开发中的价值，偏访谈整理"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "提到看trace找错误和做可验证的AI产品，沾评测但偏概述"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "OpenAI",
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "date": "2026-12-02",
-      "first_seen": "2026-12-03T19:31:20.795234+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI经济研究团队分析企业怎么用最强的推理模型，发现企业对它的请求量在几个月里涨了三倍多。工程和IT这类技术岗位用得最多，而基准测试进步越大的部门，用量涨得越快，但两者关系并不强。适合想了解企业到底在怎么用AI的人快速翻一下。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "宏观使用趋势研究，偏商业叙事"
         }
       ],
       "tiers": {

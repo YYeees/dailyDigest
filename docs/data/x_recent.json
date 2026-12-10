@@ -2,6 +2,19 @@
   "items": [
     {
       "person": "Amanda Askell",
+      "title": "I think we should jointly agree to a moratorium on all personal and interpersonal problems until thi…",
+      "link": "https://x.com/AmandaAskell/status/2130754218630041755",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-10T18:18:52.305172+00:00",
+      "source_type": "x",
+      "summary": "Amanda Askell半开玩笑地提议，在AI这件大事搞定之前，大家先约定暂停处理所有个人和人际问题。",
+      "tier": "low",
+      "text": "I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.",
+      "handle": "AmandaAskell",
+      "is_new": true
+    },
+    {
+      "person": "Amanda Askell",
       "title": "I've been heads down for a bit, what did I miss?",
       "link": "https://x.com/AmandaAskell/status/2129255966562722047",
       "date": "2026-12-05",

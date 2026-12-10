@@ -2,6 +2,28 @@
   "items": [
     {
       "person": "Latent Space",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "link": "https://latent.space/p/decision-models-security/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10T18:18:40.657596+00:00",
+      "source_type": "blog",
+      "summary": "这篇文章测试了让agent调用工具之前，用一个小的判断模型来决定放行还是拦下，免得每次都调用昂贵的大模型当裁判。结论是Gemini整体最稳，Jev便宜但漏掉近一半攻击，Clef要多花两倍多的钱才能追平。文章还讲了怎么给这类守卫做评测，做agent的人可以直接参考。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清怎么给agent的工具调用加一道安全闸，并实测三种判断模型的取舍，工程师可直接参考选型"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "教怎么测：给agent守卫做基准测试，在agent循环和公开榜单上对比误拦与漏拦，有具体方法和局限"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
       "title": "[AINews] Nano Banana 3: Editability is All You Need",
       "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
       "date": "2026-12-09",
@@ -15,7 +37,7 @@
           "reason": "Google新图像模型发布及行业影响，讲清楚了可编辑图层这个变化"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -54,7 +76,7 @@
           "reason": "讲怎么用真实事故和回滚做评测集、在历史数据上验证自动化关卡，对测试实践有直接参考价值"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Henrik Karlsson",
