@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T18:19:57+00:00",
+ "updated_at": "2026-12-10T18:19:54+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -298,6 +298,13 @@
    "bio": "设计师、人类学者，自称「平庸的开发者」。她的「数字花园」里种着视觉随笔、笔记和设计模式，一边画一边写。现在在 GitHub Next 研究 AI 怎样改变写软件这件事。",
    "tracks": [
     {
+     "title": "Speculative Design in Unreasonable Times",
+     "link": "https://maggieappleton.com/unreasonable-times",
+     "date": "2026-12-09",
+     "kind": "blog",
+     "note": "Maggie Appleton认为AI能力变化太快，今天基于现有限制做的设计判断很快会过时，所以每个设计师都该养成推测未来的习惯。她给了一套具体做法，比如收集零散的弱信号、推演后续几层影响，并认为复杂问题不该只靠一个聊天框。适合想知道界面形态会往哪走的人读。"
+    },
+    {
      "title": "Fortune Telling and Speculative Design",
      "link": "https://maggieappleton.com/fortune-telling",
      "date": "2026-11-04",
@@ -359,18 +366,11 @@
      "date": "2026-04-12",
      "kind": "blog",
      "note": ""
-    },
-    {
-     "title": "Gas Town’s Agent Patterns, Design Bottlenecks, and Vibecoding at Scale",
-     "link": "https://maggieappleton.com/gastown",
-     "date": "2026-01-23",
-     "kind": "blog",
-     "note": ""
     }
    ],
-   "latest": "2026-11-04",
-   "latest_title": "Fortune Telling and Speculative Design",
-   "latest_link": "https://maggieappleton.com/fortune-telling"
+   "latest": "2026-12-09",
+   "latest_title": "Speculative Design in Unreasonable Times",
+   "latest_link": "https://maggieappleton.com/unreasonable-times"
   },
   {
    "person": "Andy Matuschak",

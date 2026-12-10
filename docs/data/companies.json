@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T18:19:59+00:00",
+ "updated_at": "2026-12-10T18:19:54+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -100,32 +100,6 @@
    "date": "2026-12-04",
    "summary": "Anthropic的联合创始人Kaplan公布了公司的预训练损失曲线，并讨论用损失来衡量前沿模型进展的好处和局限。他的核心观点是单看损失不够，要配合别的能力指标一起看。想了解各家实验室怎么给模型进展设“刹车线”的话可以读。",
    "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Looking back on the 2026 midterms",
-   "link": "https://www.anthropic.com/research/2026-midterms",
-   "date": "2026-12-03",
-   "summary": "Anthropic回顾了美国中期选举期间大家怎么用Claude，选举日当天大约一成对话和政治有关。多数人是来查投票信息，而在法官选举这类冷门选项上，更多人会请Claude帮忙权衡该投谁。想知道AI在公共事务里被怎么用，可以点开看。",
-   "image": "https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "date": "2026-12-02",
-   "summary": "OpenAI经济研究团队分析企业怎么用最强的推理模型，发现企业对它的请求量在几个月里涨了三倍多。工程和IT这类技术岗位用得最多，而基准测试进步越大的部门，用量涨得越快，但两者关系并不强。适合想了解企业到底在怎么用AI的人快速翻一下。",
-   "image": null,
    "priority": "medium",
    "tags": [
     "AI"
