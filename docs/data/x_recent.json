@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "person": "Andrej Karpathy",
+      "title": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE  Working with…",
+      "link": "https://x.com/karpathy/status/2131430554851811792",
+      "date": "2026-12-11",
+      "first_seen": "2026-12-11T18:18:42.322190+00:00",
+      "source_type": "x",
+      "summary": "转推Derek Thompson的新文章，他和调查公司合作，用数据说明21世纪的休闲方式有一些很奇怪的变化。",
+      "tier": "low",
+      "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
+      "handle": "karpathy",
+      "is_new": true
+    },
+    {
       "person": "Amanda Askell",
       "title": "I think we should jointly agree to a moratorium on all personal and interpersonal problems until thi…",
       "link": "https://x.com/AmandaAskell/status/2130754218630041755",
@@ -11,7 +24,7 @@
       "tier": "low",
       "text": "I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.",
       "handle": "AmandaAskell",
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Amanda Askell",

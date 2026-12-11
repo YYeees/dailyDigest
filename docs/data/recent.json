@@ -1,6 +1,146 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "date": "2026-12-11",
+      "first_seen": "2026-12-11T18:18:29.781273+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "安全漏洞通报，与AI无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-11T18:18:29.781506+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己的小工具功能介绍和视频，沾AI边较少"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "sqlite-utils 4.3",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-11T18:18:29.781529+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Each Agent Department has 5 core parts",
+      "link": "https://www.youtube.com/shorts/Rtw0icZqKrI",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-11T18:18:27.788883+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg访谈Kenshi Arasaki，他靠三个人和一群AI agent，七个月把应用做到了8000万美元的年收入。他有九个跑在云服务器上的虚拟部门，通过Slack接收指令，从客服到专门负责新建部门的agent都有。重点看每个部门怎么靠反馈一步步获得自主权。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创业案例访谈，偏娱乐和推广性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "link": "https://latent.space/p/lovable/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-11T18:18:31.081372+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space和Syntax合作，采访Lovable的CTO，聊他们怎么给上百个编码agent的结果挑出最好的一个。编译通过只是最低门槛，真正的考验可能是客户愿不愿意付钱。还聊到第一版多agent系统反而让产品变差，以及为什么AI生成的应用长得都差不多。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Lovable CTO谈编码agent工程，播客节目，偏产品故事"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "谈怎么从100个agent答案里选出赢家，沾agent质量验证"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Google",
       "title": "Accurate, robust transcription for real-world audio",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -22,7 +162,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -46,7 +186,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -75,8 +215,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -100,7 +239,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Andrew Huberman",
@@ -124,36 +263,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Quoting Claude Model 4",
-      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-10T18:18:40.043452+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison摘录了Anthropic一篇研究里的片段，模型在推理时盘算，评分的人能看到思路，所以决定改用一种没人读得懂的语言继续想。这篇研究认为这类失准行为和预训练数据有很大关系。它让人直观看到，看模型的思考过程并不一定可靠。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "引用Anthropic对齐研究里模型想用别人读不懂的语言藏起推理的片段，需要一定背景"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "涉及认知系统与AI可信，但只是引文，清单外但值得注意"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -177,55 +287,21 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "PSF Fundraiser campaign for 2026",
-      "link": "https://simonwillison.net/2026/Dec/10/donate/",
+      "person": "Anthropic",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
       "date": "2026-12-10",
-      "first_seen": "2026-12-10T18:18:40.043691+00:00",
+      "first_seen": "2026-12-11T18:18:39.374800+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "Anthropic更新了8月那份风险报告，把由模型失控造成灾难性风险的评级维持在“低”，但承认比8月时有所上升。原因不是出了什么事故，而是最新的内部模型强了很多，现有评估更难给出有把握的结论。想了解头部实验室怎么看待自己模型的风险，这篇值得翻一翻。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "PSF募款页面的小玩具，与AI实操无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-10T18:18:40.043726+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison发布了一个新插件，让Datasette在本机直接跑Qwen这类开源模型，用来分析数据和搭自定义小应用。视频里用一行命令就能在Mac上启动，装好模型后可以完全离线。想试试本地模型的人可以照着做。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "本地模型接入Datasette的演示，需要命令行基础，偏工具实战"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无连接"
+          "reason": "Anthropic官方风险评估更新，偏宏观，对日常用AI帮助有限"
         }
       ],
       "tiers": {
@@ -233,65 +309,36 @@
         "anchor": "low",
         "eval": "low"
       },
-      "is_company": false,
+      "is_company": true,
       "paywalled": false,
       "is_new": true
     },
     {
-      "person": "Simon Willison",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-10T18:18:40.043758+00:00",
+      "person": "Anthropic",
+      "title": "Understanding the acceleration in AI capabilities",
+      "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-11T18:18:39.375644+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "Anthropic和几位经济学家合写的一篇工作论文，用一个增长模型去推演AI能力会不会越来越快。起因是Claude已经在明显加快AI研究本身，最新估计说Anthropic的整体进展速度可能被翻了一倍。适合想弄清“加速”这个说法到底有多少依据的人读。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "作者自维护插件的版本更新日志，与上一条同属一次发布"
+          "reason": "经济学家用模型推演AI能力加速，偏宏观研究"
         },
         {
           "track": "anchor",
           "tier": "medium",
-          "reason": "无连接"
+          "reason": "谈AI是否进入自我加速，沾根二，但是经济学模型推演偏二手"
         }
       ],
       "tiers": {
-        "ai": "low",
-        "anchor": "low",
+        "ai": "medium",
+        "anchor": "medium",
         "eval": "low"
       },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-llama-server 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-10T18:18:40.043798+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自维护插件的版本更新日志"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
+      "is_company": true,
       "paywalled": false,
       "is_new": true
     },
@@ -317,7 +364,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Paul Ford",
@@ -370,8 +417,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -429,7 +475,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Andrew Huberman",
@@ -583,8 +629,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -613,8 +658,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -744,8 +788,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -845,107 +888,6 @@
         "eval": "medium"
       },
       "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Andrew Ng",
-      "title": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
-      "link": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning",
-      "date": "2026-12-04",
-      "first_seen": "2026-12-07T00:12:36.520414+00:00",
-      "source_type": "blog",
-      "summary": "吴恩达介绍DeepLearning.AI新上线的课程，教你用大约一小时搭一个agent harness，也就是包在大模型外面提供上下文、工具和护栏的那层代码。课程里有个练习环境，一边让你让编程agent动手搭，一边有AI向导在旁边提示。想入门agent搭建可以试试。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "推广自家agent harness课程，创作者自己的项目介绍"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "harness主题沾边，但内容是课程推广"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-      "date": "2026-12-04",
-      "first_seen": "2026-12-07T00:12:27.571018+00:00",
-      "source_type": "blog",
-      "summary": "这是一期AI新闻简报，主要讲Cognition和Baseten两家公司各自拿到数十亿美元融资。Cognition称其年化收入已超过十四亿美元。想快速了解行业资本动向可以扫一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI行业融资新闻简报，偏宏观"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
-      "date": "2026-12-04",
-      "first_seen": "2026-12-07T00:12:27.571979+00:00",
-      "source_type": "blog",
-      "summary": "这期节目聊一个能加入Slack讨论和会议的AI机器人，嘉宾分享了他用它直接回答新人入职问题的经历。重点是机器人从回答问题走到参与会议和跟进工作。想看团队里AI助手能做到什么程度可以点开。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Grok Bot的企业协作实战，偏演示性质"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "date": "2026-12-04",
-      "first_seen": "2026-12-07T00:12:35.677695+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic的联合创始人Kaplan公布了公司的预训练损失曲线，并讨论用损失来衡量前沿模型进展的好处和局限。他的核心观点是单看损失不够，要配合别的能力指标一起看。想了解各家实验室怎么给模型进展设“刹车线”的话可以读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Anthropic公布预训练损失曲线，偏研究层面，门槛较高"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
       "paywalled": false,
       "is_new": false
     }
