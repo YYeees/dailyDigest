@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T18:19:34+00:00",
+ "updated_at": "2026-12-12T18:19:48+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,19 @@
   }
  ],
  "items": [
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11",
+   "summary": "OpenAI发布新旗舰模型GPT-6.3 Astra，API价格不变，ChatGPT Plus等套餐的用量涨到三倍。新增的“持续模式”能让模型在Codex里对一个请求连续工作几小时甚至一整天，另外能直接听音频、看视频。如果你每天都在用Codex或ChatGPT干活，这次升级会直接改变你能交给它的任务大小。",
+   "image": null,
+   "priority": "high",
+   "tags": [
+    "AI"
+   ]
+  },
   {
    "company": "Anthropic",
    "key": "anthropic",
@@ -100,19 +113,6 @@
    "date": "2026-12-07",
    "summary": "Anthropic做了一次随机对照实验，给400位社会科学研究者免费用Claude Code，跟踪了半年。结果是他们多开了14%的实证项目，但论文提交和发表的数量并没有变多，研究者自己说瓶颈在数据和写作，不在写代码。想知道编码agent在科研里到底帮了多少，这篇是少见的有对照组的实测。",
    "image": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "date": "2026-12-05",
-   "summary": "Anthropic和OpenAI联合发声明，说双方在测试未发布模型时各自发现了互联网加密算法里的数学弱点。声明强调这些不影响现行的后量子标准，也不构成眼前威胁，已经报告给美国政府。想知道AI在安全领域发现了什么可以看看。",
-   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "priority": "medium",
    "tags": [
     "AI"
