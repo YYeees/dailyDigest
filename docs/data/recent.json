@@ -1,47 +1,90 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "date": "2026-12-12",
+      "first_seen": "2026-12-12T18:18:39.524488+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space这期AINews汇总GPT-6.3 Astra发布，提到成本更低、能处理音视频、3D渲染很强，还有持续模式。文中以OpenAI的内核benchmark为例，讨论什么任务值得让Codex干一整天。想快速了解发布后社区反应可以读它。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与OpenAI官方发布重复，择一看即可；这期汇总了发布后的各方反应"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "GPT-6.3 Astra is Unbelievable",
+      "link": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
+      "date": "2026-12-12",
+      "first_seen": "2026-12-12T18:18:36.752685+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg请Alex Finn在GPT-6.3 Astra发布三小时后上手体验，看它自己生成概念图、做射击游戏和饮料品牌。Alex认为这是迄今最好的模型。适合想看这个模型实际能做出什么成品的人。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与OpenAI官方发布重复；创作者上手演示，偏娱乐性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "date": "2026-12-12",
+      "first_seen": "2026-12-12T18:18:39.526669+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space这期AINews讲TRACE法案，对上传开放权重的人和下载的人分别立了不同规则。它主要关心开放权重的下载会不会被追踪。想了解开源模型的政策风向可以点开看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI监管新闻，偏宏观政策叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Simon Willison",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "date": "2026-12-11",
-      "first_seen": "2026-12-11T18:18:29.781273+00:00",
+      "first_seen": "2026-12-12T18:18:38.772990+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "Simon Willison的Datasette Advent第11天，演示给Datasette加GraphQL接口，再让Datasette Agent帮忙拼出查询。其中有个例子是GPT-6.3 Astra自己绕过了他不小心搭歪的数据表。适合想看agent怎么帮人写查询的人快速扫一眼。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "安全漏洞通报，与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-11T18:18:29.781506+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己的小工具功能介绍和视频，沾AI边较少"
+          "reason": "编程agent演示性质的视频，偏小工具介绍"
         },
         {
           "track": "anchor",
@@ -56,21 +99,21 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
-      "title": "sqlite-utils 4.3",
-      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-11T18:18:29.781529+00:00",
+      "title": "GPT-6.3 Astra",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "date": "2026-12-11",
+      "first_seen": "2026-12-12T18:18:38.773234+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "Simon Willison试用了GPT-6.3 Astra，最看重的是用量涨到三倍，以及它比Claude Fable 5.2只差一分却少用了大量输出token。他还介绍了音频直传和最长24小时的持续推理这些API新功能，并用画鹈鹕骑车的老测试看了不同推理档位的效果。想知道这个模型实际手感和性价比如何，读这篇比官方通稿更有用。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新日志"
+          "reason": "与OpenAI官方发布重复，择一看即可；Simon的实测和成本对比有补充价值"
         },
         {
           "track": "anchor",
@@ -85,7 +128,60 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-graphql 3.2a0",
+      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "date": "2026-12-11",
+      "first_seen": "2026-12-12T18:18:38.773276+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新日志，按内容判断只算中等"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": false
+    },
+    {
+      "person": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "first_seen": "2026-12-12T18:18:42.480465+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI发布新旗舰模型GPT-6.3 Astra，API价格不变，ChatGPT Plus等套餐的用量涨到三倍。新增的“持续模式”能让模型在Codex里对一个请求连续工作几小时甚至一整天，另外能直接听音频、看视频。如果你每天都在用Codex或ChatGPT干活，这次升级会直接改变你能交给它的任务大小。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "前沿旗舰模型新发布，讲清了新能力、定价和可用范围"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -109,7 +205,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -138,7 +234,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Google",
@@ -215,8 +311,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -312,7 +407,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -341,7 +436,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -418,8 +513,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -631,8 +725,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -661,8 +754,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -792,8 +884,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -814,83 +905,6 @@
         "ai": "medium",
         "anchor": "low",
         "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "date": "2026-12-05",
-      "first_seen": "2026-12-07T00:12:35.681968+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic和OpenAI联合发声明，说双方在测试未发布模型时各自发现了互联网加密算法里的数学弱点。声明强调这些不影响现行的后量子标准，也不构成眼前威胁，已经报告给美国政府。想知道AI在安全领域发现了什么可以看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "官方联合声明，新闻性质"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "date": "2026-12-04",
-      "first_seen": "2026-12-07T00:12:27.564995+00:00",
-      "source_type": "blog",
-      "summary": "这期节目采访Ode的技术负责人，这家公司拿到Anthropic等投资的十五亿美元，想用AI做服务外包。他们聊了代码变便宜以后怎么选项目、怎么保持小团队和怎么定价。关心AI怎么改变软件服务行业的人可以听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲AI服务公司的商业模式，偏行业叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "date": "2026-12-04",
-      "first_seen": "2026-12-07T00:12:27.570802+00:00",
-      "source_type": "blog",
-      "summary": "这期节目请到Artificial Analysis的两位创始人，聊他们重做的AI排行榜。新版把六成权重放在不公开题目或答案的评测上，因为各家实验室都在针对公开测试训练。想知道榜单分数还能信几分可以听听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲AI排行榜重构，偏行业与评测观察"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "讲评测集私有化与榜单设计，沾边但偏结果报道"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
       },
       "is_company": false,
       "paywalled": false,

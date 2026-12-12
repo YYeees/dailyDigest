@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "first_seen": "2026-12-12T18:18:42.480465+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI发布新旗舰模型GPT-6.3 Astra，API价格不变，ChatGPT Plus等套餐的用量涨到三倍。新增的“持续模式”能让模型在Codex里对一个请求连续工作几小时甚至一整天，另外能直接听音频、看视频。如果你每天都在用Codex或ChatGPT干活，这次升级会直接改变你能交给它的任务大小。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "前沿旗舰模型新发布，讲清了新能力、定价和可用范围"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
       "link": "https://latent.space/p/decision-models-security/",
@@ -20,7 +37,7 @@
           "reason": "教怎么测：给agent守卫做基准测试，在agent循环和公开榜单上对比误拦与漏拦，有具体方法和局限"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
