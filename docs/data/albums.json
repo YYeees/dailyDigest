@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T18:19:47+00:00",
+ "updated_at": "2026-12-13T18:19:22+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -130,6 +130,13 @@
    "bio": "写「一人企业」和自我教育的作者。他的看法是：AI 能生成一切听起来不错的句子，最后剩下的护城河，是只有你能看见的那个视角。",
    "tracks": [
     {
+     "title": "I’m 30. If you feel lost in your 20s, read this.",
+     "link": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
+     "date": "2026-12-13",
+     "kind": "blog",
+     "note": "Dan Koe写给迷茫的二十几岁年轻人，说稳定的职业和一技傍身的确定感本来就不存在，AI只是把这一点放大了。他的建议是先动手做点东西，不必非要是热情所在，再靠文末的一套练习理清自己接下来想做什么。适合正处在方向感不强的时候读。"
+    },
+    {
      "title": "Bonus: The One-Person Business Starter Pack",
      "link": "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter",
      "date": "2026-11-29",
@@ -191,18 +198,11 @@
      "date": "2026-08-27",
      "kind": "blog",
      "note": "这篇把面对AI的人分成三类，排斥AI的纯粹派、把一切决定都外包给AI的自动机，以及作者主张的第三种，用AI接住机械性工作、自己负责判断和品味的数字文艺复兴人。他给了几条用AI的具体建议，先想清楚自己要什么、对输出保持高标准、持续迭代而不是指望AI一次做对。整体还是在为他的内容创业方法论做铺垫，不是深入的技术内容。"
-    },
-    {
-     "title": "Give me 20 minutes and i’ll make you impossible to manipulate",
-     "link": "https://letters.thedankoe.com/p/give-me-20-minutes-and-ill-make-you",
-     "date": "2026-08-19",
-     "kind": "blog",
-     "note": "这篇把人的思维分成三个层次，盲从权威的NPC、靠自己判断的主角、能同时装着好几种视角灵活切换的programmer，核心论点是认知灵活度而不是智商决定你过得好不好。作者认为短视频喂养的碎片信息会把人困在低层次思维里，解药是刻意筛选信息来源、多问问题、多读长文章。这个话题沾着深度自我认识这条主干的边，但讲法是他惯常的自助鸡汤风格，不是一手经历反思。"
     }
    ],
-   "latest": "2026-11-29",
-   "latest_title": "Bonus: The One-Person Business Starter Pack",
-   "latest_link": "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter"
+   "latest": "2026-12-13",
+   "latest_title": "I’m 30. If you feel lost in your 20s, read this.",
+   "latest_link": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s"
   },
   {
    "person": "Teo Crawford",
