@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Dan Koe",
+      "title": "I’m 30. If you feel lost in your 20s, read this.",
+      "link": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
+      "date": "2026-12-13",
+      "first_seen": "2026-12-13T18:18:31.139572+00:00",
+      "source_type": "blog",
+      "summary": "Dan Koe写给迷茫的二十几岁年轻人，说稳定的职业和一技傍身的确定感本来就不存在，AI只是把这一点放大了。他的建议是先动手做点东西，不必非要是热情所在，再靠文末的一套练习理清自己接下来想做什么。适合正处在方向感不强的时候读。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "沾根一，谈不确定时代如何自处、靠做东西找方向，但偏二手的成功学口吻"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "OpenAI",
       "title": "Introducing GPT‑6.3 Astra",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -15,7 +32,7 @@
           "reason": "前沿旗舰模型新发布，讲清了新能力、定价和可用范围"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
