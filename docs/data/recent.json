@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "person": "Greg Isenberg",
+      "title": "How to prompt GPT-6.3 Astra",
+      "link": "https://www.youtube.com/shorts/XJZS1CBMNjE",
+      "date": "2026-12-12",
+      "first_seen": "2026-12-13T18:18:30.766978+00:00",
+      "source_type": "youtube",
+      "summary": "Greg和Alex Finn在GPT-6.3 Astra发布三小时后聊了上手感受，Alex认为它是目前最强的模型。他们演示了它自己生成概念图再做游戏的能力，也讲了怎么像请教高手一样向它提问，以及持续工作模式能让它一直干到任务完成。想快速了解新模型的用法和创作者的第一反应，可以点开看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "GPT-6.3 Astra发布当天的上手访谈，偏创作者推广和演示性质，有提示词思路但信息较轻"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
       "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
@@ -22,7 +46,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -46,7 +70,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -61,93 +85,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "AI监管新闻，偏宏观政策叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "date": "2026-12-11",
-      "first_seen": "2026-12-12T18:18:38.772990+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison的Datasette Advent第11天，演示给Datasette加GraphQL接口，再让Datasette Agent帮忙拼出查询。其中有个例子是GPT-6.3 Astra自己绕过了他不小心搭歪的数据表。适合想看agent怎么帮人写查询的人快速扫一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "编程agent演示性质的视频，偏小工具介绍"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Simon Willison",
-      "title": "GPT-6.3 Astra",
-      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "date": "2026-12-11",
-      "first_seen": "2026-12-12T18:18:38.773234+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison试用了GPT-6.3 Astra，最看重的是用量涨到三倍，以及它比Claude Fable 5.2只差一分却少用了大量输出token。他还介绍了音频直传和最长24小时的持续推理这些API新功能，并用画鹈鹕骑车的老测试看了不同推理档位的效果。想知道这个模型实际手感和性价比如何，读这篇比官方通稿更有用。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "与OpenAI官方发布重复，择一看即可；Simon的实测和成本对比有补充价值"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-graphql 3.2a0",
-      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "date": "2026-12-11",
-      "first_seen": "2026-12-12T18:18:38.773276+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新日志，按内容判断只算中等"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
         }
       ],
       "tiers": {
@@ -311,8 +248,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -514,8 +450,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -727,8 +662,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -757,8 +691,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -860,55 +793,6 @@
       "tiers": {
         "ai": "medium",
         "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Henrik Karlsson",
-      "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushing, crushing boredom",
-      "link": "https://www.henrikkarlsson.xyz/p/boredom",
-      "date": "2026-12-06",
-      "first_seen": "2026-12-07T00:12:36.939132+00:00",
-      "source_type": "blog",
-      "summary": "作者回忆自己十几年前在地下室的无窗隔间里连续十二个小时读文件的经历，借华莱士的话谈无聊如何通向专注和对活着的感激。这是一篇很个人的反思。想看看注意力和意义怎么相连的人值得读。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "high",
-          "reason": "作者一手经历与反思，从极度无聊走向对存在的感恩，贴近深度自我认识"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "high",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
-    },
-    {
-      "person": "Latent Space",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "date": "2026-12-06",
-      "first_seen": "2026-12-07T00:12:27.563616+00:00",
-      "source_type": "blog",
-      "summary": "这期节目请alphaXiv团队聊他们今年最想回头读的论文。话题包括递归语言模型、自蒸馏和更快的推理，每个人给出了自己的推荐。想找论文阅读清单的人可以收藏。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "年度论文推荐，偏研究层面，门槛较高"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
         "eval": "low"
       },
       "is_company": false,
