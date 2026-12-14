@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "date": "2026-12-13",
+      "first_seen": "2026-12-14T18:18:35.453647+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison试了OpenAI刚发布的GPT-6.3 Astra，发现它做2D动画和3D建模特别强。它不是直接生成视频，而是自己写代码，比如一份大约1600行的C++动画引擎，再把画面、配音和字幕拼起来。读完能大概知道这个模型擅长什么、还差在哪，比如人物动作和物理细节仍然要人来把关。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "前沿模型新发布后的一手实测，讲清楚能力和做法"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Dan Koe",
       "title": "I’m 30. If you feel lost in your 20s, read this.",
       "link": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
@@ -13,6 +30,23 @@
           "track": "anchor",
           "tier": "high",
           "reason": "沾根一，谈不确定时代如何自处、靠做东西找方向，但偏二手的成功学口吻"
+        }
+      ],
+      "is_new": false
+    },
+    {
+      "person": "Eugene Yan",
+      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "link": "https://eugeneyan.com/speaking/neurips-2026",
+      "date": "2026-12-12",
+      "first_seen": "2026-12-14T18:18:37.169765+00:00",
+      "source_type": "blog",
+      "summary": "这是Eugene Yan在NeurIPS上的主题演讲，讲一个模型评测总分背后藏着多少水分。他举了不少例子，比如同一个基准换个更清楚的任务描述，通过率就从63%涨到89%，同一个智能体跑23次，成绩能在58%到77%之间晃。对做测试和评测的人来说，它提醒你别只看榜单分数，要看评分器靠不靠谱、结果稳不稳定。",
+      "tracks": [
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "讲清楚评测分数背后的评分器误判、运行噪声、人工复核成本，对怎么建可信eval有直接帮助"
         }
       ],
       "is_new": true

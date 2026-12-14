@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "person": "Greg Isenberg",
+      "title": "Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage",
+      "link": "https://www.youtube.com/shorts/q8YutiAs964",
+      "date": "2026-12-14",
+      "first_seen": "2026-12-14T18:18:33.247980+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg和Alex Finn在GPT-6.3 Astra发布三小时后一起上手，试它在非AI行业里能做出什么。他们展示了模型自己生成概念图再做出射击游戏，还有被要求做一门千万美元生意时给出的汽水品牌。偏演示性质，可以快速感受一下新模型的审美。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "新模型使用体验分享，偏演示和推广性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "date": "2026-12-13",
+      "first_seen": "2026-12-14T18:18:35.453420+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison给自己的网页截图工具shot-scraper加了录视频的功能，用一份简单的YAML脚本描述要点哪里、做什么。这个格式是专门让编程agent来写的，agent只要读一遍帮助文档，就能录下自己干活的过程。如果你想让agent把成果直接演示给你看，可以看看这个思路。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具新功能介绍，沾AI agent但偏工具说明"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "date": "2026-12-13",
+      "first_seen": "2026-12-14T18:18:35.453647+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison试了OpenAI刚发布的GPT-6.3 Astra，发现它做2D动画和3D建模特别强。它不是直接生成视频，而是自己写代码，比如一份大约1600行的C++动画引擎，再把画面、配音和字幕拼起来。读完能大概知道这个模型擅长什么、还差在哪，比如人物动作和物理细节仍然要人来把关。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "前沿模型新发布后的一手实测，讲清楚能力和做法"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Dan Koe",
       "title": "I’m 30. If you feel lost in your 20s, read this.",
       "link": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
@@ -22,65 +104,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "date": "2026-12-12",
-      "first_seen": "2026-12-13T18:18:32.697495+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲Datasette用Bluesky账号登录和权限，与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-auth-atproto 0.1",
-      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "date": "2026-12-12",
-      "first_seen": "2026-12-13T18:18:32.697696+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的Datasette插件版本发布，与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -177,6 +201,35 @@
       "is_company": false,
       "paywalled": false,
       "is_new": false
+    },
+    {
+      "person": "Eugene Yan",
+      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "link": "https://eugeneyan.com/speaking/neurips-2026",
+      "date": "2026-12-12",
+      "first_seen": "2026-12-14T18:18:37.169765+00:00",
+      "source_type": "blog",
+      "summary": "这是Eugene Yan在NeurIPS上的主题演讲，讲一个模型评测总分背后藏着多少水分。他举了不少例子，比如同一个基准换个更清楚的任务描述，通过率就从63%涨到89%，同一个智能体跑23次，成绩能在58%到77%之间晃。对做测试和评测的人来说，它提醒你别只看榜单分数，要看评分器靠不靠谱、结果稳不稳定。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "评测方法论偏研究层面，需要一定技术背景"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "讲清楚评测分数背后的评分器误判、运行噪声、人工复核成本，对怎么建可信eval有直接帮助"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "high"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
     },
     {
       "person": "OpenAI",
@@ -330,8 +383,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -533,8 +585,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -746,8 +797,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -776,8 +826,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -824,64 +873,6 @@
         "eval": "low"
       },
       "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Can coding agents accelerate social science?",
-      "link": "https://www.anthropic.com/research/social-science-rct",
-      "date": "2026-12-07",
-      "first_seen": "2026-12-08T00:45:40.157476+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic做了一次随机对照实验，给400位社会科学研究者免费用Claude Code，跟踪了半年。结果是他们多开了14%的实证项目，但论文提交和发表的数量并没有变多，研究者自己说瓶颈在数据和写作，不在写代码。想知道编码agent在科研里到底帮了多少，这篇是少见的有对照组的实测。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Anthropic发布的随机对照实验，讲编码agent对科研产出的影响，偏研究报告，对日常用法的指导有限"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "涉及AI作为认知与工作方式，但是二手研究数据，不是一手反思"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "The Case for AI Systems Engineering",
-      "link": "https://latent.space/p/aisys/",
-      "date": "2026-12-06",
-      "first_seen": "2026-12-07T00:12:27.562551+00:00",
-      "source_type": "blog",
-      "summary": "这是swyx在AI工程师大会上的演讲文字版，他对满天吹捧的AI工程话题有些厌倦，想从系统工程的角度讲讲AI工程。他认为AI带来的生产力确实在出现，比如模型实验室的人均收入翻了三倍。想听听较冷静的行业判断可以读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "swyx的AI工程长文，偏观点与方法论"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "提到系统思维和认知，与AI作为认知方式沾边"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
       "paywalled": false,
       "is_new": false
     }
