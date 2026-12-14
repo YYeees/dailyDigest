@@ -206,31 +206,58 @@
   ],
   "github_track": [
     {
-      "full_name": "yc-software/qm",
-      "url": "https://github.com/yc-software/qm",
-      "description": "Multiplayer agent harness for teams",
-      "language": "TypeScript",
-      "difficulty": "intermediate",
-      "recommend_reason": "面向团队的开源多人Agent框架，可在Slack和网页端使用，自部署并接入自选模型。README有架构、安全模型、CLI和部署指南，并提供一键部署选项，是学习团队协作型Agent落地的好样本；自部署需Postgres与连接器凭证。",
-      "stars_total": 16443
-    },
-    {
-      "full_name": "WhiteTowerAI/ohmygame",
-      "url": "https://github.com/WhiteTowerAI/ohmygame",
-      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
-      "language": "TypeScript",
-      "difficulty": "beginner",
-      "recommend_reason": "开源AI游戏工作室：描述游戏后Agent完成策划、美术、代码、自动试玩修复并发布链接。已有桌面安装包、插件体系和大量提交，可接Claude Code/Codex，是端到端Agent创作的代表样本；官方标注beta，仍较粗糙。",
-      "stars_total": 5656
-    },
-    {
-      "full_name": "figma/mcp-server-guide",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
       "language": "Python",
+      "difficulty": "intermediate",
+      "recommend_reason": "Nous Research的开源agent，具备自我改进的技能生成、跨会话记忆、多平台网关（Telegram/Discord/Slack）与定时任务，安装向导简单。社区规模和迭代速度都很高，是了解'会成长的个人agent'实践的代表样本。",
+      "stars_total": 271950
+    },
+    {
+      "full_name": "karpathy/autoresearch",
+      "url": "https://github.com/karpathy/autoresearch",
+      "description": "AI agents running research on single-GPU nanochat training automatically",
+      "language": "Python",
+      "difficulty": "advanced",
+      "recommend_reason": "Karpathy的小项目：让AI agent在单卡上自动迭代修改train.py，每轮固定5分钟训练、以val_bpb判断保留或丢弃，研究者主要通过编辑program.md来指导agent。思路简洁、可比性强，是'agent自动做研究实验'的代表性范例，需要NVIDIA GPU才能完整复现。",
+      "stars_total": 102246
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "difficulty": "intermediate",
+      "recommend_reason": "面向agent的记忆系统，以retain/recall/reflect管理记忆并让agent随时间学习，Docker一条命令启动，有多语言客户端、MCP端点和LongMemEval基准（部分第三方复现）。是学习agent记忆设计的代表性扎实样本。",
+      "stars_total": 72831
+    },
+    {
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "difficulty": "intermediate",
+      "recommend_reason": "把网站变成CLI命令、并让Claude Code/Cursor通过已登录Chrome操作网页的工具，内置100+站点适配器和插件生态，活跃维护。解决了agent访问需登录网站的实际痛点，对日常AI实操很有参考价值。",
+      "stars_total": 33423
+    },
+    {
+      "full_name": "datawhalechina/llm-cookbook",
+      "url": "https://github.com/datawhalechina/llm-cookbook",
+      "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
+      "language": "Jupyter Notebook",
       "difficulty": "beginner",
-      "recommend_reason": "Figma官方的MCP server使用指南，教Claude Code/Cursor等读取设计变量、组件和布局来生成代码。含各客户端配置、提示词与规则示例、最佳实践，多数一条命令接入，对设计到代码的AI实操很有参考价值。",
-      "stars_total": 2483
+      "recommend_reason": "Datawhale基于吴恩达大模型系列课程的中文教程，涵盖Prompt Engineering、ChatGPT API、LangChain等，带可运行Notebook，有在线阅读版。只需基础Python即可跟学，是中文环境下最贴近入门坡度的系统学习材料，不过部分内容对应早期课程，较新技术覆盖有限。",
+      "stars_total": 25009
+    },
+    {
+      "full_name": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "language": "Python",
+      "difficulty": "advanced",
+      "recommend_reason": "阿里开源的大规模视频生成模型，采用MoE架构，支持文生/图生视频、语音驱动与角色动画，已集成ComfyUI和Diffusers。权重和推理代码完整公开；14B需约80GB显存，5B可在24GB消费卡上运行。是开源视频生成的代表性基线，但上手门槛偏高。",
+      "stars_total": 19847
     }
   ]
 }

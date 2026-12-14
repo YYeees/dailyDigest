@@ -1093,7 +1093,7 @@
       "language": "TypeScript",
       "difficulty": "intermediate",
       "recommend_reason": "用一组技能将需求讨论、方案评审、代码审查、真实浏览器测试和发布连接起来，并让上一步的文档与测试计划传到下一步。README给出了先试需求讨论、审查和QA的具体入口，尤其值得学习复现缺陷、补回归测试与保留证据的做法。功能多、安装依赖也多，不同智能体宿主的支持程度不同，可先挑一个工作环节验证效果。",
-      "stars_total": 140803
+      "stars_total": 143947
     },
     {
       "full_name": "rasbt/LLMs-from-scratch",
