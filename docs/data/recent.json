@@ -80,7 +80,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
     },
     {
       "person": "Dan Koe",
@@ -229,7 +230,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
     },
     {
       "person": "OpenAI",
@@ -383,7 +385,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
     },
     {
       "person": "Google",
@@ -585,7 +588,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
     },
     {
       "person": "Anthropic",
@@ -797,7 +801,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
     },
     {
       "person": "Anthropic",
@@ -826,7 +831,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png"
     },
     {
       "person": "Latent Space",

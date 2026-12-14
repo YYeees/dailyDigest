@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T18:19:22+00:00",
+ "updated_at": "2026-12-14T18:19:32+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -100,19 +100,6 @@
    "date": "2026-12-08",
    "summary": "Anthropic讲了一位做星系研究的博士生怎么用Claude在公开的望远镜档案里找到一颗矮行星候选天体。他以前从没找过矮行星，靠让Claude帮忙检索和筛选图像完成，同一时间MIT的团队也独立发现了它。想看AI怎么让外行进入新领域做研究的话，值得点开看看。",
    "image": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Can coding agents accelerate social science?",
-   "link": "https://www.anthropic.com/research/social-science-rct",
-   "date": "2026-12-07",
-   "summary": "Anthropic做了一次随机对照实验，给400位社会科学研究者免费用Claude Code，跟踪了半年。结果是他们多开了14%的实证项目，但论文提交和发表的数量并没有变多，研究者自己说瓶颈在数据和写作，不在写代码。想知道编码agent在科研里到底帮了多少，这篇是少见的有对照组的实测。",
-   "image": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
    "priority": "medium",
    "tags": [
     "AI"
