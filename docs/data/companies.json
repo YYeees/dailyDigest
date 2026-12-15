@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T18:19:32+00:00",
+ "updated_at": "2026-12-15T15:47:23+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,32 @@
   }
  ],
  "items": [
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Anthropic Economic Index report: Undercurrents",
+   "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "date": "2026-12-15",
+   "summary": "Anthropic发布了新一期经济指数报告，看AI对就业和生产率到底有什么影响。目前AI暴露度高的美国行业生产率涨得更快，但失业和工资还没看出明显变化，倒是职业规划和具体工作内容在变。想了解AI对工作的真实冲击，可以翻翻这份。",
+   "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "Meet Skydive",
+   "link": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-14",
+   "summary": "OpenAI在Mac版ChatGPT里上线了Skydive，你可以打字或说话让它实时看着屏幕、替你点按操作，边做边纠正。它不再反复截图，而是持续传屏幕视频，所以官方说比原来的电脑操作功能快了最多26倍。目前先开放给部分Pro和Business用户，想知道电脑操作类agent走到哪一步了，值得看一眼。",
+   "image": null,
+   "priority": "high",
+   "tags": [
+    "AI"
+   ]
+  },
   {
    "company": "OpenAI",
    "key": "openai",
@@ -59,47 +85,6 @@
    "date": "2026-12-09",
    "summary": "Anthropic用政治经济学的眼光看一群AI agent一起干活时出现的问题，比如抢着耗尽共享资源、规则越来越多、互相等着对方。他们发现直接给agent明确具体的指令很管用，而用钱或惩罚这类激励手段常常没效果。做多agent系统的人可以看看，里面的失败案例很实在。",
    "image": "https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Unhobbling agent harnesses",
-   "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-   "date": "2026-12-08",
-   "summary": "Anthropic总结了搭agent时几种如今反而拖后腿的写法，比如让模型反复自查、给每一步都加审核、把规则写得过死。他们的实测里，多余的自查让每单成本涨了约23%，准确率却没提高，Claude Code自己也删掉了八成多的系统提示词。如果你在写CLAUDE.md或者搭agent，这篇能帮你判断哪些规则该删。",
-   "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png",
-   "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
-   "link": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
-   "date": "2026-12-08",
-   "summary": "Anthropic讲他们的代码合并量增长到原来七倍以后，怎么决定哪些改动必须有人看。做法是用分类器给每个改动评估风险，低风险的自动化检查通过就放行，涉及账单和安全的才要两个人审。他们还用真实的事故和回滚来做评测集，回滚率因此降了大约三分之二，做测试和质量保障的人很值得细读。",
-   "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png",
-   "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
-   "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-   "date": "2026-12-08",
-   "summary": "Anthropic讲了一位做星系研究的博士生怎么用Claude在公开的望远镜档案里找到一颗矮行星候选天体。他以前从没找过矮行星，靠让Claude帮忙检索和筛选图像完成，同一时间MIT的团队也独立发现了它。想看AI怎么让外行进入新领域做研究的话，值得点开看看。",
-   "image": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
    "priority": "medium",
    "tags": [
     "AI"
