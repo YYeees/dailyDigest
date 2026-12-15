@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:47:23+00:00",
+ "updated_at": "2026-12-15T18:19:37+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -13,6 +13,19 @@
  ],
  "items": [
   {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "Dynamic Weird Machine Programming",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15",
+   "summary": "OpenAI用GPT-6 Cyber去评估一个NGINX的HTTP/2漏洞，让模型根据目标机器的实时状态现场调整攻击方式，而不是照固定脚本打。在高负载测试服务器上，传统脚本每次都失败，模型驱动的做法每次都成功。作者的结论是，评估漏洞危害要把AI辅助测试算进去，有些漏洞可能比评分显示的更危险。",
+   "image": null,
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
    "company": "Anthropic",
    "key": "anthropic",
    "title": "Anthropic Economic Index report: Undercurrents",
@@ -20,6 +33,19 @@
    "date": "2026-12-15",
    "summary": "Anthropic发布了新一期经济指数报告，看AI对就业和生产率到底有什么影响。目前AI暴露度高的美国行业生产率涨得更快，但失业和工资还没看出明显变化，倒是职业规划和具体工作内容在变。想了解AI对工作的真实冲击，可以翻翻这份。",
    "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Disrupting a deceptive recruitment operation",
+   "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "date": "2026-12-15",
+   "summary": "Anthropic、OpenAI和Meta联合披露了一个俄罗斯背景的团伙，用Claude帮忙写话术，骗低收入国家的求职者去给俄军干活。报告讲了团伙怎么拉人、怎么收钱、怎么躲检测，还有Anthropic是怎么发现并封号的。想了解AI被滥用的真实样子，这篇是一手材料。",
+   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
    "priority": "medium",
    "tags": [
     "AI"
