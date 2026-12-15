@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "person": "Google",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15T18:18:44.351019+00:00",
+      "source_type": "blog",
+      "summary": "Google DeepMind发布音乐模型Lyria 4，思路是当录音室里的搭档，而不是一键出歌。它会先列出带时间点的歌曲计划，你可以拿自己哼的旋律或鼓点当起点，也能只改其中一段或替换某个乐器。目前已在Flow Music和Gemini API上可用，想看AI怎么参与创作可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "新模型发布，但音乐生成偏创作领域，与日常AI实操关联较弱"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15T18:18:36.570067+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI用GPT-6 Cyber去评估一个NGINX的HTTP/2漏洞，让模型根据目标机器的实时状态现场调整攻击方式，而不是照固定脚本打。在高负载测试服务器上，传统脚本每次都失败，模型驱动的做法每次都成功。作者的结论是，评估漏洞危害要把AI辅助测试算进去，有些漏洞可能比评分显示的更危险。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "需要安全研究背景才看得懂的前沿案例，超出当前水平"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Google",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15T18:18:44.351250+00:00",
+      "source_type": "blog",
+      "summary": "Google DeepMind介绍科学家用Gemini 4在Antigravity这个agent平台上做研究，涵盖量子物理证明、蛋白质结构预测、酶设计和加速开源仿真软件。亮点是结果都能被验证，比如证明用Lean 4形式化检查过，酶做了实验室测试，代码改动被合并。想看agent在真实科研里能干到什么程度，可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "前沿模型在科研场景的案例汇总，偏宣传叙事，普通使用者可操作信息少"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Anthropic",
       "title": "Anthropic Economic Index report: Undercurrents",
       "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
@@ -13,6 +85,30 @@
           "track": "ai",
           "tier": "medium",
           "reason": "AI对劳动力影响的宏观研究报告，偏宏观叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": false
+    },
+    {
+      "person": "Anthropic",
+      "title": "Disrupting a deceptive recruitment operation",
+      "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15T18:18:41.930723+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic、OpenAI和Meta联合披露了一个俄罗斯背景的团伙，用Claude帮忙写话术，骗低收入国家的求职者去给俄军干活。报告讲了团伙怎么拉人、怎么收钱、怎么躲检测，还有Anthropic是怎么发现并封号的。想了解AI被滥用的真实样子，这篇是一手材料。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Anthropic披露Claude被滥用于欺骗性招募的案例，偏安全通报，对日常用AI帮助有限"
         }
       ],
       "tiers": {
@@ -51,7 +147,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -80,7 +176,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -109,7 +205,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -133,7 +229,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -157,7 +253,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -205,8 +301,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -355,8 +450,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -510,8 +604,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -713,8 +806,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -792,30 +884,6 @@
       "tiers": {
         "ai": "low",
         "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "link": "https://latent.space/p/apify/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-08T18:18:49.076135+00:00",
-      "source_type": "blog",
-      "summary": "这期访谈聊的是当agent自己掏钱买服务时会发生什么，比如agent要用一个按结果收费的爬虫，却不知道该先预付多少钱。嘉宾是Apify的CEO，他们十月份付给开发者的钱已经是去年同期的四倍。想看agent商业化走到哪一步的人可以听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "agent自己付费调用API的行业趋势访谈，偏宏观叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
         "eval": "low"
       },
       "is_company": false,
