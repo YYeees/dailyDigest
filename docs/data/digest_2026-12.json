@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "OpenAI",
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14",
+      "first_seen": "2026-12-15T15:46:30.730324+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI在Mac版ChatGPT里上线了Skydive，你可以打字或说话让它实时看着屏幕、替你点按操作，边做边纠正。它不再反复截图，而是持续传屏幕视频，所以官方说比原来的电脑操作功能快了最多26倍。目前先开放给部分Pro和Business用户，想知道电脑操作类agent走到哪一步了，值得看一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "前沿工具新发布，讲清了做法和限制，直接影响怎么用ChatGPT操作电脑"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Simon Willison",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -15,7 +32,7 @@
           "reason": "前沿模型新发布后的一手实测，讲清楚能力和做法"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -49,7 +66,7 @@
           "reason": "讲清楚评测分数背后的评分器误判、运行噪声、人工复核成本，对怎么建可信eval有直接帮助"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "OpenAI",

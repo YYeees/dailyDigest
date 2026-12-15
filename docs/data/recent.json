@@ -1,6 +1,165 @@
 {
   "items": [
     {
+      "person": "Anthropic",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15T15:46:37.505595+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic发布了新一期经济指数报告，看AI对就业和生产率到底有什么影响。目前AI暴露度高的美国行业生产率涨得更快，但失业和工资还没看出明显变化，倒是职业规划和具体工作内容在变。想了解AI对工作的真实冲击，可以翻翻这份。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI对劳动力影响的宏观研究报告，偏宏观叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "date": "2026-12-14",
+      "first_seen": "2026-12-15T15:46:26.265724+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Datasette功能演示，与AI无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "date": "2026-12-14",
+      "first_seen": "2026-12-15T15:46:26.265977+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "引述观点，讲AI推动WASM沙箱需求，偏宏观且是转引"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "sqlite-utils 4.4",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "date": "2026-12-14",
+      "first_seen": "2026-12-15T15:46:26.266001+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本日志，与AI无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+      "link": "https://www.youtube.com/watch?v=-TKvXpmISKE",
+      "date": "2026-12-14",
+      "first_seen": "2026-12-15T15:46:23.582415+00:00",
+      "source_type": "youtube",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI创业访谈，偏商业叙事和推广，实操信息有限"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "OpenAI",
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14",
+      "first_seen": "2026-12-15T15:46:30.730324+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI在Mac版ChatGPT里上线了Skydive，你可以打字或说话让它实时看着屏幕、替你点按操作，边做边纠正。它不再反复截图，而是持续传屏幕视频，所以官方说比原来的电脑操作功能快了最多26倍。目前先开放给部分Pro和Business用户，想知道电脑操作类agent走到哪一步了，值得看一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "前沿工具新发布，讲清了做法和限制，直接影响怎么用ChatGPT操作电脑"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Greg Isenberg",
       "title": "Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage",
       "link": "https://www.youtube.com/shorts/q8YutiAs964",
@@ -22,36 +181,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "date": "2026-12-13",
-      "first_seen": "2026-12-14T18:18:35.453420+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison给自己的网页截图工具shot-scraper加了录视频的功能，用一份简单的YAML脚本描述要点哪里、做什么。这个格式是专门让编程agent来写的，agent只要读一遍帮助文档，就能录下自己干活的过程。如果你想让agent把成果直接演示给你看，可以看看这个思路。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具新功能介绍，沾AI agent但偏工具说明"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -66,11 +196,6 @@
           "track": "ai",
           "tier": "high",
           "reason": "前沿模型新发布后的一手实测，讲清楚能力和做法"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
         }
       ],
       "tiers": {
@@ -80,8 +205,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -230,8 +354,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -385,8 +508,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -588,8 +710,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -694,191 +815,6 @@
         "eval": "low"
       },
       "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Dominate Content through Scale",
-      "link": "https://www.youtube.com/shorts/b-KMSH-P6RM",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-08T18:18:45.148101+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg请Composio的增长负责人讲怎么靠短视频做到三亿多次自然播放。思路是把内容拆成供给和需求，找到需求高的格式再批量复制，过程中用Claude和Composio的工作流找格式、剪视频。做产品想要流量的人可以当作一份打法参考。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "增长营销访谈，里面用到Claude工作流，但主题是内容分发，AI只是配角"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "link": "https://latent.space/p/time-travel/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-08T18:18:49.076653+00:00",
-      "source_type": "blog",
-      "summary": "这篇讲的是怎么用网页的历史版本来训练模型做预测，也就是让模型只看到某个时间点之前的网页，再回答之后会发生什么。文章对比了四家公司的做法，还采访了其中一家的产品负责人。想了解预测类模型数据从哪来的人可以读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲用网页历史快照做模型后训练，偏技术和行业趋势，需要一定背景"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Google",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-08T18:18:58.310888+00:00",
-      "source_type": "blog",
-      "summary": "Google发布了图像模型Nano Banana 3，重点放在精确修改图片而不是从零生成。可以点选一个物体只改它，把一张平面图拆成背景、物体和文字几层，还能用色号换颜色、指定字体改文字。做设计或经常处理图片的人可以看看，已经能在Gemini应用里用上。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "前沿图像模型发布，讲清了新能力，但偏创作工具，对日常用AI工作流影响有限"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Unhobbling agent harnesses",
-      "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-08T18:18:57.378059+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic总结了搭agent时几种如今反而拖后腿的写法，比如让模型反复自查、给每一步都加审核、把规则写得过死。他们的实测里，多余的自查让每单成本涨了约23%，准确率却没提高，Claude Code自己也删掉了八成多的系统提示词。如果你在写CLAUDE.md或者搭agent，这篇能帮你判断哪些规则该删。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Anthropic官方讲清楚agent harness里哪些旧写法现在反而有害，直接影响怎么写提示词和搭agent，且附自查命令"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "贴近“护城河在harness”这条母题，但是官方博客的经验总结，不是作者个人的一手反思"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "用成本和准确率的对照实验检验harness写法，并建议改动前后自己跑eval，沾agent质量保障的边"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "medium",
-        "eval": "medium"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
-    },
-    {
-      "person": "Anthropic",
-      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
-      "link": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-09T18:18:48.070608+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic讲他们的代码合并量增长到原来七倍以后，怎么决定哪些改动必须有人看。做法是用分类器给每个改动评估风险，低风险的自动化检查通过就放行，涉及账单和安全的才要两个人审。他们还用真实的事故和回滚来做评测集，回滚率因此降了大约三分之二，做测试和质量保障的人很值得细读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Anthropic一手讲AI时代代码合并量暴涨后如何分级审查，讲清楚做法"
-        },
-        {
-          "track": "eval",
-          "tier": "high",
-          "reason": "讲怎么用真实事故和回滚做评测集、在历史数据上验证自动化关卡，对测试实践有直接参考价值"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "high"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/our-prs-doubled-every-45-days/og.png"
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
-      "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-08T18:18:49.077600+00:00",
-      "source_type": "blog",
-      "summary": "Latent Space盘点了今年值得读的AI论文，并带来悉尼NeurIPS大会的现场观察。里面有几位嘉宾各自推荐的一篇论文，比如用采样数据改进微调的做法，以及一种让模型学到更规整表示的方法。想跟上研究动向但没时间翻论文的人，可以先看这份清单挑着读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "年度论文盘点和NeurIPS现场报告，偏研究论文级别，需要技术背景"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
-      "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-09T18:18:47.979437+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic讲了一位做星系研究的博士生怎么用Claude在公开的望远镜档案里找到一颗矮行星候选天体。他以前从没找过矮行星，靠让Claude帮忙检索和筛选图像完成，同一时间MIT的团队也独立发现了它。想看AI怎么让外行进入新领域做研究的话，值得点开看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Claude用于科研发现的案例，偏演示性质"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
       "paywalled": false,
       "is_new": false
     }
