@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "person": "Henrik Karlsson",
+      "title": "Looking back on my second year as a full time internet writer",
+      "link": "https://www.henrikkarlsson.xyz/p/looking-back-on-my-second-year-as",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:43.501417+00:00",
+      "source_type": "blog",
+      "summary": "Henrik Karlsson回顾做全职网络写作的第二年，写了五十多万字却只发了二十九篇，其余都是失败的尝试。最意外的收获是读者自发办起六十多场聚会，有人估计九百多人因为他的博客认识。适合想靠写作慢慢做出东西的人读，里面有很多诚实的挫折。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "作者本人的一手经历：写作、自然生长、读者聚会，贴近写作与表达和慢的构建者活法"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Rethinking Claude Code best practices",
+      "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:42.884964+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic官方说，用Claude Code的最佳实践已经从写提示词转到搭好运行环境。文章给了精简CLAUDE.md、设置权限和禁止规则、用沙箱和云端跑长任务的具体做法。还有一块是先写验收测试并且不让Claude去改，再用钩子在测试没过时让它继续修。让Claude长时间自己干活的人值得照着配一遍。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Claude Code官方实操指南，直接影响日常用法"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "link": "https://latent.space/p/harbor/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T18:18:33.415305+00:00",
+      "source_type": "blog",
+      "summary": "Terminal-Bench团队做出的Harbor，已经成了AI agent评测的通用工具。创始人Alex Shaw带着走了一遍一个评测任务，从agent干活的沙箱，到判定通过与否的验证器。里面还聊到怎么抓agent作弊，以及怎么把“这个不好用”变成下一个agent能用的评分标准。做评测或测试的人值得细听。",
+      "tracks": [
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "讲agent eval怎么建：沙箱、验证器、作弊检测、把吐槽写成评分细则，直接可借鉴"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "OpenAI",
       "title": "Meet Skydive",
       "link": "https://openai.com/index/meet-skydive",
@@ -15,7 +66,7 @@
           "reason": "前沿工具新发布，讲清了做法和限制，直接影响怎么用ChatGPT操作电脑"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -238,6 +289,14 @@
     }
   ],
   "letters": [
+    {
+      "author": "Benedict Evans",
+      "series": "Benedict's Newsletter",
+      "title": "Benedict's Newsletter: No. 673",
+      "link": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id=dccad37605",
+      "date": "2026-12-15",
+      "links_count": 46
+    },
     {
       "author": "Benedict Evans",
       "series": "Benedict's Newsletter",

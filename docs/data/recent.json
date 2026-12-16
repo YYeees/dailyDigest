@@ -2,6 +2,334 @@
   "items": [
     {
       "person": "Google",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:43.775533+00:00",
+      "source_type": "blog",
+      "summary": "Google发布了专攻网络安全的Gemini Titanium，只向审核过的合作伙伴开放。文章展示了它找漏洞、写利用代码、打补丁和做逆向的案例。基准成绩都是厂商自己报的，普通人用不上，当作行业动向了解即可。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "安全专用新模型发布，仅限审核过的合作方"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Henrik Karlsson",
+      "title": "Looking back on my second year as a full time internet writer",
+      "link": "https://www.henrikkarlsson.xyz/p/looking-back-on-my-second-year-as",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:43.501417+00:00",
+      "source_type": "blog",
+      "summary": "Henrik Karlsson回顾做全职网络写作的第二年，写了五十多万字却只发了二十九篇，其余都是失败的尝试。最意外的收获是读者自发办起六十多场聚会，有人估计九百多人因为他的博客认识。适合想靠写作慢慢做出东西的人读，里面有很多诚实的挫折。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "作者本人的一手经历：写作、自然生长、读者聚会，贴近写作与表达和慢的构建者活法"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "high",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": true,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Rethinking Claude Code best practices",
+      "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:42.884964+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic官方说，用Claude Code的最佳实践已经从写提示词转到搭好运行环境。文章给了精简CLAUDE.md、设置权限和禁止规则、用沙箱和云端跑长任务的具体做法。还有一块是先写验收测试并且不让Claude去改，再用钩子在测试没过时让它继续修。让Claude长时间自己干活的人值得照着配一遍。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Claude Code官方实操指南，直接影响日常用法"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "讲harness，护城河在环境不在提示词，沾边"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "含先写验收测试、禁止改测试、Stop hook跑检查等验证做法，但主题是Claude Code整体用法"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "medium"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette 1.0a49",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:32.591626+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护小工具版本日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:33.412301+00:00",
+      "source_type": "blog",
+      "summary": "这期AINews讲有人把碎纸机碎掉的四份文件交给GPT-6.3 Astra，它在二十分钟内全部拼回了原样。文章顺带梳理了从拼图到计算机视觉复原碎片的历史，以及当天其他AI动态。想快速了解模型最新能力边界的话适合扫一遍。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "新模型能力新闻，偏轻量"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "14 Days of Skydive in 18 Minutes (VERDICT)",
+      "link": "https://www.youtube.com/watch?v=7H-_TUMqiQA",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:30.451578+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg请Dan Shipper演示Skydive，一个边听你说话边实时操作你电脑的agent，全程用语音。他们聊了它和以前的电脑操控有什么不同、要花多少钱，以及做产品的人该怎么为agent用户设计应用。想看看语音操控电脑到底好不好用，可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "电脑操控agent的演示，偏演示性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-16T18:18:42.686942+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic和Arm合作，把让AI agent安全操作物理设备的开放规范Model Hardware Standard推向更多设备，从传感器到整个工厂的机器人。每台设备都能设置安全上限，连温度传感器的芯片上也能跑。离日常用AI还比较远，但能看出agent正在从屏幕走向现实世界。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "agent操作物理设备的标准，偏行业动态"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T18:18:32.591891+00:00",
+      "source_type": "blog",
+      "summary": "Fly.io今天发布了Sprites 2.0，Simon Willison演示了怎么把它接到Datasette Agent上，让agent在隔离的沙箱里跑代码。这样agent执行的代码出了问题，也不会碰到你自己的机器。想让agent安全地执行代码的话，可以看看这个思路。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "agent代码沙箱实操演示，偏技术"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T18:18:32.591939+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护小工具版本日志，与同日Fly Sprites文章重复"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T18:18:32.591996+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护小工具版本日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-secrets 0.3a1",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T18:18:32.592036+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护小工具版本日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "link": "https://latent.space/p/harbor/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T18:18:33.415305+00:00",
+      "source_type": "blog",
+      "summary": "Terminal-Bench团队做出的Harbor，已经成了AI agent评测的通用工具。创始人Alex Shaw带着走了一遍一个评测任务，从agent干活的沙箱，到判定通过与否的验证器。里面还聊到怎么抓agent作弊，以及怎么把“这个不好用”变成下一个agent能用的评分标准。做评测或测试的人值得细听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "agent评测基础设施，需要一定技术背景"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "讲agent eval怎么建：沙箱、验证器、作弊检测、把吐槽写成评分细则，直接可借鉴"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "high"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Google",
       "title": "Lyria 4: Evolving music generation into co-production",
       "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "date": "2026-12-15",
@@ -22,7 +350,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -46,7 +374,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Google",
@@ -61,6 +389,30 @@
           "track": "ai",
           "tier": "medium",
           "reason": "前沿模型在科研场景的案例汇总，偏宣传叙事，普通使用者可操作信息少"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": false
+    },
+    {
+      "person": "Google",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T18:18:43.775819+00:00",
+      "source_type": "blog",
+      "summary": "Google推出Gemini Decision 2，它不生成文字，而是读入文本、图片或视频后，一次性给出各个选项的概率分数。延迟只有一百多毫秒，适合做内容审核、请求路由和搜索重排序这类判断题。官方数据还没有独立验证，做应用的工程师可以留意一下。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "新模型发布，但面向开发者，偏技术"
         }
       ],
       "tiers": {
@@ -118,55 +470,21 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "date": "2026-12-14",
-      "first_seen": "2026-12-15T15:46:26.265724+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Datasette功能演示，与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
       "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "Quoting Sarah Drasner",
-      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "date": "2026-12-14",
-      "first_seen": "2026-12-15T15:46:26.265977+00:00",
+      "person": "Anthropic",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T18:18:42.687519+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "Anthropic提出七条政策原则，主张立法要求前沿AI公司在内部嵌入独立评估方，并且给他们接近内部安全人员的权限。评估报告要公开，政府也要能据此采取行动。想了解AI安全监管大致往哪走的话，这篇可以扫一眼。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "引述观点，讲AI推动WASM沙箱需求，偏宏观且是转引"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无实质连接"
+          "reason": "AI安全政策主张，偏宏观叙事"
         }
       ],
       "tiers": {
@@ -174,38 +492,9 @@
         "anchor": "low",
         "eval": "low"
       },
-      "is_company": false,
+      "is_company": true,
       "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Simon Willison",
-      "title": "sqlite-utils 4.4",
-      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "date": "2026-12-14",
-      "first_seen": "2026-12-15T15:46:26.266001+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本日志，与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
+      "is_new": true
     },
     {
       "person": "Greg Isenberg",
@@ -301,8 +590,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -451,8 +739,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -606,8 +893,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -752,142 +1038,6 @@
       "tiers": {
         "ai": "medium",
         "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Paul Ford",
-      "title": "Don’t Ship Software!",
-      "link": "https://aboard.com/dont-ship-software/",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-09T18:18:48.906386+00:00",
-      "source_type": "blog",
-      "summary": "Aboard是一家替企业做软件的公司，Paul Ford发现软件做得比以前快三四倍以后，客户反而拿到手却迟迟不上线。他认为这是人对剧烈变化的本能怀疑，而不是技术问题。想看一线从业者怎么感受AI带来的变化，可以读一读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "对AI时代软件交付的观察，偏评论"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "构建者视角的一手经历，有洞察"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-09T18:18:36.583229+00:00",
-      "source_type": "blog",
-      "summary": "Google DeepMind发布了Nano Banana 3，最大的变化是生成的图片带可编辑的图层，只要聊天就能改，不用学复杂的修图软件。文章还提到它在编辑类榜单上排到第二，并且在可编辑矢量图上排第一，Adobe和Figma也是发布合作方。想知道图像生成接下来往哪走的话，这篇是个不错的入口。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Google新图像模型发布及行业影响，讲清楚了可编辑图层这个变化"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
-    },
-    {
-      "person": "Anthropic",
-      "title": "The political economy of multi-agent governance",
-      "link": "https://www.anthropic.com/research/multi-agent-governance",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-09T18:18:47.974438+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic用政治经济学的眼光看一群AI agent一起干活时出现的问题，比如抢着耗尽共享资源、规则越来越多、互相等着对方。他们发现直接给agent明确具体的指令很管用，而用钱或惩罚这类激励手段常常没效果。做多agent系统的人可以看看，里面的失败案例很实在。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Anthropic研究，用政治经济学看多agent协作失败，需要一定背景"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "认知系统与协作的视角，清单外但值得注意"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Maggie Appleton",
-      "title": "Speculative Design in Unreasonable Times",
-      "link": "https://maggieappleton.com/unreasonable-times",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-10T18:18:38.585439+00:00",
-      "source_type": "blog",
-      "summary": "Maggie Appleton认为AI能力变化太快，今天基于现有限制做的设计判断很快会过时，所以每个设计师都该养成推测未来的习惯。她给了一套具体做法，比如收集零散的弱信号、推演后续几层影响，并认为复杂问题不该只靠一个聊天框。适合想知道界面形态会往哪走的人读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲AI时代设计师如何做推测性设计，偏方法与观点，不是工具实操"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "涉及人机交互与思维工具，以及不要把一切都寄托于聊天框，二手度不高但不直接踩母题"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Andrew Huberman",
-      "title": "Use Reflection to Unlock Creative Insights | Dr. Vinod Menon",
-      "link": "https://www.youtube.com/shorts/93EWjJL_Lxg",
-      "date": "2026-12-08",
-      "first_seen": "2026-12-09T18:18:33.527803+00:00",
-      "source_type": "youtube",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "聊创造力与专注，沾根一的边但是二手访谈"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
         "eval": "low"
       },
       "is_company": false,
