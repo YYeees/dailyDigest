@@ -46,7 +46,8 @@
       },
       "is_company": false,
       "paywalled": true,
-      "is_new": true
+      "is_new": true,
+      "image": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg"
     },
     {
       "person": "Anthropic",
@@ -80,7 +81,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
     },
     {
       "person": "Simon Willison",
@@ -326,7 +328,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
     },
     {
       "person": "Google",
@@ -590,7 +593,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
     },
     {
       "person": "Dan Koe",
@@ -739,7 +743,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
     },
     {
       "person": "OpenAI",
@@ -893,7 +898,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
     },
     {
       "person": "Google",

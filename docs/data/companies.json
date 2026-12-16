@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T18:19:37+00:00",
+ "updated_at": "2026-12-16T18:19:55+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,33 @@
   }
  ],
  "items": [
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Rethinking Claude Code best practices",
+   "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "date": "2026-12-16",
+   "summary": "Anthropic官方说，用Claude Code的最佳实践已经从写提示词转到搭好运行环境。文章给了精简CLAUDE.md、设置权限和禁止规则、用沙箱和云端跑长任务的具体做法。还有一块是先写验收测试并且不让Claude去改，再用钩子在测试没过时让它继续修。让Claude长时间自己干活的人值得照着配一遍。",
+   "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
+   "priority": "high",
+   "tags": [
+    "AI",
+    "Eval"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "date": "2026-12-16",
+   "summary": "Anthropic和Arm合作，把让AI agent安全操作物理设备的开放规范Model Hardware Standard推向更多设备，从传感器到整个工厂的机器人。每台设备都能设置安全上限，连温度传感器的芯片上也能跑。离日常用AI还比较远，但能看出agent正在从屏幕走向现实世界。",
+   "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
   {
    "company": "OpenAI",
    "key": "openai",
@@ -46,6 +73,19 @@
    "date": "2026-12-15",
    "summary": "Anthropic、OpenAI和Meta联合披露了一个俄罗斯背景的团伙，用Claude帮忙写话术，骗低收入国家的求职者去给俄军干活。报告讲了团伙怎么拉人、怎么收钱、怎么躲检测，还有Anthropic是怎么发现并封号的。想了解AI被滥用的真实样子，这篇是一手材料。",
    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "date": "2026-12-15",
+   "summary": "Anthropic提出七条政策原则，主张立法要求前沿AI公司在内部嵌入独立评估方，并且给他们接近内部安全人员的权限。评估报告要公开，政府也要能据此采取行动。想了解AI安全监管大致往哪走的话，这篇可以扫一眼。",
+   "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
    "priority": "medium",
    "tags": [
     "AI"
@@ -98,19 +138,6 @@
    "date": "2026-12-10",
    "summary": "Anthropic和几位经济学家合写的一篇工作论文，用一个增长模型去推演AI能力会不会越来越快。起因是Claude已经在明显加快AI研究本身，最新估计说Anthropic的整体进展速度可能被翻了一倍。适合想弄清“加速”这个说法到底有多少依据的人读。",
    "image": "https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "The political economy of multi-agent governance",
-   "link": "https://www.anthropic.com/research/multi-agent-governance",
-   "date": "2026-12-09",
-   "summary": "Anthropic用政治经济学的眼光看一群AI agent一起干活时出现的问题，比如抢着耗尽共享资源、规则越来越多、互相等着对方。他们发现直接给agent明确具体的指令很管用，而用钱或惩罚这类激励手段常常没效果。做多agent系统的人可以看看，里面的失败案例很实在。",
-   "image": "https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg",
    "priority": "medium",
    "tags": [
     "AI"
