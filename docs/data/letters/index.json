@@ -1,6 +1,17 @@
 {
  "letters": [
   {
+   "id": "be-673",
+   "series": "Benedict's Newsletter",
+   "author": "Benedict Evans",
+   "number": 673,
+   "title": "Benedict's Newsletter: No. 673",
+   "subtitle": "",
+   "link": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id=dccad37605",
+   "date": "2026-12-15",
+   "links_count": 46
+  },
+  {
    "id": "be-672",
    "series": "Benedict's Newsletter",
    "author": "Benedict Evans",
@@ -56,5 +67,5 @@
    "links_count": 16
   }
  ],
- "updated_at": "2026-12-08T18:18:37+00:00"
+ "updated_at": "2026-12-16T18:18:25+00:00"
 }
