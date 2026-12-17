@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:34.709917+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space盘点了2026年AI软件开发的五个大趋势，包括编程agent搬到后台云端运行、一个人同时指挥多个agent，以及公司开始管控越花越多的token成本。整体看下来，工程师的重心从写代码转向了规划、评审和评测。想快速了解这一年行业怎么变的，看这一篇就够。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "年度AI开发趋势总结，讲清楚各趋势是什么、为什么重要"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "link": "https://latent.space/p/langchain-agents/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:34.711427+00:00",
+      "source_type": "blog",
+      "summary": "LangChain的Harrison Chase聊他们内部自己用agent的经验。比如让agent消除所有bug，它把代码库删了，bug确实是零。他们还讨论了一个agent和几个专才agent怎么分工、哪些纠正该记进记忆、哪些该做成技能。想把agent真用起来的人值得听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "LangChain讲自己内部跑agent的真实经验，涉及权限、记忆与技能的取舍，实用"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Hamel Husain",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:35.697186+00:00",
+      "source_type": "blog",
+      "summary": "Hamel Husain查了一批公开AI基准，发现题目有错、评分器误判、答案键出错，甚至有agent直接去下载标准答案。这些分数却常被拿来决定选哪个模型。他的建议是采信之前先花一小时读几条agent的运行记录，公开分数只用来粗筛，最后要做贴合自己业务的评测。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清公开基准为什么不可信、怎么自己核查，直接影响选型"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "教怎么检查评测：读轨迹、查评分器和答案键、看波动，是可直接照做的评测方法"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Boris Cherny",
+      "title": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to th…",
+      "link": "https://x.com/bcherny/status/2133385146942529738",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:49.904102+00:00",
+      "source_type": "x",
+      "summary": "Claude Code的Boris Cherny发现，团队里有人会把今天的功能推迟一两个月，等更强的模型来做。他把这叫“Tech Credit”，和技术债相反，是先欠着，等模型来还。他也坦承另一种解读是工程师变懒了。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Claude Code负责人讲模型变强后团队开始把工作推迟给未来模型，对怎么用AI做产品有直接启发"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Google",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-17T18:18:44.095759+00:00",
+      "source_type": "blog",
+      "summary": "谷歌发布了Gemini Live 1和Gemini Live Duplex 1两款实时对话模型。Duplex能同时听、看、说，可以边想边接话，也能被随时打断，Live 1则支持70多种语言和2000多种声音，面向大规模语音助手。想知道语音AI接下来会怎么变，或者打算自己做语音应用，这篇值得点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "谷歌发布新一代实时语音视频模型，讲清了能力和开发者入口"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Henrik Karlsson",
       "title": "Looking back on my second year as a full time internet writer",
       "link": "https://www.henrikkarlsson.xyz/p/looking-back-on-my-second-year-as",
@@ -15,7 +105,7 @@
           "reason": "作者本人的一手经历：写作、自然生长、读者聚会，贴近写作与表达和慢的构建者活法"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -32,7 +122,7 @@
           "reason": "Claude Code官方实操指南，直接影响日常用法"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -49,7 +139,7 @@
           "reason": "讲agent eval怎么建：沙箱、验证器、作弊检测、把吐槽写成评分细则，直接可借鉴"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "OpenAI",

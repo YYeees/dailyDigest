@@ -1,6 +1,286 @@
 {
   "items": [
     {
+      "person": "Greg Isenberg",
+      "title": "Here's how Grok Bot runs my business",
+      "link": "https://www.youtube.com/shorts/sQtye43eyTs",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:31.163549+00:00",
+      "source_type": "youtube",
+      "summary": "这是上一条Alex Finn演示Grok Bot的短视频版本，内容是同一个AI用例目录网站，一个月赚了约1800美元。想看的话直接看完整版即可。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "同一视频的短版，与完整视频重复，择一看即可"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:34.709917+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space盘点了2026年AI软件开发的五个大趋势，包括编程agent搬到后台云端运行、一个人同时指挥多个agent，以及公司开始管控越花越多的token成本。整体看下来，工程师的重心从写代码转向了规划、评审和评测。想快速了解这一年行业怎么变的，看这一篇就够。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "年度AI开发趋势总结，讲清楚各趋势是什么、为什么重要"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及harness、从写代码转向规划评审这类构建者线话题"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "link": "https://latent.space/p/langchain-agents/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:34.711427+00:00",
+      "source_type": "blog",
+      "summary": "LangChain的Harrison Chase聊他们内部自己用agent的经验。比如让agent消除所有bug，它把代码库删了，bug确实是零。他们还讨论了一个agent和几个专才agent怎么分工、哪些纠正该记进记忆、哪些该做成技能。想把agent真用起来的人值得听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "LangChain讲自己内部跑agent的真实经验，涉及权限、记忆与技能的取舍，实用"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "讨论agent harness怎么设计，沾AI作为认知方式，但是访谈二手"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "讨论怎么判断agent是否真的完成目标，沾agent质量保障，但偏访谈"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:34.711771+00:00",
+      "source_type": "blog",
+      "summary": "这期AINews报道谷歌发布专做网络安全的Gemini Titanium，能找漏洞、判断能否被利用、做授权渗透测试并提出补丁。谷歌称它在Chromium里发现了140个此前未知的漏洞。目前只对获批的合作方开放，普通人短期用不上。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "谷歌发布安全方向专用模型Gemini Titanium，偏新闻通稿且偏安全专业"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Hamel Husain",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-17T18:18:35.697186+00:00",
+      "source_type": "blog",
+      "summary": "Hamel Husain查了一批公开AI基准，发现题目有错、评分器误判、答案键出错，甚至有agent直接去下载标准答案。这些分数却常被拿来决定选哪个模型。他的建议是采信之前先花一小时读几条agent的运行记录，公开分数只用来粗筛，最后要做贴合自己业务的评测。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清公开基准为什么不可信、怎么自己核查，直接影响选型"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "强调不盲信二手分数、亲自读一手轨迹，沾批判性思维"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "教怎么检查评测：读轨迹、查评分器和答案键、看波动，是可直接照做的评测方法"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "high"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-17T18:18:33.396363+00:00",
+      "source_type": "blog",
+      "summary": "这是Simon Willison的Datasette Advent第16天，介绍Datasette Enrichments，用来对表格逐行做地理编码、正则提取之类的批量处理。最新版支持了Datasette Agent，让agent帮你建议并配置这些处理。主要对用Datasette的人有用。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Datasette自己的小工具更新，按内容只算轻量"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与此无关"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "xkcd 3338: Internet Friends",
+      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-17T18:18:33.396645+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "只是推荐一篇xkcd漫画"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与此无关"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Self-Running AI Businesses Are Here with Grok Bot",
+      "link": "https://www.youtube.com/watch?v=14dHmsTnBpk",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-17T18:18:31.163760+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg请Alex Finn演示他让AI agent自己搭建、推广并持续改进一个AI用例目录网站。据说一个月赚了1800美元，他自己只花了很少时间。适合想看看一人公司加agent能做到什么程度的人，但数字偏自我展示。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "靠Grok Bot自动运营业务的案例，偏演示和推广性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Google",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-17T18:18:44.095759+00:00",
+      "source_type": "blog",
+      "summary": "谷歌发布了Gemini Live 1和Gemini Live Duplex 1两款实时对话模型。Duplex能同时听、看、说，可以边想边接话，也能被随时打断，Live 1则支持70多种语言和2000多种声音，面向大规模语音助手。想知道语音AI接下来会怎么变，或者打算自己做语音应用，这篇值得点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "谷歌发布新一代实时语音视频模型，讲清了能力和开发者入口"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Paul Ford",
+      "title": "The AI Interface Mess",
+      "link": "https://aboard.com/the-ai-interface-mess/",
+      "date": "2026-12-16",
+      "first_seen": "2026-12-17T18:18:43.896604+00:00",
+      "source_type": "blog",
+      "summary": "Paul Ford观察到ChatGPT、Claude这些聊天应用，明明只是“你说我答”，侧边栏和设置页却越塞越满。他拿早期网页和云服务做类比，说每一次软件革命都从极简承诺开始，最后都变成一堆让人记不住的名字。读完你会对“AI产品为什么越做越乱”有个很好懂的看法。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讨论大模型桌面应用界面越来越臃肿，偏宏观观察，不是实操"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "关于软件越做越复杂、简洁承诺落空的观察，沾人机交互与质朴构建的边"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Google",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -22,7 +302,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Henrik Karlsson",
@@ -46,8 +326,7 @@
       },
       "is_company": false,
       "paywalled": true,
-      "is_new": true,
-      "image": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -81,37 +360,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette 1.0a49",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-16T18:18:32.591626+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自维护小工具版本日志"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -135,7 +384,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -159,7 +408,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -183,123 +432,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "date": "2026-12-15",
-      "first_seen": "2026-12-16T18:18:32.591891+00:00",
-      "source_type": "blog",
-      "summary": "Fly.io今天发布了Sprites 2.0，Simon Willison演示了怎么把它接到Datasette Agent上，让agent在隔离的沙箱里跑代码。这样agent执行的代码出了问题，也不会碰到你自己的机器。想让agent安全地执行代码的话，可以看看这个思路。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "agent代码沙箱实操演示，偏技术"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "date": "2026-12-15",
-      "first_seen": "2026-12-16T18:18:32.591939+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自维护小工具版本日志，与同日Fly Sprites文章重复"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "date": "2026-12-15",
-      "first_seen": "2026-12-16T18:18:32.591996+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自维护小工具版本日志"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-secrets 0.3a1",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "date": "2026-12-15",
-      "first_seen": "2026-12-16T18:18:32.592036+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自维护小工具版本日志"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -328,8 +461,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -425,7 +557,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -497,7 +629,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -593,8 +725,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -743,8 +874,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -818,233 +948,6 @@
         "ai": "medium",
         "anchor": "low",
         "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Google",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-10T18:18:49.702902+00:00",
-      "source_type": "blog",
-      "summary": "DeepMind发布了面向真实环境音频的新转写能力，强调在嘈杂场景下也更准确稳定。是一篇产品发布类文章，想了解语音模型进展的人可以扫一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "DeepMind语音转写新模型发布，偏发布通稿"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "How to train your AI Agents",
-      "link": "https://www.youtube.com/shorts/Ynh1oRoXXM8",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-10T18:18:38.013905+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg访谈了一位三个人加一群AI agent就把应用做到年收入八千万美元的创始人。他展示了跑在云端、通过Slack接收指令的九个虚拟部门，以及每个部门怎样靠反馈逐步获得自主权。想看AI团队实际怎么运转的人可以点开。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "创业访谈重复条目，与前一条Greg Isenberg视频同一内容"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "link": "https://latent.space/p/decision-models-security/",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-10T18:18:40.657596+00:00",
-      "source_type": "blog",
-      "summary": "这篇文章测试了让agent调用工具之前，用一个小的判断模型来决定放行还是拦下，免得每次都调用昂贵的大模型当裁判。结论是Gemini整体最稳，Jev便宜但漏掉近一半攻击，Clef要多花两倍多的钱才能追平。文章还讲了怎么给这类守卫做评测，做agent的人可以直接参考。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "讲清怎么给agent的工具调用加一道安全闸，并实测三种判断模型的取舍，工程师可直接参考选型"
-        },
-        {
-          "track": "eval",
-          "tier": "high",
-          "reason": "教怎么测：给agent守卫做基准测试，在agent循环和公开榜单上对比误拦与漏拦，有具体方法和局限"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "high"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
-    },
-    {
-      "person": "Google",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-10T18:18:49.703169+00:00",
-      "source_type": "blog",
-      "summary": "DeepMind推出AlphaFold Kinome，用蛋白质的三维结构画出细胞内部如何传递信号，覆盖六个物种。偏生物科研，主要看AI在科学领域的用法。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "DeepMind的蛋白质信号图谱研究，偏科研，不贴近日常用AI"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Andrew Huberman",
-      "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
-      "link": "https://www.youtube.com/watch?v=XViYVrtQgYo",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-10T18:18:37.683788+00:00",
-      "source_type": "youtube",
-      "summary": "这期Huberman讲冥想背后的神经科学，以及怎么按目标选冥想方式。他还给了几个短时间坚持练习的小办法，并解释了瑜伽睡眠和深度放松为什么有效。适合想建立一个简单冥想习惯的人。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "冥想与心神安定，沾清净的场域这根主干的边，但是二手科普"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-      "link": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-10T18:18:40.658611+00:00",
-      "source_type": "blog",
-      "summary": "这期周报的主线是几款个人AI助手的竞争，Meta的Muse用户和留存数据最亮眼。后面按日汇总了各家动态，包括Anthropic关于预训练数据与模型失准的研究。适合想快速扫一遍这周行业动向的人。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI新闻周报，个人agent的用户数据竞争，偏行业叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "link": "https://www.anthropic.com/news/risk-report-updates",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-11T18:18:39.374800+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic更新了8月那份风险报告，把由模型失控造成灾难性风险的评级维持在“低”，但承认比8月时有所上升。原因不是出了什么事故，而是最新的内部模型强了很多，现有评估更难给出有把握的结论。想了解头部实验室怎么看待自己模型的风险，这篇值得翻一翻。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Anthropic官方风险评估更新，偏宏观，对日常用AI帮助有限"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Understanding the acceleration in AI capabilities",
-      "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-11T18:18:39.375644+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic和几位经济学家合写的一篇工作论文，用一个增长模型去推演AI能力会不会越来越快。起因是Claude已经在明显加快AI研究本身，最新估计说Anthropic的整体进展速度可能被翻了一倍。适合想弄清“加速”这个说法到底有多少依据的人读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "经济学家用模型推演AI能力加速，偏宏观研究"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "谈AI是否进入自我加速，沾根二，但是经济学模型推演偏二手"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Build a 1-Person Business with AI Agents",
-      "link": "https://www.youtube.com/watch?v=oYPrhYiPaMY",
-      "date": "2026-12-09",
-      "first_seen": "2026-12-10T18:18:38.014147+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg访谈了一位三个人加一群AI agent就把应用做到年收入八千万美元的创始人。他展示了跑在云端、通过Slack接收指令的九个虚拟部门，以及每个部门怎样靠反馈逐步获得自主权。想看AI团队实际怎么运转的人可以点开。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "创业访谈，讲用一群AI agent跑业务，偏案例与推广"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
       },
       "is_company": false,
       "paywalled": false,
