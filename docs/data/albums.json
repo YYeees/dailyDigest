@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:19:52+00:00",
+ "updated_at": "2026-12-17T18:19:49+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -718,6 +718,13 @@
    "bio": "写软件和互联网的作家，写过那篇四万字的长文《What Is Code?》。和 Rich Ziade 先后合办了 Postlight 和 Aboard，每周在公司博客上写一篇：AI 怎么改变做软件这件事、网络还能是什么样，幽默又有人味。",
    "tracks": [
     {
+     "title": "The AI Interface Mess",
+     "link": "https://aboard.com/the-ai-interface-mess/",
+     "date": "2026-12-16",
+     "kind": "blog",
+     "note": "Paul Ford观察到ChatGPT、Claude这些聊天应用，明明只是“你说我答”，侧边栏和设置页却越塞越满。他拿早期网页和云服务做类比，说每一次软件革命都从极简承诺开始，最后都变成一堆让人记不住的名字。读完你会对“AI产品为什么越做越乱”有个很好懂的看法。"
+    },
+    {
      "title": "Don’t Ship Software!",
      "link": "https://aboard.com/dont-ship-software/",
      "date": "2026-12-09",
@@ -774,9 +781,9 @@
      "note": "Paul Ford说自己不让AI替他写文章，但每天读上千字AI生成的文字，比如按他要求筛选行业新闻的日报。他一路做下来，发现自己总是不知不觉做出了搜索引擎。重点是AI泛滥反而让这类工具变得必要。"
     }
    ],
-   "latest": "2026-12-09",
-   "latest_title": "Don’t Ship Software!",
-   "latest_link": "https://aboard.com/dont-ship-software/"
+   "latest": "2026-12-16",
+   "latest_title": "The AI Interface Mess",
+   "latest_link": "https://aboard.com/the-ai-interface-mess/"
   }
  ]
 }

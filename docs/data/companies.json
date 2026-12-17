@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:19:55+00:00",
+ "updated_at": "2026-12-17T18:19:51+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -113,32 +113,6 @@
    "summary": "OpenAI发布新旗舰模型GPT-6.3 Astra，API价格不变，ChatGPT Plus等套餐的用量涨到三倍。新增的“持续模式”能让模型在Codex里对一个请求连续工作几小时甚至一整天，另外能直接听音频、看视频。如果你每天都在用Codex或ChatGPT干活，这次升级会直接改变你能交给它的任务大小。",
    "image": null,
    "priority": "high",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "link": "https://www.anthropic.com/news/risk-report-updates",
-   "date": "2026-12-10",
-   "summary": "Anthropic更新了8月那份风险报告，把由模型失控造成灾难性风险的评级维持在“低”，但承认比8月时有所上升。原因不是出了什么事故，而是最新的内部模型强了很多，现有评估更难给出有把握的结论。想了解头部实验室怎么看待自己模型的风险，这篇值得翻一翻。",
-   "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Understanding the acceleration in AI capabilities",
-   "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-   "date": "2026-12-10",
-   "summary": "Anthropic和几位经济学家合写的一篇工作论文，用一个增长模型去推演AI能力会不会越来越快。起因是Claude已经在明显加快AI研究本身，最新估计说Anthropic的整体进展速度可能被翻了一倍。适合想弄清“加速”这个说法到底有多少依据的人读。",
-   "image": "https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg",
-   "priority": "medium",
    "tags": [
     "AI"
    ]
