@@ -345,7 +345,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png"
     },
     {
       "person": "Latent Space",
@@ -379,7 +380,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png"
     },
     {
       "person": "Latent Space",
@@ -437,7 +439,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png"
     },
     {
       "person": "Anthropic",
@@ -509,7 +512,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
     },
     {
       "person": "Paul Ford",
@@ -586,7 +590,8 @@
       },
       "is_company": false,
       "paywalled": true,
-      "is_new": false
+      "is_new": false,
+      "image": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg"
     },
     {
       "person": "Anthropic",
@@ -620,7 +625,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
     },
     {
       "person": "Latent Space",
@@ -721,7 +727,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
     },
     {
       "person": "Google",
@@ -985,7 +992,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
     },
     {
       "person": "Dan Koe",
@@ -1134,7 +1142,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
     },
     {
       "person": "OpenAI",

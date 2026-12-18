@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T18:19:51+00:00",
+ "updated_at": "2026-12-18T18:20:22+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,32 @@
   }
  ],
  "items": [
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18",
+   "summary": "OpenAI讲了ChatGPT怎么让模型为每个回答现场生成专属界面，比如图表和可交互控件。做法是让模型输出熟悉的写法，服务端编译，客户端在沙箱里运行，一边生成一边就能操作。做AI产品的人可以看看它怎么把界面也交给模型。",
+   "image": null,
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "link": "https://www.anthropic.com/research/progress-on-flashprove",
+   "date": "2026-12-17",
+   "summary": "Anthropic更新了开源研究项目FlashProve，它能让AI服务商附上一份密码学证明，说明你收到的回复确实来自它承诺的那个模型。这次的更新让证明更快、更私密，还能证明安全检查真的跑过。门槛比较高，但想了解怎么验证“你用的模型是不是真的那个模型”可以扫一眼。",
+   "image": "https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
   {
    "company": "Anthropic",
    "key": "anthropic",
