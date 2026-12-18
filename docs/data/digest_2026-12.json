@@ -15,7 +15,7 @@
           "reason": "年度AI开发趋势总结，讲清楚各趋势是什么、为什么重要"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -32,7 +32,7 @@
           "reason": "LangChain讲自己内部跑agent的真实经验，涉及权限、记忆与技能的取舍，实用"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Hamel Husain",
@@ -54,7 +54,7 @@
           "reason": "教怎么检查评测：读轨迹、查评分器和答案键、看波动，是可直接照做的评测方法"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Boris Cherny",
@@ -71,7 +71,7 @@
           "reason": "Claude Code负责人讲模型变强后团队开始把工作推迟给未来模型，对怎么用AI做产品有直接启发"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Google",
@@ -88,7 +88,7 @@
           "reason": "谷歌发布新一代实时语音视频模型，讲清了能力和开发者入口"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Henrik Karlsson",
@@ -264,6 +264,23 @@
         }
       ],
       "is_new": false
+    },
+    {
+      "person": "Google",
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-18T18:19:11.430110+00:00",
+      "source_type": "blog",
+      "summary": "谷歌发布了新模型Gemini Helium，主打又快又省，同样的智能水平下输出的字数少了四成以上。它特别适合改代码、调试和多步骤的工程任务，很少乱动无关的代码，开发者和普通用户都能用上。如果你日常在选模型，这条能帮你判断要不要换。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "前沿模型新发布，讲清楚了定位、成本和使用入口"
+        }
+      ],
+      "is_new": true
     },
     {
       "person": "Anthropic",

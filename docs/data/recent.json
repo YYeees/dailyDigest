@@ -1,6 +1,300 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "link": "https://latent.space/p/databricks-unity-ontology/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-18T18:19:00.733201+00:00",
+      "source_type": "blog",
+      "summary": "Databricks把给企业AI助手提供背景知识的Unity Ontology开源了，同时拿到四十亿美元融资。文章讲了它怎么让AI助手理解公司业务，以及这块“上下文层”现在为什么成了各家争夺的地方。适合了解企业AI的走向。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "企业数据平台动态，偏行业新闻"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "link": "https://latent.space/p/atlassian/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-18T18:19:00.734321+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space采访Atlassian的CEO，聊AI怎么改变软件开发，比如怎么把上下文喂给编程agent，以及AI写的代码最后有多少真正留了下来。还谈到哪些改动可以不经人工审查，对团队怎么用AI写代码有参考价值，适合当播客听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讨论AI时代软件开发流程，含数据与实践，但是访谈形式"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "提到哪些改动可以安全地跳过人工审查，沾质量保障的边"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Hang Xu",
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-18T18:18:59.988771+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison引用了一位设计师的观察，AI工具是先给你一个大而全的东西，再让你一点点删减，设计师从“搭建者”变成“删减者”。配的那张梗图很准确地画出了用编程agent干活的感觉。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "一条关于AI设计工具改变工作方式的引用"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-18T18:19:03.763920+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI讲了ChatGPT怎么让模型为每个回答现场生成专属界面，比如图表和可交互控件。做法是让模型输出熟悉的写法，服务端编译，客户端在沙箱里运行，一边生成一边就能操作。做AI产品的人可以看看它怎么把界面也交给模型。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "ChatGPT界面生成的工程实现，需要一定技术背景"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "llm-openai-via-codex 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-18T18:18:59.989082+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无关"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "link": "https://latent.space/p/ainews-claude-conjectures/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-18T18:19:00.734670+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic推出Claude Conjectures，让大量AI代理在生物数据里提出研究假设，再层层筛选，最后留下两百多条交给科学家验证。文中最有意思的是，一个还没发布的新模型单独跑一天，产出比一百个旧代理还多。想看AI做科研到了哪一步可以读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI用于科学研究的趋势新闻，偏宏观，与日常用AI关系不大"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "My Grok Bot finds me Business Ideas 24/7",
+      "link": "https://www.youtube.com/shorts/J5f6LL-drc0",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-18T18:18:58.107362+00:00",
+      "source_type": "youtube",
+      "summary": "Alex Finn向Greg Isenberg展示一个由他的AI代理自己搭建、推广并不断改进的目录网站，据说上个月赚了一千多美元。属于有趣的案例展示，具体含金量要自己判断。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创作者案例推广，偏轻量"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Gilad Edelman",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-18T18:18:59.989111+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison引用了《大西洋月刊》一段话，讲真正自己一字一句写作的人，会因为有人拿ChatGPT刷出光鲜的空洞文字而丢掉机会，读者对文学把关人的信任也会受损。这是在谈AI时代写作的诚信问题，很短，几十秒能读完。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI写作冒充与文学圈信任的评论引用"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "清单外但值得注意：写作中一手表达与“作弊”的对照，贴近一手不二手"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "UK mountains in the Grand Canyon",
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-18T18:18:59.989150+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与AI无关的小工具"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-18T18:18:59.989170+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "自家工具的演示视频，沾边但分量轻"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "无"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Feeling behind on AI? You're probably ahead",
+      "link": "https://www.youtube.com/shorts/0uwWzdWdaWg",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-18T18:18:58.107387+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg请Dan Shipper演示Skydive，这是一个你对它说话、它同时替你操作电脑的AI助手。他当场让它去找推文并写评论，可以直观感受这类电脑操作型agent现在到什么程度。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "演示AI代理操控电脑的实操视频，偏演示"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Greg Isenberg",
       "title": "Here's how Grok Bot runs my business",
       "link": "https://www.youtube.com/shorts/sQtye43eyTs",
@@ -22,7 +316,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -51,8 +345,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -86,8 +379,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -111,7 +403,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Hamel Husain",
@@ -145,27 +437,21 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png"
+      "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-17T18:18:33.396363+00:00",
+      "person": "Anthropic",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "link": "https://www.anthropic.com/research/progress-on-flashprove",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-18T18:19:09.476314+00:00",
       "source_type": "blog",
-      "summary": "这是Simon Willison的Datasette Advent第16天，介绍Datasette Enrichments，用来对表格逐行做地理编码、正则提取之类的批量处理。最新版支持了Datasette Agent，让agent帮你建议并配置这些处理。主要对用Datasette的人有用。",
+      "summary": "Anthropic更新了开源研究项目FlashProve，它能让AI服务商附上一份密码学证明，说明你收到的回复确实来自它承诺的那个模型。这次的更新让证明更快、更私密，还能证明安全检查真的跑过。门槛比较高，但想了解怎么验证“你用的模型是不是真的那个模型”可以扫一眼。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "Datasette自己的小工具更新，按内容只算轻量"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与此无关"
+          "reason": "偏研究原型，需要密码学背景"
         }
       ],
       "tiers": {
@@ -173,36 +459,7 @@
         "anchor": "low",
         "eval": "low"
       },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "xkcd 3338: Internet Friends",
-      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-17T18:18:33.396645+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "只是推荐一篇xkcd漫画"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与此无关"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
+      "is_company": true,
       "paywalled": false,
       "is_new": true
     },
@@ -228,7 +485,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Google",
@@ -252,8 +509,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+      "is_new": false
     },
     {
       "person": "Paul Ford",
@@ -282,7 +538,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Google",
@@ -330,8 +586,7 @@
       },
       "is_company": false,
       "paywalled": true,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -365,8 +620,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -467,8 +721,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -732,8 +985,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -882,8 +1134,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -906,59 +1157,6 @@
         "eval": "low"
       },
       "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Each Agent Department has 5 core parts",
-      "link": "https://www.youtube.com/shorts/Rtw0icZqKrI",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-11T18:18:27.788883+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg访谈Kenshi Arasaki，他靠三个人和一群AI agent，七个月把应用做到了8000万美元的年收入。他有九个跑在云服务器上的虚拟部门，通过Slack接收指令，从客服到专门负责新建部门的agent都有。重点看每个部门怎么靠反馈一步步获得自主权。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "创业案例访谈，偏娱乐和推广性质"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "link": "https://latent.space/p/lovable/",
-      "date": "2026-12-10",
-      "first_seen": "2026-12-11T18:18:31.081372+00:00",
-      "source_type": "blog",
-      "summary": "Latent Space和Syntax合作，采访Lovable的CTO，聊他们怎么给上百个编码agent的结果挑出最好的一个。编译通过只是最低门槛，真正的考验可能是客户愿不愿意付钱。还聊到第一版多agent系统反而让产品变差，以及为什么AI生成的应用长得都差不多。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Lovable CTO谈编码agent工程，播客节目，偏产品故事"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "谈怎么从100个agent答案里选出赢家，沾agent质量验证"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
       "paywalled": false,
       "is_new": false
     }
