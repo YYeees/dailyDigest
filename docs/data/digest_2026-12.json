@@ -2,6 +2,40 @@
   "items": [
     {
       "person": "Latent Space",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "date": "2026-12-19",
+      "first_seen": "2026-12-19T18:19:00.794825+00:00",
+      "source_type": "blog",
+      "summary": "这期梳理了OpenAI、Google和Thinking Machines三家在几天内发布的实时语音视频模型。重点讲GPT-Live-1.2怎么一边看听说，一边把复杂任务交给后台模型去做，开发者还多了一个控制它多爱插话的设置。想跟上实时AI交互这条线，这篇是个好入口。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲三家实时对话模型一周内集中发布，说明各自能力和开发者新参数，是前沿趋势"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-19T18:19:09.233104+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic宣布从下一个Opus模型开始，会拦住用Claude做大模型预训练研究的用法，同时调整训练，让新模型在这类研发上的进步放慢。非大模型的机器学习和普通编程不受影响，被拦时用户可以退回旧模型继续。如果你的工作会碰到模型训练，这条会直接影响你的用法。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Anthropic官方说明下一个Opus起会拦截预训练研究，直接影响日常怎么用Claude"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
       "title": "Top 5 AI Software Development Trends of 2026",
       "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
       "date": "2026-12-17",
@@ -227,6 +261,23 @@
       "is_new": false
     },
     {
+      "person": "Andrew Ng",
+      "title": "Chatbots were trained to get things done, not to help us gain and retain knowledge",
+      "link": "https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn",
+      "date": "2026-12-11",
+      "first_seen": "2026-12-19T18:19:10.960257+00:00",
+      "source_type": "blog",
+      "summary": "吴恩达说现在的聊天机器人只会给答案，用它的学生做练习更好，但闭卷考试反而比没用的人低了17%，而且他们自己还感觉不到。他由此提出，AI要少替人想，多帮人学会。对在意“思考不能外包”的人，这篇值得一读。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "直接踩中“认知系统不能外包”这条母题，认知卸载导致认知萎缩"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
       "link": "https://latent.space/p/decision-models-security/",
@@ -280,7 +331,7 @@
           "reason": "前沿模型新发布，讲清楚了定位、成本和使用入口"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",

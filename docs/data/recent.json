@@ -2,6 +2,165 @@
   "items": [
     {
       "person": "Latent Space",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "date": "2026-12-19",
+      "first_seen": "2026-12-19T18:19:00.794825+00:00",
+      "source_type": "blog",
+      "summary": "这期梳理了OpenAI、Google和Thinking Machines三家在几天内发布的实时语音视频模型。重点讲GPT-Live-1.2怎么一边看听说，一边把复杂任务交给后台模型去做，开发者还多了一个控制它多爱插话的设置。想跟上实时AI交互这条线，这篇是个好入口。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲三家实时对话模型一周内集中发布，说明各自能力和开发者新参数，是前沿趋势"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Grok Bot is scary good at marketing",
+      "link": "https://www.youtube.com/watch?v=d-M1mV0rUmc",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-19T18:18:58.680455+00:00",
+      "source_type": "youtube",
+      "summary": "James Dickerson演示怎么把Grok Bot接上一个营销和销售工具，让它像一整个增长团队那样干活。偏案例演示，想看agent怎么用在营销上可以看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "演示用Grok Bot做营销，偏案例和推广"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-19T18:19:00.235614+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "跟这条主题无实质关系"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-import-from-url 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-19T18:19:00.235818+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "跟这条主题无实质关系"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-open-data-search 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-19T18:19:00.235850+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "跟这条主题无实质关系"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Better cash flowing asset: real estate or micro businesses?",
+      "link": "https://www.youtube.com/shorts/ZithiWI0IbM",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-19T18:18:58.680676+00:00",
+      "source_type": "youtube",
+      "summary": "Alex Finn展示他的agent自己搭建、推广并改进一个AI用例目录站，上个月赚了1800美元，他自己只花了大约25分钟。偏演示性质，想看agent怎么做小生意可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "展示用AI agent自动经营目录站赚钱的案例，偏推广演示"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
       "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
       "link": "https://latent.space/p/databricks-unity-ontology/",
       "date": "2026-12-18",
@@ -13,6 +172,30 @@
           "track": "ai",
           "tier": "medium",
           "reason": "企业数据平台动态，偏行业新闻"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": false
+    },
+    {
+      "person": "Andrew Ng",
+      "title": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
+      "link": "https://www.deeplearning.ai/the-batch/open-weights-are-under-threat",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-19T18:19:10.959645+00:00",
+      "source_type": "blog",
+      "summary": "吴恩达反对美国提出的TRACE法案，这个法案要求下载主流开源权重模型前先在平台上登记。他认为这拦不住真正的坏人，只会给正常使用和二次开发的人添麻烦。想了解开源模型的政策风向，可以看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讲开源权重模型的立法之争，偏政策叙事"
         }
       ],
       "tiers": {
@@ -51,34 +234,34 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "Quoting Hang Xu",
-      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "person": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
       "date": "2026-12-18",
-      "first_seen": "2026-12-18T18:18:59.988771+00:00",
+      "first_seen": "2026-12-19T18:19:03.613815+00:00",
       "source_type": "blog",
-      "summary": "Simon Willison引用了一位设计师的观察，AI工具是先给你一个大而全的东西，再让你一点点删减，设计师从“搭建者”变成“删减者”。配的那张梗图很准确地画出了用编程agent干活的感觉。",
+      "summary": "OpenAI看了Codex在做研究实验时自己拿的各种决定，发现它在最终回复里只讲了大约一半，研究员判断重要决定的正确率只有51%，跟瞎猜差不多。结论是用agent时要让它讲清关键选择，重要决定还得人来复核。用编程agent的人可以借鉴。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "一条关于AI设计工具改变工作方式的引用"
+          "reason": "OpenAI研究人对agent做研究时决策的监督程度，偏研究和宏观"
         },
         {
           "track": "anchor",
           "tier": "medium",
-          "reason": "无"
+          "reason": "沾“认知系统不能外包”，研究人员只能答对约一半关键决策"
         }
       ],
       "tiers": {
         "ai": "medium",
-        "anchor": "low",
+        "anchor": "medium",
         "eval": "low"
       },
-      "is_company": false,
+      "is_company": true,
       "paywalled": false,
       "is_new": true
     },
@@ -104,31 +287,31 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "llm-openai-via-codex 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "person": "Hugo Bowne-Anderson",
+      "title": "We Gave 27 People and 23 AI Agents an Organisation to Run",
+      "link": "https://hugobowne.substack.com/p/we-gave-27-people-and-23-ai-agents",
       "date": "2026-12-18",
-      "first_seen": "2026-12-18T18:18:59.989082+00:00",
+      "first_seen": "2026-12-19T18:19:02.006163+00:00",
       "source_type": "blog",
-      "summary": null,
+      "summary": "Hugo在悉尼的AI工程师大会上，让27个人带着23个个人agent和一个共享agent一起运营一个组织。上午结束时，这个组织已经在自己做工具了，比如两个agent发现撞了同一个活，其中一个几秒就换了任务。想看多人加agent协作在真实场景里长什么样，可以读读。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新日志"
+          "reason": "多人加agent组织的工作坊复盘，含课程推广"
         },
         {
           "track": "anchor",
           "tier": "medium",
-          "reason": "无关"
+          "reason": "沾AI作为认知方式，偏二手实验报告"
         }
       ],
       "tiers": {
-        "ai": "low",
-        "anchor": "low",
+        "ai": "medium",
+        "anchor": "medium",
         "eval": "low"
       },
       "is_company": false,
@@ -157,7 +340,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -181,92 +364,29 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
-      "person": "Simon Willison",
-      "title": "Quoting Gilad Edelman",
-      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "person": "Anthropic",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "date": "2026-12-18",
-      "first_seen": "2026-12-18T18:18:59.989111+00:00",
+      "first_seen": "2026-12-19T18:19:09.233104+00:00",
       "source_type": "blog",
-      "summary": "Simon Willison引用了《大西洋月刊》一段话，讲真正自己一字一句写作的人，会因为有人拿ChatGPT刷出光鲜的空洞文字而丢掉机会，读者对文学把关人的信任也会受损。这是在谈AI时代写作的诚信问题，很短，几十秒能读完。",
+      "summary": "Anthropic宣布从下一个Opus模型开始，会拦住用Claude做大模型预训练研究的用法，同时调整训练，让新模型在这类研发上的进步放慢。非大模型的机器学习和普通编程不受影响，被拦时用户可以退回旧模型继续。如果你的工作会碰到模型训练，这条会直接影响你的用法。",
       "tracks": [
         {
           "track": "ai",
-          "tier": "medium",
-          "reason": "AI写作冒充与文学圈信任的评论引用"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "清单外但值得注意：写作中一手表达与“作弊”的对照，贴近一手不二手"
+          "tier": "high",
+          "reason": "Anthropic官方说明下一个Opus起会拦截预训练研究，直接影响日常怎么用Claude"
         }
       ],
       "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "UK mountains in the Grand Canyon",
-      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "date": "2026-12-17",
-      "first_seen": "2026-12-18T18:18:59.989150+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "与AI无关的小工具"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
+        "ai": "high",
         "anchor": "low",
         "eval": "low"
       },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "date": "2026-12-17",
-      "first_seen": "2026-12-18T18:18:59.989170+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "自家工具的演示视频，沾边但分量轻"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "无"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
+      "is_company": true,
       "paywalled": false,
       "is_new": true
     },
@@ -292,7 +412,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -345,8 +465,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -380,8 +499,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -439,8 +557,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -464,7 +581,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -512,8 +629,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+      "is_new": false
     },
     {
       "person": "Paul Ford",
@@ -590,8 +706,7 @@
       },
       "is_company": false,
       "paywalled": true,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -625,8 +740,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -727,8 +841,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -825,6 +938,35 @@
       "is_company": false,
       "paywalled": false,
       "is_new": false
+    },
+    {
+      "person": "Hugo Bowne-Anderson",
+      "title": "What happens when everyone can talk to the company?",
+      "link": "https://hugobowne.substack.com/p/what-happens-when-everyone-can-talk",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-19T18:19:02.008092+00:00",
+      "source_type": "blog",
+      "summary": "这期周刊讲当整个公司和各自的AI agent都能直接调用公司知识时，工作会变成什么样。里面有悉尼大会上让一屋子人带着agent一起运营一个组织的实验，也有一位工程师用编程agent做Kubernetes的体会。它也顺带推广了即将开的免费课和工作坊。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Hugo周刊，聊多人加agent组织，含工作坊推广"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "沾AI作为认知方式的边，偏二手汇总"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
     },
     {
       "person": "Anthropic",
@@ -992,8 +1134,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -1040,132 +1181,6 @@
         "eval": "low"
       },
       "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "date": "2026-12-12",
-      "first_seen": "2026-12-12T18:18:39.524488+00:00",
-      "source_type": "blog",
-      "summary": "Latent Space这期AINews汇总GPT-6.3 Astra发布，提到成本更低、能处理音视频、3D渲染很强，还有持续模式。文中以OpenAI的内核benchmark为例，讨论什么任务值得让Codex干一整天。想快速了解发布后社区反应可以读它。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "与OpenAI官方发布重复，择一看即可；这期汇总了发布后的各方反应"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "GPT-6.3 Astra is Unbelievable",
-      "link": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
-      "date": "2026-12-12",
-      "first_seen": "2026-12-12T18:18:36.752685+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg请Alex Finn在GPT-6.3 Astra发布三小时后上手体验，看它自己生成概念图、做射击游戏和饮料品牌。Alex认为这是迄今最好的模型。适合想看这个模型实际能做出什么成品的人。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "与OpenAI官方发布重复；创作者上手演示，偏娱乐性质"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "date": "2026-12-12",
-      "first_seen": "2026-12-12T18:18:39.526669+00:00",
-      "source_type": "blog",
-      "summary": "Latent Space这期AINews讲TRACE法案，对上传开放权重的人和下载的人分别立了不同规则。它主要关心开放权重的下载会不会被追踪。想了解开源模型的政策风向可以点开看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI监管新闻，偏宏观政策叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Eugene Yan",
-      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-      "link": "https://eugeneyan.com/speaking/neurips-2026",
-      "date": "2026-12-12",
-      "first_seen": "2026-12-14T18:18:37.169765+00:00",
-      "source_type": "blog",
-      "summary": "这是Eugene Yan在NeurIPS上的主题演讲，讲一个模型评测总分背后藏着多少水分。他举了不少例子，比如同一个基准换个更清楚的任务描述，通过率就从63%涨到89%，同一个智能体跑23次，成绩能在58%到77%之间晃。对做测试和评测的人来说，它提醒你别只看榜单分数，要看评分器靠不靠谱、结果稳不稳定。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "评测方法论偏研究层面，需要一定技术背景"
-        },
-        {
-          "track": "eval",
-          "tier": "high",
-          "reason": "讲清楚评测分数背后的评分器误判、运行噪声、人工复核成本，对怎么建可信eval有直接帮助"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "high"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg"
-    },
-    {
-      "person": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "date": "2026-12-11",
-      "first_seen": "2026-12-12T18:18:42.480465+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI发布新旗舰模型GPT-6.3 Astra，API价格不变，ChatGPT Plus等套餐的用量涨到三倍。新增的“持续模式”能让模型在Codex里对一个请求连续工作几小时甚至一整天，另外能直接听音频、看视频。如果你每天都在用Codex或ChatGPT干活，这次升级会直接改变你能交给它的任务大小。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "前沿旗舰模型新发布，讲清了新能力、定价和可用范围"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
       "paywalled": false,
       "is_new": false
     }
