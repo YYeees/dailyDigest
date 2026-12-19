@@ -1,11 +1,12 @@
 {
  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": "https://static.simonwillison.net/static/2026/triptych.jpg",
- "https://eugeneyan.com/speaking/neurips-2026": "https://eugeneyan.com/assets/og_image/judge-2026.jpg",
  "https://www.henrikkarlsson.xyz/p/looking-back-on-my-second-year-as": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg",
  "https://claude.dev/blog/rethinking-claude-code-best-practices/": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
  "https://latent.space/p/harbor/": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png",
  "https://latent.space/p/top-5-ai-dev-trends-2026/": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png",
  "https://latent.space/p/langchain-agents/": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png",
  "https://hamel.dev/blog/posts/benchmarks/": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
- "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+ "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+ "https://latent.space/p/ainews-gpt-live-1-2/": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png",
+ "https://www.anthropic.com/news/expanding-safeguards-ai-research": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:20:19+00:00",
+ "updated_at": "2026-12-19T18:20:49+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -466,6 +466,20 @@
    "bio": "吴恩达。Coursera 联合创始人，DeepLearning.AI 和 AI Fund 的创办人，曾带领 Google Brain、做过百度首席科学家。每周在 The Batch 写一封「Dear friends」，讲 AI 工程、产品和职业。",
    "tracks": [
     {
+     "title": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
+     "link": "https://www.deeplearning.ai/the-batch/open-weights-are-under-threat",
+     "date": "2026-12-18",
+     "kind": "blog",
+     "note": "吴恩达反对美国提出的TRACE法案，这个法案要求下载主流开源权重模型前先在平台上登记。他认为这拦不住真正的坏人，只会给正常使用和二次开发的人添麻烦。想了解开源模型的政策风向，可以看看。"
+    },
+    {
+     "title": "Chatbots were trained to get things done, not to help us gain and retain knowledge",
+     "link": "https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn",
+     "date": "2026-12-11",
+     "kind": "blog",
+     "note": "吴恩达说现在的聊天机器人只会给答案，用它的学生做练习更好，但闭卷考试反而比没用的人低了17%，而且他们自己还感觉不到。他由此提出，AI要少替人想，多帮人学会。对在意“思考不能外包”的人，这篇值得一读。"
+    },
+    {
      "title": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
      "link": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning",
      "date": "2026-12-04",
@@ -520,25 +534,11 @@
      "date": "2026-10-16",
      "kind": "blog",
      "note": "吴恩达指出，大模型在写代码、解数学题这类答案能自动核对的任务上很强，但在需要判断的任务上差距比多数人以为的大。比如怎么回复一个客户的投诉，就没有标准答案可以检查。提醒大家别把数学和代码上的进展直接推到所有事情上。"
-    },
-    {
-     "title": "More Agents Demand More Compute",
-     "link": "https://www.deeplearning.ai/the-batch/scaling-up-for-future-ai-demands",
-     "date": "2026-10-09",
-     "kind": "blog",
-     "note": ""
-    },
-    {
-     "title": "We Should Be Encouraged By AI’s Cybersecurity Abilities: Why GLM-5.3’s High ExploitBench score is good news",
-     "link": "https://www.deeplearning.ai/the-batch/we-should-be-encouraged-by-ais-cybersecurity-abilities-why-glm-5-3s-high-exploitbench-score-is-good-news",
-     "date": "2026-10-02",
-     "kind": "blog",
-     "note": ""
     }
    ],
-   "latest": "2026-12-04",
-   "latest_title": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
-   "latest_link": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning"
+   "latest": "2026-12-18",
+   "latest_title": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
+   "latest_link": "https://www.deeplearning.ai/the-batch/open-weights-are-under-threat"
   },
   {
    "person": "Benedict Evans",
