@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "date": "2026-12-19",
+      "first_seen": "2026-12-20T18:18:42.817883+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己的Datasette项目介绍视频，仅顺带提到用Claude Code做转录页，AI占比很小"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "date": "2026-12-19",
+      "first_seen": "2026-12-20T18:18:42.818169+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison引用了Maciej Cegłowski参加一场AI峰会后的观察。用AI写代码、处理数据的人，都认定AI是变革性的技术，而人文社科的人更倾向于觉得它只是炒作过头。两边很难对话，一说就像在居高临下或者像邪教徒，适合想理解这道认知鸿沟的人读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "沾AI边的观点引述，偏宏观叙事，讲写代码用AI的人和只读文字的人对AI看法的分野"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "link": "https://latent.space/p/ainews-gpt-live-1-2/",
@@ -22,8 +80,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -47,94 +104,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:19:00.235614+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "跟这条主题无实质关系"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-import-from-url 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:19:00.235818+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "跟这条主题无实质关系"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-open-data-search 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:19:00.235850+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "跟这条主题无实质关系"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -158,7 +128,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -206,7 +176,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -264,7 +234,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -317,7 +287,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -389,8 +359,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -467,8 +436,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -502,8 +470,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -561,8 +528,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -634,8 +600,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+      "is_new": false
     },
     {
       "person": "Paul Ford",
@@ -712,8 +677,7 @@
       },
       "is_company": false,
       "paywalled": true,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -747,8 +711,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -849,8 +812,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -975,7 +937,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -1138,55 +1100,6 @@
       ],
       "tiers": {
         "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
-    },
-    {
-      "person": "Dan Koe",
-      "title": "I’m 30. If you feel lost in your 20s, read this.",
-      "link": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
-      "date": "2026-12-13",
-      "first_seen": "2026-12-13T18:18:31.139572+00:00",
-      "source_type": "blog",
-      "summary": "Dan Koe写给迷茫的二十几岁年轻人，说稳定的职业和一技傍身的确定感本来就不存在，AI只是把这一点放大了。他的建议是先动手做点东西，不必非要是热情所在，再靠文末的一套练习理清自己接下来想做什么。适合正处在方向感不强的时候读。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "high",
-          "reason": "沾根一，谈不确定时代如何自处、靠做东西找方向，但偏二手的成功学口吻"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "How to prompt GPT-6.3 Astra",
-      "link": "https://www.youtube.com/shorts/XJZS1CBMNjE",
-      "date": "2026-12-12",
-      "first_seen": "2026-12-13T18:18:30.766978+00:00",
-      "source_type": "youtube",
-      "summary": "Greg和Alex Finn在GPT-6.3 Astra发布三小时后聊了上手感受，Alex认为它是目前最强的模型。他们演示了它自己生成概念图再做游戏的能力，也讲了怎么像请教高手一样向它提问，以及持续工作模式能让它一直干到任务完成。想快速了解新模型的用法和创作者的第一反应，可以点开看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "GPT-6.3 Astra发布当天的上手访谈，偏创作者推广和演示性质，有提示词思路但信息较轻"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
         "anchor": "low",
         "eval": "low"
       },
