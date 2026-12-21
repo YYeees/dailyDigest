@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-21T01:43:13.116647+00:00",
+      "label": "trending",
+      "total_cost_usd": 0.1254937,
+      "input_tokens": 16,
+      "output_tokens": 4294,
+      "cache_creation_input_tokens": 18563,
+      "cache_read_input_tokens": 130194,
+      "duration_ms": 41469,
+      "num_turns": 17,
+      "is_error": false
+    },
+    {
       "timestamp": "2026-12-20T18:19:34.345176+00:00",
       "label": "digest",
       "total_cost_usd": 0.08049129999999999,
@@ -346,18 +358,6 @@
       "cache_read_input_tokens": 186771,
       "duration_ms": 69983,
       "num_turns": 9,
-      "is_error": false
-    },
-    {
-      "timestamp": "2026-11-25T02:26:05.602826+00:00",
-      "label": "digest",
-      "total_cost_usd": 0.13965930000000001,
-      "input_tokens": 20,
-      "output_tokens": 4199,
-      "cache_creation_input_tokens": 27654,
-      "cache_read_input_tokens": 251322,
-      "duration_ms": 80409,
-      "num_turns": 12,
       "is_error": false
     }
   ]
