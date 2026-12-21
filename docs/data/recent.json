@@ -1,23 +1,124 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "link": "https://latent.space/p/yc-ai/",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-21T18:18:40.906962+00:00",
+      "source_type": "blog",
+      "summary": "这期播客请YC合伙人Jared Friedman讲YC自己怎么被AI重塑。比如YC内部代码量涨到了400多万行，大部分合伙人又开始亲手写代码了。想知道AI时代创业公司的节奏变成什么样，可以听听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "YC如何被AI改造的访谈，偏行业叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "OpenAI",
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-21T18:18:43.938968+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI用做3D世界的模型GPT-Ada，两周做出了两个可玩的游戏原型，一个是还原电影岛屿的CRITTERZ，一个是从零做的Bite Size Town。比如一个要美术花一周的木鸭子碎裂模型，它大约四小时就做完了。想看AI怎么进入游戏制作流程可以点开，不过目前只对少数机构开放。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "新模型GPT-Ada的演示案例，偏展示，仅限早期访问"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Updating Claude’s constitution",
+      "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-21T18:18:50.053850+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic发布了第二版Claude宪法，也就是一份写明他们希望Claude有什么品格、怎么做事的文件。改动主要是把原来的说法讲得更清楚，并补上Claude和其他AI agent一起干活时该怎么办。官方说日常表现不会有大变化，想知道Claude行为准则背后思路的人可以读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Claude宪法v2发布，偏政策叙事，对日常用法影响不大"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及AI的品格与价值如何写成文字，沾根二边缘，但是官方二手叙述"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Sharing our current approach to aligning Claude",
+      "link": "https://www.anthropic.com/research/aligning-claude",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-21T18:18:50.055414+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic公开了两份技术报告，讲他们怎么训练模型变得安全、听话、诚实。第一份梳理了预训练、监督微调和强化学习三个阶段各自做了什么干预，也提到有些老方法已经被换掉。想看大模型公司内部怎么做对齐的人值得翻一翻，不过读起来有一定门槛。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "对齐训练方法的技术报告，需要一定背景"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Simon Willison",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "date": "2026-12-19",
-      "first_seen": "2026-12-20T18:18:42.817883+00:00",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "date": "2026-12-20",
+      "first_seen": "2026-12-21T18:18:39.863781+00:00",
       "source_type": "blog",
       "summary": null,
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "作者自己的Datasette项目介绍视频，仅顺带提到用Claude Code做转录页，AI占比很小"
+          "reason": "作者自己的小工具发布，与AI无关"
         },
         {
           "track": "anchor",
           "tier": "medium",
-          "reason": "与三根主干没有实质连接"
+          "reason": "无实质连接"
         }
       ],
       "tiers": {
@@ -30,23 +131,18 @@
       "is_new": true
     },
     {
-      "person": "Simon Willison",
-      "title": "Quoting Maciej Cegłowski",
-      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "date": "2026-12-19",
-      "first_seen": "2026-12-20T18:18:42.818169+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison引用了Maciej Cegłowski参加一场AI峰会后的观察。用AI写代码、处理数据的人，都认定AI是变革性的技术，而人文社科的人更倾向于觉得它只是炒作过头。两边很难对话，一说就像在居高临下或者像邪教徒，适合想理解这道认知鸿沟的人读。",
+      "person": "Lex Fridman",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "link": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+      "date": "2026-12-20",
+      "first_seen": "2026-12-21T18:18:37.539488+00:00",
+      "source_type": "podcast",
+      "summary": "Lex Fridman这一期请来Claude Code的创造者Boris Cherny，和负责Claude平台工程的Katelyn Lesse，聊Anthropic、AI agent和编程的未来。两位都是一线做产品的人，话题会落在写代码这件事接下来怎么变。想了解Claude Code是怎么被做出来的，可以挑着听。",
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "沾AI边的观点引述，偏宏观叙事，讲写代码用AI的人和只读文字的人对AI看法的分野"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干没有实质连接"
+          "reason": "Claude Code创造者谈编程agent的未来，偏访谈叙事，只有简介可判断"
         }
       ],
       "tiers": {
@@ -80,8 +176,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -360,8 +455,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -438,8 +532,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -473,8 +566,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -532,8 +624,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -605,8 +696,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+      "is_new": false
     },
     {
       "person": "Paul Ford",
@@ -683,8 +773,7 @@
       },
       "is_company": false,
       "paywalled": true,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -718,8 +807,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -820,8 +908,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
+      "is_new": false
     },
     {
       "person": "Google",
@@ -1043,79 +1130,6 @@
       "is_company": false,
       "paywalled": false,
       "is_new": false
-    },
-    {
-      "person": "OpenAI",
-      "title": "Meet Skydive",
-      "link": "https://openai.com/index/meet-skydive",
-      "date": "2026-12-14",
-      "first_seen": "2026-12-15T15:46:30.730324+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI在Mac版ChatGPT里上线了Skydive，你可以打字或说话让它实时看着屏幕、替你点按操作，边做边纠正。它不再反复截图，而是持续传屏幕视频，所以官方说比原来的电脑操作功能快了最多26倍。目前先开放给部分Pro和Business用户，想知道电脑操作类agent走到哪一步了，值得看一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "前沿工具新发布，讲清了做法和限制，直接影响怎么用ChatGPT操作电脑"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage",
-      "link": "https://www.youtube.com/shorts/q8YutiAs964",
-      "date": "2026-12-14",
-      "first_seen": "2026-12-14T18:18:33.247980+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg和Alex Finn在GPT-6.3 Astra发布三小时后一起上手，试它在非AI行业里能做出什么。他们展示了模型自己生成概念图再做出射击游戏，还有被要求做一门千万美元生意时给出的汽水品牌。偏演示性质，可以快速感受一下新模型的审美。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "新模型使用体验分享，偏演示和推广性质"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Simon Willison",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "date": "2026-12-13",
-      "first_seen": "2026-12-14T18:18:35.453647+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison试了OpenAI刚发布的GPT-6.3 Astra，发现它做2D动画和3D建模特别强。它不是直接生成视频，而是自己写代码，比如一份大约1600行的C++动画引擎，再把画面、配音和字幕拼起来。读完能大概知道这个模型擅长什么、还差在哪，比如人物动作和物理细节仍然要人来把关。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "前沿模型新发布后的一手实测，讲清楚能力和做法"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
     }
   ]
 }
