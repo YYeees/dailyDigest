@@ -9,61 +9,35 @@
       "worth_tier": "high",
       "recommend_reason": "面向多AI编程代理(Claude Code、Codex、Cursor等30+)并行编排的Agent开发环境，支持在独立git worktree中同时运行多个代理、跨桌面/移动/远程SSH使用，并带终端分屏、设计模式检查、GitHub/Linear集成等丰富IDE功能。8753次提交、多平台原生实现说明工程扎实，代表了\"多智能体并行开发工作流\"这一新兴实践的优秀样本。",
       "first_seen_date": "2026-08-15",
-      "stars_total": 181511,
-      "stars_period": 19830,
-      "last_snapshot_date": "2026-12-14"
+      "stars_total": 199064,
+      "stars_period": 19558,
+      "last_snapshot_date": "2026-12-21"
     },
     {
-      "full_name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference server that runs the best local models for your hardware, plugged into the agent you already use. Works with Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, and Cline.",
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Write HTML. Render video. Built for agents.",
       "language": "TypeScript",
       "difficulty": "intermediate",
       "worth_tier": "high",
-      "recommend_reason": "这是一个帮用户在本地跑推理服务器的工具，能自动侦测硬件规格、推荐合适的GGUF模型，并对接Claude Code、Cline等多种已有agent工具，做到即插即用、离线可用、无API费用。相比同类本地推理方案，它的亮点在于自动化的硬件适配和模型推荐，降低了本地部署LLM的门槛。作为学习本地AI基础设施搭建的案例很有参考价值，但需要一定命令行操作基础。",
-      "first_seen_date": "2026-09-07",
-      "stars_total": 19303,
-      "stars_period": 8800,
-      "last_snapshot_date": "2026-12-14"
+      "recommend_reason": "将HTML/CSS/动画确定性渲染为MP4视频的框架，核心定位是“为AI agent设计”——用平文本HTML代替React组件(对比Remotion)，让AI也能直接编写视频内容，并提供20个可复用技能供Claude/Cursor等agent调用。有7个功能性npm包、完整CLI和测试基线，是“AI生成内容”方向具代表性的工具实践。",
+      "first_seen_date": "2026-09-14",
+      "stars_total": 111067,
+      "stars_period": 9437,
+      "last_snapshot_date": "2026-12-21"
     },
     {
-      "full_name": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "difficulty": "intermediate",
-      "worth_tier": "high",
-      "recommend_reason": "面向agent的记忆系统，以retain/recall/reflect管理记忆并让agent随时间学习，Docker一条命令启动，有多语言客户端、MCP端点和LongMemEval基准（部分第三方复现）。是学习agent记忆设计的代表性扎实样本。",
-      "first_seen_date": "2026-12-14",
-      "stars_total": 72831,
-      "stars_period": 7709,
-      "last_snapshot_date": "2026-12-14"
-    },
-    {
-      "full_name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.",
-      "language": "JavaScript",
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
       "difficulty": "beginner",
       "worth_tier": "high",
-      "recommend_reason": "面向AI代理设计的图表生成技能包,让Cursor/Claude Code等代理把系统描述编译成交互式架构图、序列图、数据流图,支持一行命令零代码安装。代码实现完整(CLI、验证器、布局引擎、导出功能),把\"给AI代理装技能\"这件事做得很规范,是Agent Skill落地的优秀范例。",
-      "first_seen_date": "2026-08-31",
-      "stars_total": 109950,
-      "stars_period": 5253,
-      "last_snapshot_date": "2026-12-14"
-    },
-    {
-      "full_name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "difficulty": "intermediate",
-      "worth_tier": "high",
-      "recommend_reason": "让LLM输出结构化、可渲染UI而不是纯文本的生成式UI框架,自定义的紧凑流式语言(声称比JSON省67%token)支持React/Vue/Svelte/Angular多框架+内置图表/表单/表格组件库,有playground和已发布的benchmark,是\"生成式UI\"这个方向里内容扎实的代表性项目。",
-      "first_seen_date": "2026-10-26",
-      "stars_total": 23544,
-      "stars_period": 4643,
-      "last_snapshot_date": "2026-12-14"
+      "recommend_reason": "Matt Pocock维护的一批可直接复用的Claude Code/Codex/Copilot等agent提示词和工作流,解决agent常见失败模式(对齐不清、过度啰嗦、代码质量、架构腐化),比如/grill-me先访谈对齐需求、/tdd强制红绿重构循环。20余个skill都有文档说明适用场景,拿来即用门槛低,是agent工作流实操的优秀参考样本。",
+      "first_seen_date": "2026-10-12",
+      "stars_total": 353876,
+      "stars_period": 7773,
+      "last_snapshot_date": "2026-12-21"
     },
     {
       "full_name": "mksglu/context-mode",
@@ -74,9 +48,35 @@
       "worth_tier": "high",
       "recommend_reason": "解决AI编码agent上下文窗口膨胀问题的MCP server，通过子进程沙箱执行、SQLite+FTS5持久化会话记忆、计算委托等机制将工具输出压缩98%。有11个实际MCP工具实现、覆盖17个平台的适配器，文档详尽包含架构图和benchmark，是AI工具链(上下文管理/agent基础设施)领域扎实的实用工具。",
       "first_seen_date": "2026-09-14",
-      "stars_total": 39786,
-      "stars_period": 3596,
-      "last_snapshot_date": "2026-12-14"
+      "stars_total": 43249,
+      "stars_period": 4725,
+      "last_snapshot_date": "2026-12-21"
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference server that runs the best local models for your hardware, plugged into the agent you already use. Works with Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, and Cline.",
+      "language": "TypeScript",
+      "difficulty": "intermediate",
+      "worth_tier": "high",
+      "recommend_reason": "这是一个帮用户在本地跑推理服务器的工具，能自动侦测硬件规格、推荐合适的GGUF模型，并对接Claude Code、Cline等多种已有agent工具，做到即插即用、离线可用、无API费用。相比同类本地推理方案，它的亮点在于自动化的硬件适配和模型推荐，降低了本地部署LLM的门槛。作为学习本地AI基础设施搭建的案例很有参考价值，但需要一定命令行操作基础。",
+      "first_seen_date": "2026-09-07",
+      "stars_total": 23412,
+      "stars_period": 4510,
+      "last_snapshot_date": "2026-12-21"
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "difficulty": "beginner",
+      "worth_tier": "high",
+      "recommend_reason": "Claude Code 功能(subagent、skills、hooks、MCP、memory、多agent工作流)的系统化最佳实践合集，配有独立的实现文档而非纯链接堆砌。适合想从vibe coding走向agentic engineering的人当实操手册。README偏表格和链接，需自己点进细读。",
+      "first_seen_date": "2026-12-21",
+      "stars_total": 74458,
+      "stars_period": 4495,
+      "last_snapshot_date": "2026-12-21"
     }
   ]
 }

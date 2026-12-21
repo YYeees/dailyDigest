@@ -480,7 +480,7 @@
       "language": "Python",
       "difficulty": "intermediate",
       "recommend_reason": "Nous Research的开源agent，具备自我改进的技能生成、跨会话记忆、多平台网关（Telegram/Discord/Slack）与定时任务，安装向导简单。社区规模和迭代速度都很高，是了解'会成长的个人agent'实践的代表样本。",
-      "stars_total": 271950
+      "stars_total": 274899
     },
     {
       "full_name": "karpathy/autoresearch",
@@ -498,7 +498,16 @@
       "language": "Python",
       "difficulty": "intermediate",
       "recommend_reason": "面向agent的记忆系统，以retain/recall/reflect管理记忆并让agent随时间学习，Docker一条命令启动，有多语言客户端、MCP端点和LongMemEval基准（部分第三方复现）。是学习agent记忆设计的代表性扎实样本。",
-      "stars_total": 72831
+      "stars_total": 75399
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "difficulty": "beginner",
+      "recommend_reason": "Claude Code 功能(subagent、skills、hooks、MCP、memory、多agent工作流)的系统化最佳实践合集，配有独立的实现文档而非纯链接堆砌。适合想从vibe coding走向agentic engineering的人当实操手册。README偏表格和链接，需自己点进细读。",
+      "stars_total": 74458
     },
     {
       "full_name": "jackwener/OpenCLI",
@@ -510,22 +519,13 @@
       "stars_total": 33423
     },
     {
-      "full_name": "datawhalechina/llm-cookbook",
-      "url": "https://github.com/datawhalechina/llm-cookbook",
-      "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
-      "language": "Jupyter Notebook",
-      "difficulty": "beginner",
-      "recommend_reason": "Datawhale基于吴恩达大模型系列课程的中文教程，涵盖Prompt Engineering、ChatGPT API、LangChain等，带可运行Notebook，有在线阅读版。只需基础Python即可跟学，是中文环境下最贴近入门坡度的系统学习材料，不过部分内容对应早期课程，较新技术覆盖有限。",
-      "stars_total": 25009
-    },
-    {
-      "full_name": "Wan-Video/Wan2.2",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "full_name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
       "language": "Python",
       "difficulty": "advanced",
-      "recommend_reason": "阿里开源的大规模视频生成模型，采用MoE架构，支持文生/图生视频、语音驱动与角色动画，已集成ComfyUI和Diffusers。权重和推理代码完整公开；14B需约80GB显存，5B可在24GB消费卡上运行。是开源视频生成的代表性基线，但上手门槛偏高。",
-      "stars_total": 19847
+      "recommend_reason": "Google研究框架，通过两层自动化迭代优化固定模型外围的harness(提示、工具、编排共八类组件)，在JobBench、LAB、WorkBuddy-Bench上最高提升11.5分。有论文、安装与运行命令，是理解harness engineering的好材料。",
+      "stars_total": 30964
     }
   ]
 }
