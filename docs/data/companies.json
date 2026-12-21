@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T18:19:33+00:00",
+ "updated_at": "2026-12-21T18:19:57+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,45 @@
   }
  ],
  "items": [
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "date": "2026-12-21",
+   "summary": "OpenAI用做3D世界的模型GPT-Ada，两周做出了两个可玩的游戏原型，一个是还原电影岛屿的CRITTERZ，一个是从零做的Bite Size Town。比如一个要美术花一周的木鸭子碎裂模型，它大约四小时就做完了。想看AI怎么进入游戏制作流程可以点开，不过目前只对少数机构开放。",
+   "image": null,
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Updating Claude’s constitution",
+   "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21",
+   "summary": "Anthropic发布了第二版Claude宪法，也就是一份写明他们希望Claude有什么品格、怎么做事的文件。改动主要是把原来的说法讲得更清楚，并补上Claude和其他AI agent一起干活时该怎么办。官方说日常表现不会有大变化，想知道Claude行为准则背后思路的人可以读。",
+   "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Sharing our current approach to aligning Claude",
+   "link": "https://www.anthropic.com/research/aligning-claude",
+   "date": "2026-12-21",
+   "summary": "Anthropic公开了两份技术报告，讲他们怎么训练模型变得安全、听话、诚实。第一份梳理了预训练、监督微调和强化学习三个阶段各自做了什么干预，也提到有些老方法已经被换掉。想看大模型公司内部怎么做对齐的人值得翻一翻，不过读起来有一定门槛。",
+   "image": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
   {
    "company": "OpenAI",
    "key": "openai",
@@ -139,19 +178,6 @@
    "summary": "Anthropic提出七条政策原则，主张立法要求前沿AI公司在内部嵌入独立评估方，并且给他们接近内部安全人员的权限。评估报告要公开，政府也要能据此采取行动。想了解AI安全监管大致往哪走的话，这篇可以扫一眼。",
    "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
    "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "Meet Skydive",
-   "link": "https://openai.com/index/meet-skydive",
-   "date": "2026-12-14",
-   "summary": "OpenAI在Mac版ChatGPT里上线了Skydive，你可以打字或说话让它实时看着屏幕、替你点按操作，边做边纠正。它不再反复截图，而是持续传屏幕视频，所以官方说比原来的电脑操作功能快了最多26倍。目前先开放给部分Pro和Business用户，想知道电脑操作类agent走到哪一步了，值得看一眼。",
-   "image": null,
-   "priority": "high",
    "tags": [
     "AI"
    ]
