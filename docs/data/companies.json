@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T18:19:57+00:00",
+ "updated_at": "2026-12-22T18:20:25+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,34 @@
   }
  ],
  "items": [
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+   "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "date": "2026-12-22",
+   "summary": "一位物理学家讲他怎么用Claude写出暗物质实验的仿真代码，起初代码看着很好、测试全过，实际错得离谱。他靠另一个Claude专门挑错、故意埋bug检验测试、先锁定测试再写代码来补救。做测试的人能直接借鉴这几招。",
+   "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
+   "priority": "high",
+   "tags": [
+    "AI",
+    "Eval"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Getting the most out of Opus 5.6",
+   "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+   "date": "2026-12-21",
+   "summary": "这是Opus 5.6的官方使用指南，核心是给它能自己检查结果的办法，它就能接下更大的任务。文中有现成的写法，比如怎么限制它反复跑测试、让没参与过的子agent来挑刺。今天就能照着改自己的CLAUDE.md。",
+   "image": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png",
+   "priority": "high",
+   "tags": [
+    "AI",
+    "Eval"
+   ]
+  },
   {
    "company": "OpenAI",
    "key": "openai",
@@ -47,6 +75,45 @@
    "summary": "Anthropic公开了两份技术报告，讲他们怎么训练模型变得安全、听话、诚实。第一份梳理了预训练、监督微调和强化学习三个阶段各自做了什么干预，也提到有些老方法已经被换掉。想看大模型公司内部怎么做对齐的人值得翻一翻，不过读起来有一定门槛。",
    "image": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
    "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21",
+   "summary": "OpenAI发布专做网络安全的模型GPT-6.2 Cyber，能自己找软件漏洞、写利用代码，再打好补丁。它还能直接分析编译后的程序和固件，目前只向部分客户开放。想了解AI在安全攻防上走到哪一步，可以点开看看。",
+   "image": null,
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21",
+   "summary": "Anthropic试行了一条给AI自我改进限速的规定，新模型训练完后14天内只能做安全工作，不能拿来研发更强的模型。这次试点里，违规使用很少，多半是无心之失。想知道让AI发展慢一点在实际操作中怎么做、难在哪，这篇讲得很具体。",
+   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "How AI is changing AI research",
+   "link": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "date": "2026-12-21",
+   "summary": "Anthropic公开内部数据，讲AI怎样改变他们自己的研究工作，研究员越来越像agent的主管。目标清楚的活大多交给AI了，目标模糊、要做决定的事仍主要靠人。想判断哪类工作最先被接手，这是一份难得的一手材料。",
+   "image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg",
+   "priority": "high",
    "tags": [
     "AI"
    ]
@@ -125,58 +192,6 @@
    "date": "2026-12-16",
    "summary": "Anthropic和Arm合作，把让AI agent安全操作物理设备的开放规范Model Hardware Standard推向更多设备，从传感器到整个工厂的机器人。每台设备都能设置安全上限，连温度传感器的芯片上也能跑。离日常用AI还比较远，但能看出agent正在从屏幕走向现实世界。",
    "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "Dynamic Weird Machine Programming",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15",
-   "summary": "OpenAI用GPT-6 Cyber去评估一个NGINX的HTTP/2漏洞，让模型根据目标机器的实时状态现场调整攻击方式，而不是照固定脚本打。在高负载测试服务器上，传统脚本每次都失败，模型驱动的做法每次都成功。作者的结论是，评估漏洞危害要把AI辅助测试算进去，有些漏洞可能比评分显示的更危险。",
-   "image": null,
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Anthropic Economic Index report: Undercurrents",
-   "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
-   "date": "2026-12-15",
-   "summary": "Anthropic发布了新一期经济指数报告，看AI对就业和生产率到底有什么影响。目前AI暴露度高的美国行业生产率涨得更快，但失业和工资还没看出明显变化，倒是职业规划和具体工作内容在变。想了解AI对工作的真实冲击，可以翻翻这份。",
-   "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Disrupting a deceptive recruitment operation",
-   "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "date": "2026-12-15",
-   "summary": "Anthropic、OpenAI和Meta联合披露了一个俄罗斯背景的团伙，用Claude帮忙写话术，骗低收入国家的求职者去给俄军干活。报告讲了团伙怎么拉人、怎么收钱、怎么躲检测，还有Anthropic是怎么发现并封号的。想了解AI被滥用的真实样子，这篇是一手材料。",
-   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-   "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "date": "2026-12-15",
-   "summary": "Anthropic提出七条政策原则，主张立法要求前沿AI公司在内部嵌入独立评估方，并且给他们接近内部安全人员的权限。评估报告要公开，政府也要能据此采取行动。想了解AI安全监管大致往哪走的话，这篇可以扫一眼。",
-   "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
    "priority": "medium",
    "tags": [
     "AI"
