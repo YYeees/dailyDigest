@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "person": "Anthropic",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-22T18:18:57.797311+00:00",
+      "source_type": "blog",
+      "summary": "一位物理学家讲他怎么用Claude写出暗物质实验的仿真代码，起初代码看着很好、测试全过，实际错得离谱。他靠另一个Claude专门挑错、故意埋bug检验测试、先锁定测试再写代码来补救。做测试的人能直接借鉴这几招。",
+      "tracks": [
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "详细讲对抗式评审、故意埋bug检验测试、先锁定测试再写代码等可复用做法"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-22T18:18:44.714507+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison评述新发布的Claude Opus 5.6和Sonnet 5.6，价格不变但能力明显提升。他也讲了Anthropic禁止用新模型做预训练研究引发的反弹，以及自己让它做动画和视频的实测。想一篇看懂这次发布和争议，读它就够。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "新模型发布的一手评述，讲清价格能力、预训练限制争议和实际试用"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Ethan Mollick",
+      "title": "Machines I Built in My Sleep",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-22T18:18:44.215698+00:00",
+      "source_type": "blog",
+      "summary": "Mollick用一周时间让新模型做游戏、拍电影、写论文，重点看AI自己做了多少决定。其中一项研究让AI尝试各行业能在电脑上完成的任务，约一半成果可直接使用，但评分的也是AI。它提醒你现在值得拿一件懂行的大事去试。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "用大量亲手实验展示新一代模型能力跃迁，通俗且扎实"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "Getting the most out of Opus 5.6",
+      "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-22T18:18:57.911809+00:00",
+      "source_type": "blog",
+      "summary": "这是Opus 5.6的官方使用指南，核心是给它能自己检查结果的办法，它就能接下更大的任务。文中有现成的写法，比如怎么限制它反复跑测试、让没参与过的子agent来挑刺。今天就能照着改自己的CLAUDE.md。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "新模型的官方实操指南，直接影响日常怎么用Claude Code"
+        },
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "给出让agent自我验证、控制测试量、用新子agent评审的具体做法和提示词"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Anthropic",
+      "title": "How AI is changing AI research",
+      "link": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-22T18:18:57.800302+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic公开内部数据，讲AI怎样改变他们自己的研究工作，研究员越来越像agent的主管。目标清楚的活大多交给AI了，目标模糊、要做决定的事仍主要靠人。想判断哪类工作最先被接手，这是一份难得的一手材料。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "一手内部数据说明AI agent如何改变研究工作，讲清趋势且门槛不高"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "link": "https://latent.space/p/ainews-gpt-live-1-2/",
@@ -15,7 +105,7 @@
           "reason": "讲三家实时对话模型一周内集中发布，说明各自能力和开发者新参数，是前沿趋势"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -32,7 +122,7 @@
           "reason": "Anthropic官方说明下一个Opus起会拦截预训练研究，直接影响日常怎么用Claude"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -275,7 +365,7 @@
           "reason": "直接踩中“认知系统不能外包”这条母题，认知卸载导致认知萎缩"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -447,6 +537,14 @@
     }
   ],
   "letters": [
+    {
+      "author": "Benedict Evans",
+      "series": "Benedict's Newsletter",
+      "title": "Benedict's Newsletter: No. 674",
+      "link": "https://us6.campaign-archive.com/?u=b98e2de85f03865f1d38de74f&id=e50e8ecb06",
+      "date": "2026-12-22",
+      "links_count": 39
+    },
     {
       "author": "Benedict Evans",
       "series": "Benedict's Newsletter",
