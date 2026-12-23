@@ -27,7 +27,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
     },
     {
       "person": "Simon Willison",
@@ -355,7 +356,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg"
     },
     {
       "person": "Simon Willison",
@@ -379,7 +381,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg"
     },
     {
       "person": "Greg Isenberg",
@@ -456,7 +459,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg"
     },
     {
       "person": "Latent Space",
@@ -514,7 +518,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png"
     },
     {
       "person": "OpenAI",
@@ -668,7 +673,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg"
     },
     {
       "person": "Lex Fridman",
@@ -716,7 +722,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
     },
     {
       "person": "Greg Isenberg",
@@ -995,7 +1002,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
     },
     {
       "person": "Greg Isenberg",
@@ -1072,7 +1080,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png"
     },
     {
       "person": "Latent Space",
@@ -1106,7 +1115,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png"
     },
     {
       "person": "Latent Space",
@@ -1164,7 +1174,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png"
     },
     {
       "person": "Anthropic",
@@ -1236,7 +1247,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
     },
     {
       "person": "Paul Ford",

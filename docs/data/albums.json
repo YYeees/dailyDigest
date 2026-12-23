@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:20:20+00:00",
+ "updated_at": "2026-12-23T18:19:57+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -214,6 +214,13 @@
    "bio": "拍胶片和街头摄影的 YouTuber，镜头里多是日本的日常与慢下来的生活。从 2013 年开始做视频，十年如一日地拍。",
    "tracks": [
     {
+     "title": "I did this for 30 days and it improved my photography.",
+     "link": "https://www.youtube.com/watch?v=KUg5Oh9L8xs",
+     "date": "2026-12-22",
+     "kind": "youtube",
+     "note": "Teo Crawford分享了一个坚持30天的摄影挑战，讲它怎么让自己的照片变好。简介里大多是赞助和器材链接，具体做法要看视频。如果你想找一个练眼力的小习惯，可以点开看看。"
+    },
+    {
      "title": "I took a train to Italy (to do street photography).",
      "link": "https://www.youtube.com/watch?v=je7lymeIceo",
      "date": "2026-11-30",
@@ -275,18 +282,11 @@
      "date": "2026-09-16",
      "kind": "youtube",
      "note": "Teo Crawford用一台十年前的M43相机去扫街，记录了一天的街头摄影过程，是器材加旅拍结合的日常向视频。"
-    },
-    {
-     "title": "Film photography in the beautiful Austrian alps.",
-     "link": "https://www.youtube.com/watch?v=YxbBs5ERUgQ",
-     "date": "2026-08-31",
-     "kind": "youtube",
-     "note": "Teo Crawford带你去奥地利阿尔卑斯山拍胶片，记录了一个夏日里的山间胶片摄影过程，偏风光纪实。"
     }
    ],
-   "latest": "2026-11-30",
-   "latest_title": "I took a train to Italy (to do street photography).",
-   "latest_link": "https://www.youtube.com/watch?v=je7lymeIceo"
+   "latest": "2026-12-22",
+   "latest_title": "I did this for 30 days and it improved my photography.",
+   "latest_link": "https://www.youtube.com/watch?v=KUg5Oh9L8xs"
   },
   {
    "person": "Maggie Appleton",

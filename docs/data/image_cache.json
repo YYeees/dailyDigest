@@ -1,7 +1,4 @@
 {
- "https://www.henrikkarlsson.xyz/p/looking-back-on-my-second-year-as": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg",
- "https://claude.dev/blog/rethinking-claude-code-best-practices/": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
- "https://latent.space/p/harbor/": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png",
  "https://latent.space/p/top-5-ai-dev-trends-2026/": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png",
  "https://latent.space/p/langchain-agents/": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png",
  "https://hamel.dev/blog/posts/benchmarks/": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
@@ -12,5 +9,6 @@
  "https://simonwillison.net/2026/Dec/21/claude-5-6/": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
  "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep": "https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg",
  "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png",
- "https://www.anthropic.com/research/ai-changing-ai-research": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg"
+ "https://www.anthropic.com/research/ai-changing-ai-research": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg",
+ "https://latent.space/p/openai-agentic-modes/": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
 }

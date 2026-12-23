@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:20:25+00:00",
+ "updated_at": "2026-12-23T18:20:00+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -12,6 +12,32 @@
   }
  ],
  "items": [
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "date": "2026-12-23",
+   "summary": "OpenAI预览了用AI做动画的新玩法，模型靠写代码和调用专业三维软件来搭角色、场景和镜头。每个元素都能单独改，同一个场景还能从动画短片变成可玩的游戏。它和直接生成视频的路子不一样，值得看看演示。",
+   "image": null,
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "company": "OpenAI",
+   "key": "openai",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-22",
+   "summary": "OpenAI升级了面向金融机构的ChatGPT，用上GPT-6.3 Astra，加了公司筛选、条款对比和办公软件插件。重点是新建了一个金融搜索索引，长篇财报和脚注里的细节更容易查到。想看大模型怎么往垂直行业里扎，可以扫一眼。",
+   "image": null,
+   "priority": "medium",
+   "tags": [
+    "AI"
+   ]
+  },
   {
    "company": "Anthropic",
    "key": "anthropic",
@@ -165,33 +191,6 @@
    "date": "2026-12-17",
    "summary": "Anthropic更新了开源研究项目FlashProve，它能让AI服务商附上一份密码学证明，说明你收到的回复确实来自它承诺的那个模型。这次的更新让证明更快、更私密，还能证明安全检查真的跑过。门槛比较高，但想了解怎么验证“你用的模型是不是真的那个模型”可以扫一眼。",
    "image": "https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Rethinking Claude Code best practices",
-   "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
-   "date": "2026-12-16",
-   "summary": "Anthropic官方说，用Claude Code的最佳实践已经从写提示词转到搭好运行环境。文章给了精简CLAUDE.md、设置权限和禁止规则、用沙箱和云端跑长任务的具体做法。还有一块是先写验收测试并且不让Claude去改，再用钩子在测试没过时让它继续修。让Claude长时间自己干活的人值得照着配一遍。",
-   "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
-   "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Advancing the Model Hardware Standard with Arm",
-   "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "date": "2026-12-16",
-   "summary": "Anthropic和Arm合作，把让AI agent安全操作物理设备的开放规范Model Hardware Standard推向更多设备，从传感器到整个工厂的机器人。每台设备都能设置安全上限，连温度传感器的芯片上也能跑。离日常用AI还比较远，但能看出agent正在从屏幕走向现实世界。",
-   "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
    "priority": "medium",
    "tags": [
     "AI"
