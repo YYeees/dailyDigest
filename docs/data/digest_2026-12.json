@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "link": "https://latent.space/p/openai-agentic-modes/",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-23T18:18:45.693436+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space采访OpenAI的开发者关系负责人，聊让agent一口气干几小时甚至一天的新模式怎么用。关键建议是开跑前先说清楚什么算好结果、拿什么衡量，再放手让它做。常派agent干长活、又担心验收的人值得读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清长时间运行的agent模式怎么用，附一线实操建议"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Teo Crawford",
+      "title": "I did this for 30 days and it improved my photography.",
+      "link": "https://www.youtube.com/watch?v=KUg5Oh9L8xs",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-23T18:18:43.268108+00:00",
+      "source_type": "youtube",
+      "summary": "Teo Crawford分享了一个坚持30天的摄影挑战，讲它怎么让自己的照片变好。简介里大多是赞助和器材链接，具体做法要看视频。如果你想找一个练眼力的小习惯，可以点开看看。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Anthropic",
       "title": "Will Claude discover dark matter? No, but it can help (a lot)",
       "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
@@ -15,7 +49,7 @@
           "reason": "详细讲对抗式评审、故意埋bug检验测试、先锁定测试再写代码等可复用做法"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -32,7 +66,7 @@
           "reason": "新模型发布的一手评述，讲清价格能力、预训练限制争议和实际试用"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Ethan Mollick",
@@ -49,7 +83,7 @@
           "reason": "用大量亲手实验展示新一代模型能力跃迁，通俗且扎实"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -71,7 +105,7 @@
           "reason": "给出让agent自我验证、控制测试量、用新子agent评审的具体做法和提示词"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -88,7 +122,7 @@
           "reason": "一手内部数据说明AI agent如何改变研究工作，讲清趋势且门槛不高"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",

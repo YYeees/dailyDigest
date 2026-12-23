@@ -1,6 +1,300 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "link": "https://latent.space/p/openai-agentic-modes/",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-23T18:18:45.693436+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space采访OpenAI的开发者关系负责人，聊让agent一口气干几小时甚至一天的新模式怎么用。关键建议是开跑前先说清楚什么算好结果、拿什么衡量，再放手让它做。常派agent干长活、又担心验收的人值得读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清长时间运行的agent模式怎么用，附一线实操建议"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "谈到长任务开跑前要先定义什么算好输出，以及CI报错交给agent修"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Boris Cherny",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-23T18:18:44.980963+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison摘了Claude Code负责人Boris Cherny的一段话，讲Anthropic合并的代码如今几乎全由Claude写。团队也不再做长期路线图，转而打磨决定下一步做什么的方法。想感受一线团队的节奏变了多少，可以顺着去读原文。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Claude Code负责人谈AI写代码的比例与团队节奏变化，是引文摘录"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及和AI共建的工作方式变化，是二手摘录"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] The $100M market for your company's data",
+      "link": "https://latent.space/p/ainews-openhands-micro1/",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-23T18:18:45.694478+00:00",
+      "source_type": "blog",
+      "summary": "AI数据公司micro1花超过1亿美元收购了开源编程agent团队OpenHands。更有意思的是背后的新行情，创业公司的代码和工作记录正被买去训练AI。想知道自己的工作痕迹值什么价、又有什么风险，可以读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI训练数据市场的行业动态，偏宏观叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "OpenAI",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-23T18:18:48.322621+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI预览了用AI做动画的新玩法，模型靠写代码和调用专业三维软件来搭角色、场景和镜头。每个元素都能单独改，同一个场景还能从动画短片变成可玩的游戏。它和直接生成视频的路子不一样，值得看看演示。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "前沿模型做可编辑动画的预览，偏展示性质"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-23T18:18:44.981213+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Datasette工具教程，与AI无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-23T18:18:44.981257+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护插件的版本更新日志"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-23T18:18:44.981275+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护插件的版本更新日志，仅新增模型支持"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-23T18:18:44.981290+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自维护小库的版本更新"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Want to use a GitHub repo but don't know how? just ask claude",
+      "link": "https://www.youtube.com/shorts/SPEqYSJbp8s",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-23T18:18:43.373952+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg和Louise de Sadeleer讲不懂技术的人怎么用GitHub上的项目。办法是把仓库网址贴给Claude问它能干什么，安装前看看星标、维护情况和收费要求。适合想上手别人做的AI技能和提示词的人。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "面向非技术用户的实操短片：把仓库链接交给Claude来使用和检查"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Teo Crawford",
+      "title": "I did this for 30 days and it improved my photography.",
+      "link": "https://www.youtube.com/watch?v=KUg5Oh9L8xs",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-23T18:18:43.268108+00:00",
+      "source_type": "youtube",
+      "summary": "Teo Crawford分享了一个坚持30天的摄影挑战，讲它怎么让自己的照片变好。简介里大多是赞助和器材链接，具体做法要看视频。如果你想找一个练眼力的小习惯，可以点开看看。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-23T18:18:48.322877+00:00",
+      "source_type": "blog",
+      "summary": "OpenAI升级了面向金融机构的ChatGPT，用上GPT-6.3 Astra，加了公司筛选、条款对比和办公软件插件。重点是新建了一个金融搜索索引，长篇财报和脚注里的细节更容易查到。想看大模型怎么往垂直行业里扎，可以扫一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "厂商行业产品更新，偏金融垂直领域的通稿"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": true,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Google",
       "title": "Bringing real-time security oversight to AI agents",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -27,7 +321,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -61,37 +355,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg"
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Quoting Artificial Analysis",
-      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:44.714277+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "与Simon Willison和Latent Space的发布报道重复，择一看即可"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与主干无连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -106,11 +370,6 @@
           "track": "ai",
           "tier": "high",
           "reason": "新模型发布的一手评述，讲清价格能力、预训练限制争议和实际试用"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "模型发布资讯，不涉及主干母题"
         }
       ],
       "tiers": {
@@ -120,8 +379,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -145,36 +403,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:44.714553+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具介绍，与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -198,7 +427,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Ethan Mollick",
@@ -227,8 +456,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -286,8 +514,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -388,7 +615,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -412,7 +639,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -441,8 +668,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg"
+      "is_new": false
     },
     {
       "person": "Lex Fridman",
@@ -490,8 +716,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -770,8 +995,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -848,8 +1072,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -883,8 +1106,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -942,8 +1164,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png"
+      "is_new": false
     },
     {
       "person": "Anthropic",
@@ -1015,8 +1236,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+      "is_new": false
     },
     {
       "person": "Paul Ford",
@@ -1046,192 +1266,6 @@
       "is_company": false,
       "paywalled": false,
       "is_new": false
-    },
-    {
-      "person": "Google",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-16T18:18:43.775533+00:00",
-      "source_type": "blog",
-      "summary": "Google发布了专攻网络安全的Gemini Titanium，只向审核过的合作伙伴开放。文章展示了它找漏洞、写利用代码、打补丁和做逆向的案例。基准成绩都是厂商自己报的，普通人用不上，当作行业动向了解即可。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "安全专用新模型发布，仅限审核过的合作方"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Henrik Karlsson",
-      "title": "Looking back on my second year as a full time internet writer",
-      "link": "https://www.henrikkarlsson.xyz/p/looking-back-on-my-second-year-as",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-16T18:18:43.501417+00:00",
-      "source_type": "blog",
-      "summary": "Henrik Karlsson回顾做全职网络写作的第二年，写了五十多万字却只发了二十九篇，其余都是失败的尝试。最意外的收获是读者自发办起六十多场聚会，有人估计九百多人因为他的博客认识。适合想靠写作慢慢做出东西的人读，里面有很多诚实的挫折。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "high",
-          "reason": "作者本人的一手经历：写作、自然生长、读者聚会，贴近写作与表达和慢的构建者活法"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "high",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": true,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!32P4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95746fc-71e8-4eb2-93ae-d91114b557f9_1800x1291.jpeg"
-    },
-    {
-      "person": "Anthropic",
-      "title": "Rethinking Claude Code best practices",
-      "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-16T18:18:42.884964+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic官方说，用Claude Code的最佳实践已经从写提示词转到搭好运行环境。文章给了精简CLAUDE.md、设置权限和禁止规则、用沙箱和云端跑长任务的具体做法。还有一块是先写验收测试并且不让Claude去改，再用钩子在测试没过时让它继续修。让Claude长时间自己干活的人值得照着配一遍。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Claude Code官方实操指南，直接影响日常用法"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "讲harness，护城河在环境不在提示词，沾边"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "含先写验收测试、禁止改测试、Stop hook跑检查等验证做法，但主题是Claude Code整体用法"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "medium",
-        "eval": "medium"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-16T18:18:33.412301+00:00",
-      "source_type": "blog",
-      "summary": "这期AINews讲有人把碎纸机碎掉的四份文件交给GPT-6.3 Astra，它在二十分钟内全部拼回了原样。文章顺带梳理了从拼图到计算机视觉复原碎片的历史，以及当天其他AI动态。想快速了解模型最新能力边界的话适合扫一遍。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "新模型能力新闻，偏轻量"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "14 Days of Skydive in 18 Minutes (VERDICT)",
-      "link": "https://www.youtube.com/watch?v=7H-_TUMqiQA",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-16T18:18:30.451578+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg请Dan Shipper演示Skydive，一个边听你说话边实时操作你电脑的agent，全程用语音。他们聊了它和以前的电脑操控有什么不同、要花多少钱，以及做产品的人该怎么为agent用户设计应用。想看看语音操控电脑到底好不好用，可以点开。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "电脑操控agent的演示，偏演示性质"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "date": "2026-12-16",
-      "first_seen": "2026-12-16T18:18:42.686942+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic和Arm合作，把让AI agent安全操作物理设备的开放规范Model Hardware Standard推向更多设备，从传感器到整个工厂的机器人。每台设备都能设置安全上限，连温度传感器的芯片上也能跑。离日常用AI还比较远，但能看出agent正在从屏幕走向现实世界。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "agent操作物理设备的标准，偏行业动态"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "link": "https://latent.space/p/harbor/",
-      "date": "2026-12-15",
-      "first_seen": "2026-12-16T18:18:33.415305+00:00",
-      "source_type": "blog",
-      "summary": "Terminal-Bench团队做出的Harbor，已经成了AI agent评测的通用工具。创始人Alex Shaw带着走了一遍一个评测任务，从agent干活的沙箱，到判定通过与否的验证器。里面还聊到怎么抓agent作弊，以及怎么把“这个不好用”变成下一个agent能用的评分标准。做评测或测试的人值得细听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "agent评测基础设施，需要一定技术背景"
-        },
-        {
-          "track": "eval",
-          "tier": "high",
-          "reason": "讲agent eval怎么建：沙箱、验证器、作弊检测、把吐槽写成评分细则，直接可借鉴"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "high"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png"
     }
   ]
 }
