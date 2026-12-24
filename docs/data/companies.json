@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T18:20:00+00:00",
+ "updated_at": "2026-12-24T18:19:54+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -23,6 +23,20 @@
    "priority": "medium",
    "tags": [
     "AI"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "key": "anthropic",
+   "title": "Tools for building a golden library for all of mathematics",
+   "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "date": "2026-12-23",
+   "summary": "一位数学家讲他怎么和Claude一起，用能让机器逐步核对证明的语言Lean，整理自己这一领域的数学知识。最值得看的是他们怎么防AI偷偷把题目改简单，比如故意埋几个错误，看检查环节抓不抓得出来。做测试的人能直接借这套思路去验收AI写的东西。",
+   "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "priority": "high",
+   "tags": [
+    "AI",
+    "Eval"
    ]
   },
   {
@@ -179,19 +193,6 @@
    "summary": "Anthropic宣布从下一个Opus模型开始，会拦住用Claude做大模型预训练研究的用法，同时调整训练，让新模型在这类研发上的进步放慢。非大模型的机器学习和普通编程不受影响，被拦时用户可以退回旧模型继续。如果你的工作会碰到模型训练，这条会直接影响你的用法。",
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "priority": "high",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Progress on FlashProve: New features and improved efficiency",
-   "link": "https://www.anthropic.com/research/progress-on-flashprove",
-   "date": "2026-12-17",
-   "summary": "Anthropic更新了开源研究项目FlashProve，它能让AI服务商附上一份密码学证明，说明你收到的回复确实来自它承诺的那个模型。这次的更新让证明更快、更私密，还能证明安全检查真的跑过。门槛比较高，但想了解怎么验证“你用的模型是不是真的那个模型”可以扫一眼。",
-   "image": "https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg",
-   "priority": "medium",
    "tags": [
     "AI"
    ]
