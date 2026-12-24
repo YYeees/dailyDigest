@@ -1,17 +1,3 @@
 {
-  "items": [
-    {
-      "person": "Boris Cherny",
-      "title": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to th…",
-      "link": "https://x.com/bcherny/status/2133385146942529738",
-      "date": "2026-12-17",
-      "first_seen": "2026-12-17T18:18:49.904102+00:00",
-      "source_type": "x",
-      "summary": "Claude Code的Boris Cherny发现，团队里有人会把今天的功能推迟一两个月，等更强的模型来做。他把这叫“Tech Credit”，和技术债相反，是先欠着，等模型来还。他也坦承另一种解读是工程师变懒了。",
-      "tier": "high",
-      "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
-      "handle": "bcherny",
-      "is_new": false
-    }
-  ]
+  "items": []
 }
