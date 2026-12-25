@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:19:54+00:00",
+ "updated_at": "2026-12-25T18:19:40+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -153,45 +153,6 @@
    "date": "2026-12-21",
    "summary": "Anthropic公开内部数据，讲AI怎样改变他们自己的研究工作，研究员越来越像agent的主管。目标清楚的活大多交给AI了，目标模糊、要做决定的事仍主要靠人。想判断哪类工作最先被接手，这是一份难得的一手材料。",
    "image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg",
-   "priority": "high",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "date": "2026-12-18",
-   "summary": "OpenAI看了Codex在做研究实验时自己拿的各种决定，发现它在最终回复里只讲了大约一半，研究员判断重要决定的正确率只有51%，跟瞎猜差不多。结论是用agent时要让它讲清关键选择，重要决定还得人来复核。用编程agent的人可以借鉴。",
-   "image": null,
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "link": "https://openai.com/index/how-we-built-intelligent-ui",
-   "date": "2026-12-18",
-   "summary": "OpenAI讲了ChatGPT怎么让模型为每个回答现场生成专属界面，比如图表和可交互控件。做法是让模型输出熟悉的写法，服务端编译，客户端在沙箱里运行，一边生成一边就能操作。做AI产品的人可以看看它怎么把界面也交给模型。",
-   "image": null,
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Expanding our safeguards on AI research",
-   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "date": "2026-12-18",
-   "summary": "Anthropic宣布从下一个Opus模型开始，会拦住用Claude做大模型预训练研究的用法，同时调整训练，让新模型在这类研发上的进步放慢。非大模型的机器学习和普通编程不受影响，被拦时用户可以退回旧模型继续。如果你的工作会碰到模型训练，这条会直接影响你的用法。",
-   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "priority": "high",
    "tags": [
     "AI"
