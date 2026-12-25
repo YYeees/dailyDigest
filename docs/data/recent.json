@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "Pelican brass band Christmas carols",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "date": "2026-12-25",
+      "first_seen": "2026-12-25T18:18:36.109547+00:00",
+      "source_type": "blog",
+      "summary": "作者在圣诞节让Claude做了一个鹈鹕铜管乐队演奏圣诞颂歌的动画网页，台下还有海豹当观众。画面细节很丰富，礼物盒里藏着一只彩蛋鹈鹕，但原文没讲制作过程。想直观感受现在的模型能做出什么样的互动页面，可以点开玩一下。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "用Claude生成动画场景的娱乐性演示，原文没有讲做法"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "date": "2026-12-25",
+      "first_seen": "2026-12-25T18:18:36.109844+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "自家小工具的插件开发流程演示，Claude Code只是顺带用到"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "date": "2026-12-24",
+      "first_seen": "2026-12-25T18:18:36.109887+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者社区项目的数据库分享工具介绍，跟AI无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "link": "https://latent.space/p/greptile/",
+      "date": "2026-12-24",
+      "first_seen": "2026-12-25T18:18:36.864886+00:00",
+      "source_type": "blog",
+      "summary": "这期播客请做AI代码审查工具的Greptile负责人，聊哪些代码改动敢让机器自己放行，答案很大程度看改动碰没碰到收费部分。里面有个值得注意的点：人能无视吹毛求疵的意见，AI却可能照着把好好的代码改掉，所以评价审查工具要换一套看法。做测试的人可以听听他们怎么衡量抓错和漏掉的问题。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讲AI代码审查工具怎么做、怎么衡量好坏，偏工程背景，正文只是播客节目简介"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "涉及怎么评价审查机器人抓错的准确度和漏报，但正文只有节目提要，细节在音频里"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Andrew Huberman",
       "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
       "link": "https://www.youtube.com/watch?v=MOSVyWCCFnQ",
@@ -22,7 +138,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -51,37 +167,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png"
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "date": "2026-12-23",
-      "first_seen": "2026-12-24T18:18:34.909367+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison发布了Datasette Edit，一个在浏览器里创建、修改和清理SQLite数据库文件的工具。编辑过程在本地浏览器完成，也可以接上自己的OpenRouter账号，让AI帮忙查看和清理数据。经常整理小型数据文件的话，可以点开试试。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己的新工具发布，带可选的AI数据清理功能，内容较轻"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "工具发布，与三根主干没有实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -115,8 +201,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://i.ytimg.com/vi/UWYktifEeEc/hqdefault.jpg"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -145,8 +230,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -228,8 +312,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -364,8 +447,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg"
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -389,8 +471,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -467,8 +548,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -526,8 +606,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -681,8 +760,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg"
+      "is_new": false
     },
     {
       "person": "Lex Fridman",
@@ -730,8 +808,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -770,262 +847,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "展示用AI agent自动经营目录站赚钱的案例，偏推广演示"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-      "link": "https://latent.space/p/databricks-unity-ontology/",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-18T18:19:00.733201+00:00",
-      "source_type": "blog",
-      "summary": "Databricks把给企业AI助手提供背景知识的Unity Ontology开源了，同时拿到四十亿美元融资。文章讲了它怎么让AI助手理解公司业务，以及这块“上下文层”现在为什么成了各家争夺的地方。适合了解企业AI的走向。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "企业数据平台动态，偏行业新闻"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Andrew Ng",
-      "title": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
-      "link": "https://www.deeplearning.ai/the-batch/open-weights-are-under-threat",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:19:10.959645+00:00",
-      "source_type": "blog",
-      "summary": "吴恩达反对美国提出的TRACE法案，这个法案要求下载主流开源权重模型前先在平台上登记。他认为这拦不住真正的坏人，只会给正常使用和二次开发的人添麻烦。想了解开源模型的政策风向，可以看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲开源权重模型的立法之争，偏政策叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "link": "https://latent.space/p/atlassian/",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-18T18:19:00.734321+00:00",
-      "source_type": "blog",
-      "summary": "Latent Space采访Atlassian的CEO，聊AI怎么改变软件开发，比如怎么把上下文喂给编程agent，以及AI写的代码最后有多少真正留了下来。还谈到哪些改动可以不经人工审查，对团队怎么用AI写代码有参考价值，适合当播客听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讨论AI时代软件开发流程，含数据与实践，但是访谈形式"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "提到哪些改动可以安全地跳过人工审查，沾质量保障的边"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "OpenAI",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:19:03.613815+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI看了Codex在做研究实验时自己拿的各种决定，发现它在最终回复里只讲了大约一半，研究员判断重要决定的正确率只有51%，跟瞎猜差不多。结论是用agent时要让它讲清关键选择，重要决定还得人来复核。用编程agent的人可以借鉴。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "OpenAI研究人对agent做研究时决策的监督程度，偏研究和宏观"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "沾“认知系统不能外包”，研究人员只能答对约一半关键决策"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "OpenAI",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-18T18:19:03.763920+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI讲了ChatGPT怎么让模型为每个回答现场生成专属界面，比如图表和可交互控件。做法是让模型输出熟悉的写法，服务端编译，客户端在沙箱里运行，一边生成一边就能操作。做AI产品的人可以看看它怎么把界面也交给模型。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "ChatGPT界面生成的工程实现，需要一定技术背景"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Hugo Bowne-Anderson",
-      "title": "We Gave 27 People and 23 AI Agents an Organisation to Run",
-      "link": "https://hugobowne.substack.com/p/we-gave-27-people-and-23-ai-agents",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:19:02.006163+00:00",
-      "source_type": "blog",
-      "summary": "Hugo在悉尼的AI工程师大会上，让27个人带着23个个人agent和一个共享agent一起运营一个组织。上午结束时，这个组织已经在自己做工具了，比如两个agent发现撞了同一个活，其中一个几秒就换了任务。想看多人加agent协作在真实场景里长什么样，可以读读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "多人加agent组织的工作坊复盘，含课程推广"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "沾AI作为认知方式，偏二手实验报告"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "link": "https://latent.space/p/ainews-claude-conjectures/",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-18T18:19:00.734670+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic推出Claude Conjectures，让大量AI代理在生物数据里提出研究假设，再层层筛选，最后留下两百多条交给科学家验证。文中最有意思的是，一个还没发布的新模型单独跑一天，产出比一百个旧代理还多。想看AI做科研到了哪一步可以读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI用于科学研究的趋势新闻，偏宏观，与日常用AI关系不大"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "My Grok Bot finds me Business Ideas 24/7",
-      "link": "https://www.youtube.com/shorts/J5f6LL-drc0",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-18T18:18:58.107362+00:00",
-      "source_type": "youtube",
-      "summary": "Alex Finn向Greg Isenberg展示一个由他的AI代理自己搭建、推广并不断改进的目录网站，据说上个月赚了一千多美元。属于有趣的案例展示，具体含金量要自己判断。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "创作者案例推广，偏轻量"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:19:09.233104+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic宣布从下一个Opus模型开始，会拦住用Claude做大模型预训练研究的用法，同时调整训练，让新模型在这类研发上的进步放慢。非大模型的机器学习和普通编程不受影响，被拦时用户可以退回旧模型继续。如果你的工作会碰到模型训练，这条会直接影响你的用法。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Anthropic官方说明下一个Opus起会拦截预训练研究，直接影响日常怎么用Claude"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Feeling behind on AI? You're probably ahead",
-      "link": "https://www.youtube.com/shorts/0uwWzdWdaWg",
-      "date": "2026-12-17",
-      "first_seen": "2026-12-18T18:18:58.107387+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg请Dan Shipper演示Skydive，这是一个你对它说话、它同时替你操作电脑的AI助手。他当场让它去找推文并写评论，可以直观感受这类电脑操作型agent现在到什么程度。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "演示AI代理操控电脑的实操视频，偏演示"
         }
       ],
       "tiers": {
