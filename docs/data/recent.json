@@ -2,86 +2,62 @@
   "items": [
     {
       "person": "Simon Willison",
-      "title": "Pelican brass band Christmas carols",
-      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "date": "2026-12-25",
-      "first_seen": "2026-12-25T18:18:36.109547+00:00",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "date": "2026-12-26",
+      "first_seen": "2026-12-26T18:18:33.246322+00:00",
       "source_type": "blog",
-      "summary": "作者在圣诞节让Claude做了一个鹈鹕铜管乐队演奏圣诞颂歌的动画网页，台下还有海豹当观众。画面细节很丰富，礼物盒里藏着一只彩蛋鹈鹕，但原文没讲制作过程。想直观感受现在的模型能做出什么样的互动页面，可以点开玩一下。",
+      "summary": "Anthropic的Sholto Douglas承认，5.6模型虽然最聪明，但对规则和限制过于紧张，很拖效率，这个问题还没修好。他建议定期清掉模型给自己立的规矩，并让它检查有没有把你随口一提的要求当成硬约束。起因是有用户抱怨它悄悄删掉了训练数据里的内容，经常让agent干活的人值得看看。",
       "tracks": [
         {
           "track": "ai",
-          "tier": "medium",
-          "reason": "用Claude生成动画场景的娱乐性演示，原文没有讲做法"
+          "tier": "high",
+          "reason": "Anthropic员工直接指出当前模型过度拘泥规则，并给出影响日常使用的实操建议"
         },
         {
           "track": "anchor",
           "tier": "medium",
-          "reason": "与三根主干没有实质连接"
+          "reason": "转引的短评，与母题无直接连接"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Eugene Yan",
+      "title": "2026 Year in Review",
+      "link": "https://eugeneyan.com/writing/2026-review",
+      "date": "2026-12-26",
+      "first_seen": "2026-12-26T18:18:34.807858+00:00",
+      "source_type": "blog",
+      "summary": "Eugene Yan的2026年终回顾，这一年他加入Anthropic，也有了第一个孩子。工作上主要在做模型评测和安全，还写了几篇评测方法的文章，同时坦言工作充实但强度很大。想找评测方向的好文章，或者看一个工程师怎么平衡工作和生活，可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "个人年终总结，涉及在Anthropic做模型安全与评测的经历，偏个人回顾"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "一手的年度反思，谈工作节奏与家庭的取舍，沾自我认识的边"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "提到自己做评测、读大量对话记录并写过评测方法文章，本篇只是回顾"
         }
       ],
       "tiers": {
         "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "date": "2026-12-25",
-      "first_seen": "2026-12-25T18:18:36.109844+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "自家小工具的插件开发流程演示，Claude Code只是顺带用到"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干没有实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "date": "2026-12-24",
-      "first_seen": "2026-12-25T18:18:36.109887+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者社区项目的数据库分享工具介绍，跟AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干没有实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
+        "anchor": "medium",
+        "eval": "medium"
       },
       "is_company": false,
       "paywalled": false,
@@ -114,7 +90,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Andrew Huberman",
@@ -167,8 +143,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -202,8 +177,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://i.ytimg.com/vi/UWYktifEeEc/hqdefault.jpg"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -232,8 +206,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -315,8 +288,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -451,8 +423,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg"
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -476,8 +447,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -554,8 +524,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -613,8 +582,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png"
+      "is_new": false
     },
     {
       "person": "OpenAI",
@@ -768,8 +736,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg"
+      "is_new": false
     },
     {
       "person": "Lex Fridman",
@@ -784,79 +751,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "Claude Code创造者谈编程agent的未来，偏访谈叙事，只有简介可判断"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "link": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "date": "2026-12-19",
-      "first_seen": "2026-12-19T18:19:00.794825+00:00",
-      "source_type": "blog",
-      "summary": "这期梳理了OpenAI、Google和Thinking Machines三家在几天内发布的实时语音视频模型。重点讲GPT-Live-1.2怎么一边看听说，一边把复杂任务交给后台模型去做，开发者还多了一个控制它多爱插话的设置。想跟上实时AI交互这条线，这篇是个好入口。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "讲三家实时对话模型一周内集中发布，说明各自能力和开发者新参数，是前沿趋势"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Grok Bot is scary good at marketing",
-      "link": "https://www.youtube.com/watch?v=d-M1mV0rUmc",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:18:58.680455+00:00",
-      "source_type": "youtube",
-      "summary": "James Dickerson演示怎么把Grok Bot接上一个营销和销售工具，让它像一整个增长团队那样干活。偏案例演示，想看agent怎么用在营销上可以看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "演示用Grok Bot做营销，偏案例和推广"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Better cash flowing asset: real estate or micro businesses?",
-      "link": "https://www.youtube.com/shorts/ZithiWI0IbM",
-      "date": "2026-12-18",
-      "first_seen": "2026-12-19T18:18:58.680676+00:00",
-      "source_type": "youtube",
-      "summary": "Alex Finn展示他的agent自己搭建、推广并改进一个AI用例目录站，上个月赚了1800美元，他自己只花了大约25分钟。偏演示性质，想看agent怎么做小生意可以点开。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "展示用AI agent自动经营目录站赚钱的案例，偏推广演示"
         }
       ],
       "tiers": {

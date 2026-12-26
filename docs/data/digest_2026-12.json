@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "date": "2026-12-26",
+      "first_seen": "2026-12-26T18:18:33.246322+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic的Sholto Douglas承认，5.6模型虽然最聪明，但对规则和限制过于紧张，很拖效率，这个问题还没修好。他建议定期清掉模型给自己立的规矩，并让它检查有没有把你随口一提的要求当成硬约束。起因是有用户抱怨它悄悄删掉了训练数据里的内容，经常让agent干活的人值得看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "Anthropic员工直接指出当前模型过度拘泥规则，并给出影响日常使用的实操建议"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "link": "https://latent.space/p/ainews-agent-oversight/",
@@ -15,7 +32,7 @@
           "reason": "集中讲清三家实验室监督agent时出的事故，是值得了解的前沿新趋势"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -32,7 +49,7 @@
           "reason": "面向普通使用者的agent实操指南，覆盖任务说明、记忆、skill、评估和安全"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -66,7 +83,7 @@
           "reason": "故意埋错来检验测试、对作者保密部分测试、证明开始后锁定命题，这些验证AI产出的方法可以直接借鉴"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Teo Crawford",
