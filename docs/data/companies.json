@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T18:19:57+00:00",
+ "updated_at": "2026-12-28T18:19:41+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -64,98 +64,6 @@
    "tags": [
     "AI",
     "Eval"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Getting the most out of Opus 5.6",
-   "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
-   "date": "2026-12-21",
-   "summary": "这是Opus 5.6的官方使用指南，核心是给它能自己检查结果的办法，它就能接下更大的任务。文中有现成的写法，比如怎么限制它反复跑测试、让没参与过的子agent来挑刺。今天就能照着改自己的CLAUDE.md。",
-   "image": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png",
-   "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "The next generation of game development",
-   "link": "https://openai.com/index/next-generation-game-development",
-   "date": "2026-12-21",
-   "summary": "OpenAI用做3D世界的模型GPT-Ada，两周做出了两个可玩的游戏原型，一个是还原电影岛屿的CRITTERZ，一个是从零做的Bite Size Town。比如一个要美术花一周的木鸭子碎裂模型，它大约四小时就做完了。想看AI怎么进入游戏制作流程可以点开，不过目前只对少数机构开放。",
-   "image": null,
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Updating Claude’s constitution",
-   "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "date": "2026-12-21",
-   "summary": "Anthropic发布了第二版Claude宪法，也就是一份写明他们希望Claude有什么品格、怎么做事的文件。改动主要是把原来的说法讲得更清楚，并补上Claude和其他AI agent一起干活时该怎么办。官方说日常表现不会有大变化，想知道Claude行为准则背后思路的人可以读。",
-   "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Sharing our current approach to aligning Claude",
-   "link": "https://www.anthropic.com/research/aligning-claude",
-   "date": "2026-12-21",
-   "summary": "Anthropic公开了两份技术报告，讲他们怎么训练模型变得安全、听话、诚实。第一份梳理了预训练、监督微调和强化学习三个阶段各自做了什么干预，也提到有些老方法已经被换掉。想看大模型公司内部怎么做对齐的人值得翻一翻，不过读起来有一定门槛。",
-   "image": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "date": "2026-12-21",
-   "summary": "OpenAI发布专做网络安全的模型GPT-6.2 Cyber，能自己找软件漏洞、写利用代码，再打好补丁。它还能直接分析编译后的程序和固件，目前只向部分客户开放。想了解AI在安全攻防上走到哪一步，可以点开看看。",
-   "image": null,
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Piloting a speed limit on AI self-improvement",
-   "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "date": "2026-12-21",
-   "summary": "Anthropic试行了一条给AI自我改进限速的规定，新模型训练完后14天内只能做安全工作，不能拿来研发更强的模型。这次试点里，违规使用很少，多半是无心之失。想知道让AI发展慢一点在实际操作中怎么做、难在哪，这篇讲得很具体。",
-   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "How AI is changing AI research",
-   "link": "https://www.anthropic.com/research/ai-changing-ai-research",
-   "date": "2026-12-21",
-   "summary": "Anthropic公开内部数据，讲AI怎样改变他们自己的研究工作，研究员越来越像agent的主管。目标清楚的活大多交给AI了，目标模糊、要做决定的事仍主要靠人。想判断哪类工作最先被接手，这是一份难得的一手材料。",
-   "image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg",
-   "priority": "high",
-   "tags": [
-    "AI"
    ]
   }
  ]
