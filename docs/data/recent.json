@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "link": "https://latent.space/p/ai-media-2026/",
+      "date": "2026-12-28",
+      "first_seen": "2026-12-28T18:18:44.881408+00:00",
+      "source_type": "blog",
+      "summary": "这篇盘点2026年AI生成内容怎么变成一门娱乐生意，从音乐、短剧到能实时互动探索的虚拟世界。最扎眼的例子是付费短剧应用里，第三季度观看最多的20部有18部是AI生成的。想快速了解视频和图像模型这一年进展到哪了，可以点开看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "生成式媒体与世界模型的年度盘点，信息扎实但偏行业宏观叙事，对日常用AI的直接帮助有限"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Greg Isenberg",
       "title": "Claude 3D Builds Will Create 1,000 Millionaires",
       "link": "https://www.youtube.com/watch?v=Y3W1Es5xiMo",
@@ -22,7 +46,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Google",
@@ -46,94 +70,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Publishing Git repos with a static site generator",
-      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "date": "2026-12-27",
-      "first_seen": "2026-12-27T18:18:41.025549+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "和AI无关的静态托管技巧"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "只是技术小技巧，和三根主干没有实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Endings and Beginnings",
-      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "date": "2026-12-27",
-      "first_seen": "2026-12-27T18:18:41.025744+00:00",
-      "source_type": "blog",
-      "summary": "Simon推荐了Armin Ronacher对agent编程现状的年终回顾。Armin认为开源社区正面临AI带来的剧烈冲击，而那些选择不参与的老同行，恰恰是最该加入讨论的人。如果你在想自己该怎么面对这场变化，值得点开原文。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "agent编程现状的年终回顾，偏宏观讨论，这里只是转荐和节选"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "沾AI作为认知方式和构建者如何自处，是二手节选"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "date": "2026-12-27",
-      "first_seen": "2026-12-27T18:18:41.025761+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison说，自从大量使用编程agent，他对技术债的容忍度低了很多。以前欠债是为了赶时间，现在让agent改结构、补测试和文档只是一句话的事，几分钟后检查结果就行。如果你也在纠结要不要顺手重构，这个观察值得参考。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "编程agent改变日常取舍的一线心得，但只是一条简短评论"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "是工作习惯观察，没有踩中母题"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -162,7 +99,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -302,8 +239,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -337,8 +273,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://i.ytimg.com/vi/UWYktifEeEc/hqdefault.jpg"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -367,8 +302,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -450,8 +384,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -586,8 +519,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg"
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -611,8 +543,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -685,245 +616,6 @@
       "tiers": {
         "ai": "high",
         "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg"
-    },
-    {
-      "person": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "link": "https://latent.space/p/yc-ai/",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-21T18:18:40.906962+00:00",
-      "source_type": "blog",
-      "summary": "这期播客请YC合伙人Jared Friedman讲YC自己怎么被AI重塑。比如YC内部代码量涨到了400多万行，大部分合伙人又开始亲手写代码了。想知道AI时代创业公司的节奏变成什么样，可以听听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "YC如何被AI改造的访谈，偏行业叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Getting the most out of Opus 5.6",
-      "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:57.911809+00:00",
-      "source_type": "blog",
-      "summary": "这是Opus 5.6的官方使用指南，核心是给它能自己检查结果的办法，它就能接下更大的任务。文中有现成的写法，比如怎么限制它反复跑测试、让没参与过的子agent来挑刺。今天就能照着改自己的CLAUDE.md。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "新模型的官方实操指南，直接影响日常怎么用Claude Code"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "讲怎么给模型设定检查方式和约束，沾护城河在harness的边"
-        },
-        {
-          "track": "eval",
-          "tier": "high",
-          "reason": "给出让agent自我验证、控制测试量、用新子agent评审的具体做法和提示词"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "medium",
-        "eval": "high"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png"
-    },
-    {
-      "person": "OpenAI",
-      "title": "The next generation of game development",
-      "link": "https://openai.com/index/next-generation-game-development",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-21T18:18:43.938968+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI用做3D世界的模型GPT-Ada，两周做出了两个可玩的游戏原型，一个是还原电影岛屿的CRITTERZ，一个是从零做的Bite Size Town。比如一个要美术花一周的木鸭子碎裂模型，它大约四小时就做完了。想看AI怎么进入游戏制作流程可以点开，不过目前只对少数机构开放。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "新模型GPT-Ada的演示案例，偏展示，仅限早期访问"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Updating Claude’s constitution",
-      "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-21T18:18:50.053850+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic发布了第二版Claude宪法，也就是一份写明他们希望Claude有什么品格、怎么做事的文件。改动主要是把原来的说法讲得更清楚，并补上Claude和其他AI agent一起干活时该怎么办。官方说日常表现不会有大变化，想知道Claude行为准则背后思路的人可以读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Claude宪法v2发布，偏政策叙事，对日常用法影响不大"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "涉及AI的品格与价值如何写成文字，沾根二边缘，但是官方二手叙述"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Sharing our current approach to aligning Claude",
-      "link": "https://www.anthropic.com/research/aligning-claude",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-21T18:18:50.055414+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic公开了两份技术报告，讲他们怎么训练模型变得安全、听话、诚实。第一份梳理了预训练、监督微调和强化学习三个阶段各自做了什么干预，也提到有些老方法已经被换掉。想看大模型公司内部怎么做对齐的人值得翻一翻，不过读起来有一定门槛。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "对齐训练方法的技术报告，需要一定背景"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "OpenAI",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:50.783920+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI发布专做网络安全的模型GPT-6.2 Cyber，能自己找软件漏洞、写利用代码，再打好补丁。它还能直接分析编译后的程序和固件，目前只向部分客户开放。想了解AI在安全攻防上走到哪一步，可以点开看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "前沿安全模型发布，但偏专业安全领域且以厂商成绩为主"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Piloting a speed limit on AI self-improvement",
-      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:57.795337+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic试行了一条给AI自我改进限速的规定，新模型训练完后14天内只能做安全工作，不能拿来研发更强的模型。这次试点里，违规使用很少，多半是无心之失。想知道让AI发展慢一点在实际操作中怎么做、难在哪，这篇讲得很具体。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "前沿实验室新模型延迟用于能力研究的政策实践，偏宏观治理"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "How AI is changing AI research",
-      "link": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:57.800302+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic公开内部数据，讲AI怎样改变他们自己的研究工作，研究员越来越像agent的主管。目标清楚的活大多交给AI了，目标模糊、要做决定的事仍主要靠人。想判断哪类工作最先被接手，这是一份难得的一手材料。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "一手内部数据说明AI agent如何改变研究工作，讲清趋势且门槛不高"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "涉及人和AI如何分工、目标模糊的事仍靠人，沾根二的边"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg"
-    },
-    {
-      "person": "Lex Fridman",
-      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
-      "link": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
-      "date": "2026-12-20",
-      "first_seen": "2026-12-21T18:18:37.539488+00:00",
-      "source_type": "podcast",
-      "summary": "Lex Fridman这一期请来Claude Code的创造者Boris Cherny，和负责Claude平台工程的Katelyn Lesse，聊Anthropic、AI agent和编程的未来。两位都是一线做产品的人，话题会落在写代码这件事接下来怎么变。想了解Claude Code是怎么被做出来的，可以挑着听。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Claude Code创造者谈编程agent的未来，偏访谈叙事，只有简介可判断"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
         "eval": "low"
       },
       "is_company": false,
