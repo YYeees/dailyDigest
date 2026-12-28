@@ -710,6 +710,15 @@
       "stars_total": 74458
     },
     {
+      "full_name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "difficulty": "advanced",
+      "recommend_reason": "Google研究框架，通过两层自动化迭代优化固定模型外围的harness(提示、工具、编排共八类组件)，在JobBench、LAB、WorkBuddy-Bench上最高提升11.5分。有论文、安装与运行命令，是理解harness engineering的好材料。",
+      "stars_total": 33777
+    },
+    {
       "full_name": "jackwener/OpenCLI",
       "url": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
@@ -717,15 +726,6 @@
       "difficulty": "intermediate",
       "recommend_reason": "把网站变成CLI命令、并让Claude Code/Cursor通过已登录Chrome操作网页的工具，内置100+站点适配器和插件生态，活跃维护。解决了agent访问需登录网站的实际痛点，对日常AI实操很有参考价值。",
       "stars_total": 33423
-    },
-    {
-      "full_name": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": "",
-      "language": "Python",
-      "difficulty": "advanced",
-      "recommend_reason": "Google研究框架，通过两层自动化迭代优化固定模型外围的harness(提示、工具、编排共八类组件)，在JobBench、LAB、WorkBuddy-Bench上最高提升11.5分。有论文、安装与运行命令，是理解harness engineering的好材料。",
-      "stars_total": 30964
     }
   ]
 }
