@@ -22,7 +22,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png"
     },
     {
       "person": "Greg Isenberg",
@@ -321,7 +322,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png"
     },
     {
       "person": "Hugo Bowne-Anderson",
@@ -350,7 +352,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://substackcdn.com/image/fetch/$s_!__Ap!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3a46bb7-3a0d-47e7-af7d-6deda25fc416_1200x750.jpeg"
     },
     {
       "person": "Greg Isenberg",
@@ -384,7 +387,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://i.ytimg.com/vi/UWYktifEeEc/hqdefault.jpg"
     },
     {
       "person": "Latent Space",
@@ -413,7 +417,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
     },
     {
       "person": "Latent Space",
@@ -495,7 +500,8 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
     },
     {
       "person": "Greg Isenberg",

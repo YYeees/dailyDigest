@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T18:19:41+00:00",
+ "updated_at": "2026-12-29T18:20:04+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -50,20 +50,6 @@
    "priority": "medium",
    "tags": [
     "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-   "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-   "date": "2026-12-22",
-   "summary": "一位物理学家讲他怎么用Claude写出暗物质实验的仿真代码，起初代码看着很好、测试全过，实际错得离谱。他靠另一个Claude专门挑错、故意埋bug检验测试、先锁定测试再写代码来补救。做测试的人能直接借鉴这几招。",
-   "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
-   "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
    ]
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T18:19:40+00:00",
+ "updated_at": "2026-12-29T18:20:03+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -466,6 +466,13 @@
    "bio": "吴恩达。Coursera 联合创始人，DeepLearning.AI 和 AI Fund 的创办人，曾带领 Google Brain、做过百度首席科学家。每周在 The Batch 写一封「Dear friends」，讲 AI 工程、产品和职业。",
    "tracks": [
     {
+     "title": "2026 in AI: Andrew Ng on Progress and Problems to Solve",
+     "link": "https://www.deeplearning.ai/the-batch/a-look-back-at-2026",
+     "date": "2026-12-28",
+     "kind": "blog",
+     "note": ""
+    },
+    {
      "title": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
      "link": "https://www.deeplearning.ai/the-batch/open-weights-are-under-threat",
      "date": "2026-12-18",
@@ -527,18 +534,11 @@
      "date": "2026-10-23",
      "kind": "blog",
      "note": "吴恩达给工程负责人讲了一套带团队变得更会用AI的框架。小团队可以直接找AI原生的人，大公司则要想办法让现有成员逐步转过来。主要给带团队的人看，个人使用者可以略读。"
-    },
-    {
-     "title": "Judgement Tasks Is Where Humans Have the Edge: Don’t Overgeneralize from Progress in Math and Code — The Hardest AI Problems Still Require More Work",
-     "link": "https://www.deeplearning.ai/the-batch/formal-verification-meets-unverifiable-judgement",
-     "date": "2026-10-16",
-     "kind": "blog",
-     "note": "吴恩达指出，大模型在写代码、解数学题这类答案能自动核对的任务上很强，但在需要判断的任务上差距比多数人以为的大。比如怎么回复一个客户的投诉，就没有标准答案可以检查。提醒大家别把数学和代码上的进展直接推到所有事情上。"
     }
    ],
-   "latest": "2026-12-18",
-   "latest_title": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
-   "latest_link": "https://www.deeplearning.ai/the-batch/open-weights-are-under-threat"
+   "latest": "2026-12-28",
+   "latest_title": "2026 in AI: Andrew Ng on Progress and Problems to Solve",
+   "latest_link": "https://www.deeplearning.ai/the-batch/a-look-back-at-2026"
   },
   {
    "person": "Benedict Evans",
