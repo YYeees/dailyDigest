@@ -2,6 +2,54 @@
   "items": [
     {
       "person": "Latent Space",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "link": "https://latent.space/p/ainews-declaude/",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-29T18:18:59.721920+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic承认在部分个人账户的Claude桌面端做过一项隐蔽的设备检查测试，引发开发者发起弃用Claude的风潮。文章交代了它收集了什么、哪些用户不受影响，以及官方已经关停并称在删除数据。你在用Claude的话，尤其是在工作电脑上登个人账号，值得看一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清Anthropic客户端设备检查事件的经过和开发者反应，直接关系日常用什么工具"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "AI Agents for Marketing FULL COURSE (2027)",
+      "link": "https://www.youtube.com/watch?v=ITJs0RaRNEc",
+      "date": "2026-12-28",
+      "first_seen": "2026-12-29T18:18:57.920242+00:00",
+      "source_type": "youtube",
+      "summary": "这期节目现场演示怎么用编程智能体给自己做营销工具，比如广告素材生成和客户线索整理。嘉宾也聊了模型和工具一直在变时，为什么要保持灵活。偏营销创业，想看智能体怎么落到具体业务上可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "用编程智能体做营销工具的现场演示，偏创业推广"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
       "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
       "link": "https://latent.space/p/ai-media-2026/",
       "date": "2026-12-28",
@@ -22,7 +70,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -71,6 +119,40 @@
       "is_company": false,
       "paywalled": false,
       "is_new": false
+    },
+    {
+      "person": "Hugo Bowne-Anderson",
+      "title": "The State of AI in 2026: What Mattered Most and What It Means for 2027",
+      "link": "https://hugobowne.substack.com/p/the-state-of-ai-in-2026-what-mattered",
+      "date": "2026-12-27",
+      "first_seen": "2026-12-29T18:19:00.815382+00:00",
+      "source_type": "blog",
+      "summary": "这是一档AI节目的年度回顾，挑了十一期热门内容，每期附几条实操心得。反复出现的主线是活交给智能体以后，你的工作变成判断做得好不好，比如把真正的考题藏起来，防止它只应付例子。想挑几期补课的话，拿它当目录很合适。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "年度热门节目回顾，实践要点多，但带较多课程推广"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及和模型共建、harness的取舍，属根二的二手汇总"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "多处谈到验收智能体产出和评测，但是回顾汇总，不是深入方法"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
     },
     {
       "person": "Latent Space",
@@ -239,8 +321,36 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png"
+      "is_new": false
+    },
+    {
+      "person": "Hugo Bowne-Anderson",
+      "title": "Attention Surfaces, Not Decision Inboxes: Agentic UX Beyond Chat",
+      "link": "https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes",
+      "date": "2026-12-24",
+      "first_seen": "2026-12-29T18:19:00.817805+00:00",
+      "source_type": "blog",
+      "summary": "这篇讲智能体干活越来越多以后，真正不够用的是人的注意力，聊天框已经撑不住。作者主张让智能体按你的习惯生成收件箱或看板，背后的资料和偏好存在自己手里，换工具也带得走。文末附了一段可以直接交给智能体的提示词，想搭自己的信息面板很值得看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清多个智能体并行时人的注意力成了瓶颈，并给出可直接上手的界面做法和提示词"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "涉及人机交互、思维工具和上下文归自己所有，沾根二和周边领域"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
     },
     {
       "person": "Greg Isenberg",
@@ -274,8 +384,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://i.ytimg.com/vi/UWYktifEeEc/hqdefault.jpg"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -304,8 +413,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -387,8 +495,7 @@
       },
       "is_company": true,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -461,173 +568,6 @@
       "is_company": true,
       "paywalled": false,
       "is_new": false
-    },
-    {
-      "person": "Google",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date": "2026-12-22",
-      "first_seen": "2026-12-22T18:18:59.905582+00:00",
-      "source_type": "blog",
-      "summary": "Google DeepMind给AI agent加了一个安全监督员，在动作执行前检查，防止网页或代码里藏的恶意指令把agent带偏。它大部分靠固定规则判断，只在需要时才调用AI。做agent质量保障的人可以参考这个分层思路。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "agent安全监督机制的官方介绍，偏产品发布"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "涉及agent可靠性保障和对抗测试结果，偏功能介绍"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-      "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-      "date": "2026-12-22",
-      "first_seen": "2026-12-22T18:18:57.797311+00:00",
-      "source_type": "blog",
-      "summary": "一位物理学家讲他怎么用Claude写出暗物质实验的仿真代码，起初代码看着很好、测试全过，实际错得离谱。他靠另一个Claude专门挑错、故意埋bug检验测试、先锁定测试再写代码来补救。做测试的人能直接借鉴这几招。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "物理学家用Claude开发仿真代码的一手长文，有一定专业门槛"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "一手经历，反思AI悄悄替人做决定，呼应认知不能外包"
-        },
-        {
-          "track": "eval",
-          "tier": "high",
-          "reason": "详细讲对抗式评审、故意埋bug检验测试、先锁定测试再写代码等可复用做法"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "high"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg"
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:44.714507+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison评述新发布的Claude Opus 5.6和Sonnet 5.6，价格不变但能力明显提升。他也讲了Anthropic禁止用新模型做预训练研究引发的反弹，以及自己让它做动画和视频的实测。想一篇看懂这次发布和争议，读它就够。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "新模型发布的一手评述，讲清价格能力、预训练限制争议和实际试用"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg"
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "how to use github with AI agents",
-      "link": "https://www.youtube.com/watch?v=JUw0z5xuh14",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:42.061104+00:00",
-      "source_type": "youtube",
-      "summary": "这期视频教不写代码的人怎么用GitHub配合AI agent，从看懂仓库页面讲到交给Claude检查质量和安全。主持人还推荐了几个常用仓库。如果身边有人想入门，可以拿它当材料。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "面向非工程师的GitHub加agent入门教程视频，含推广"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:47.333601+00:00",
-      "source_type": "blog",
-      "summary": "YC合伙人聊编程agent怎样改变创业公司和YC自己，他们今年写的代码远超过去近二十年的总和。里面还谈到下一个大市场是给agent用的软件，以及大家太执着于护城河。想感受一线创业圈现在的节奏，可以看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "创业与编程agent如何改变软件公司的访谈，偏行业叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Ethan Mollick",
-      "title": "Machines I Built in My Sleep",
-      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "date": "2026-12-21",
-      "first_seen": "2026-12-22T18:18:44.215698+00:00",
-      "source_type": "blog",
-      "summary": "Mollick用一周时间让新模型做游戏、拍电影、写论文，重点看AI自己做了多少决定。其中一项研究让AI尝试各行业能在电脑上完成的任务，约一半成果可直接使用，但评分的也是AI。它提醒你现在值得拿一件懂行的大事去试。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "用大量亲手实验展示新一代模型能力跃迁，通俗且扎实"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "一手体验，谈到专业能力如何养成和哪些决定该留给人，沾根二"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg"
     }
   ]
 }

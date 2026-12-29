@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "link": "https://latent.space/p/ainews-declaude/",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-29T18:18:59.721920+00:00",
+      "source_type": "blog",
+      "summary": "Anthropic承认在部分个人账户的Claude桌面端做过一项隐蔽的设备检查测试，引发开发者发起弃用Claude的风潮。文章交代了它收集了什么、哪些用户不受影响，以及官方已经关停并称在删除数据。你在用Claude的话，尤其是在工作电脑上登个人账号，值得看一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清Anthropic客户端设备检查事件的经过和开发者反应，直接关系日常用什么工具"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Simon Willison",
       "title": "Quoting Sholto Douglas, Anthropic",
       "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
@@ -15,7 +32,7 @@
           "reason": "Anthropic员工直接指出当前模型过度拘泥规则，并给出影响日常使用的实操建议"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -33,6 +50,23 @@
         }
       ],
       "is_new": false
+    },
+    {
+      "person": "Hugo Bowne-Anderson",
+      "title": "Attention Surfaces, Not Decision Inboxes: Agentic UX Beyond Chat",
+      "link": "https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes",
+      "date": "2026-12-24",
+      "first_seen": "2026-12-29T18:19:00.817805+00:00",
+      "source_type": "blog",
+      "summary": "这篇讲智能体干活越来越多以后，真正不够用的是人的注意力，聊天框已经撑不住。作者主张让智能体按你的习惯生成收件箱或看板，背后的资料和偏好存在自己手里，换工具也带得走。文末附了一段可以直接交给智能体的提示词，想搭自己的信息面板很值得看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清多个智能体并行时人的注意力成了瓶颈，并给出可直接上手的界面做法和提示词"
+        }
+      ],
+      "is_new": true
     },
     {
       "person": "Greg Isenberg",
@@ -101,6 +135,23 @@
         }
       ],
       "is_new": false
+    },
+    {
+      "person": "Hugo Bowne-Anderson",
+      "title": "The Industrial Benchmark Complex and Data Science for AI",
+      "link": "https://hugobowne.substack.com/p/the-industrial-benchmark-complex",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-29T18:19:00.819806+00:00",
+      "source_type": "blog",
+      "summary": "Hugo请来几位做评测的人，聊为什么换模型不能只看排行榜，维基百科就在按自己的任务出测试题。最值得看的是智能体明明做对了，却因为答案或评分逻辑有错被判失败。这是节目要点预告，适合你判断要不要去听完整对谈。",
+      "tracks": [
+        {
+          "track": "eval",
+          "tier": "high",
+          "reason": "多位一线评测实践者给出具体方法和坑，比如怎么发现评分器本身错了"
+        }
+      ],
+      "is_new": true
     },
     {
       "person": "Anthropic",
