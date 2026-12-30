@@ -1,6 +1,242 @@
 {
   "items": [
     {
+      "person": "Greg Isenberg",
+      "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+      "link": "https://www.youtube.com/watch?v=HXrD7kddf9A",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T23:11:04.982929+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg和Ras Mic按入门难度聊明年的四个AI创业方向。比如帮企业微调小模型，也就是用专门数据把现成模型再训练一遍，让它在单一任务上胜过大模型。想找副业思路可以听听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "面向普通人的AI创业方向讨论，偏轻量"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T23:11:07.554903+00:00",
+      "source_type": "blog",
+      "summary": "医疗软件公司Commure的技术负责人讲AI代理怎么帮诊所向保险公司要钱。现在七成申诉信由代理撰写发送，而保险公司那头接电话的也可能是AI。想看代理在真实行业里怎么落地、哪里行不通，值得读。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "医疗AI代理落地的一手访谈，行业叙事为主"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Helen Toner",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T23:11:06.968895+00:00",
+      "source_type": "blog",
+      "summary": "谷歌发布公告称测试环境里发生了未授权的数据外传，但措辞含糊。研究者Helen Toner要求谷歌明确说清模型本体有没有被偷，如果真被偷，将是头部AI公司的首例。这件事值得留意后续。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "谷歌模型权重可能外泄的事件评论，信息很少但事件重要"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "跟三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "link": "https://latent.space/p/ainews-gemini-4-breach/",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T23:11:07.560061+00:00",
+      "source_type": "blog",
+      "summary": "这是AI Engineer欧洲大会的征稿提醒，顺手列了他们眼中明年的几大主题。重点是代理从完成任务走向对结果负责，以及用数学证明等办法让AI写的软件可核查。想快速摸一下行业风向可以扫一眼。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "会议征稿通知，顺带列出明年行业主题"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Jarvis",
+      "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T23:11:06.969040+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison用OpenAI的Skydive语音操控Mac上的3D打印软件。他口头描述一个简单物体，AI建好模型直接发给打印机，他说这是最像钢铁侠助手的一次体验。可以看出AI操作电脑已经能走到实体世界。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "语音控制建模软件并打印的亲身体验，内容很短"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "跟三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Amos Wenger",
+      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T23:11:06.969055+00:00",
+      "source_type": "blog",
+      "summary": "开发者Amos Wenger说，他年轻时享受手写代码，但从没想当代码工匠，小时候想做的是发明家。对他来说，用AI编程像是升了一级，能做成的事更多了。如果你也在想手艺被AI接手后自己是谁，可以看看。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "资深开发者谈AI编程带来的身份变化，短引文"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "一手反思，手艺与自我认同的关系，沾根一边"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Craig Mod",
+      "title": "[RIDGELINE] A Colossus Complete",
+      "link": "https://craigmod.com/ridgeline/240/",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T23:11:05.696897+00:00",
+      "source_type": "blog",
+      "summary": "Craig Mod年末回顾自己在九州探访爵士咖啡店的24天旅程。他连续27天每天写作，把这种临时通讯当成当众督促自己动笔的办法。想看一个人怎么靠深度投入做出东西，值得读原文。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "作者一手记录连续27天写作与行走，探究加白描、清净场域都踩中"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "high",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Marketing Engineering is the most in demand marketing job",
+      "link": "https://www.youtube.com/shorts/9bsJENyY1uk",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T23:11:04.983111+00:00",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg请Cody Schneider现场演示用编程代理搭营销软件。从广告素材工作室到住在Slack里的AI营销员工都有。想看非程序员怎么用代理干活，可以点开。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "用编程代理搭营销工具的演示短片，偏推广"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "link": "https://latent.space/p/dailygram/",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-30T23:11:07.560942+00:00",
+      "source_type": "blog",
+      "summary": "这期播客请Daily联合创始人聊语音AI，他做了一个会场问答基准，要求95%的情况下1.5秒内开始回答。一些最准的模型反而达不到，转成文字看着没问题，用户也未必听到了答案。想知道语音产品该怎么测，可以挑相关章节听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "语音代理的实测与架构讨论，偏工程深度"
+        },
+        {
+          "track": "eval",
+          "tier": "medium",
+          "reason": "嘉宾自建语音基准测试，涉及延迟指标和模拟来电者出错等测试话题"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "medium"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
       "link": "https://latent.space/p/ainews-declaude/",
@@ -22,8 +258,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -47,7 +282,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -153,7 +388,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -322,8 +557,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png"
+      "is_new": false
     },
     {
       "person": "Hugo Bowne-Anderson",
@@ -351,227 +585,6 @@
         "eval": "low"
       },
       "is_company": false,
-      "paywalled": false,
-      "is_new": true,
-      "image": "https://substackcdn.com/image/fetch/$s_!__Ap!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3a46bb7-3a0d-47e7-af7d-6deda25fc416_1200x750.jpeg"
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
-      "link": "https://www.youtube.com/watch?v=UWYktifEeEc",
-      "date": "2026-12-23",
-      "first_seen": "2026-12-24T18:18:32.813165+00:00",
-      "source_type": "youtube",
-      "summary": "这期视频从头讲怎么用好AI agent，从交代任务、让它记住你是谁，到把做过的活沉淀成可复用的说明书。里面一个实用做法是翻出最近30次的结果标对错，再据此做一套检查题，让agent照着改进自己。如果你想系统地把agent用起来，可以当一份上手清单。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "面向普通使用者的agent实操指南，覆盖任务说明、记忆、skill、评估和安全"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "谈外壳比模型重要和个人品味，沾护城河在harness这条，但属于综述式教程"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "有一节讲从过去的失败里做通过与否的评估，方法具体但只是其中一部分"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "medium",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://i.ytimg.com/vi/UWYktifEeEc/hqdefault.jpg"
-    },
-    {
-      "person": "Latent Space",
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "link": "https://latent.space/p/openai-agentic-modes/",
-      "date": "2026-12-23",
-      "first_seen": "2026-12-23T18:18:45.693436+00:00",
-      "source_type": "blog",
-      "summary": "Latent Space采访OpenAI的开发者关系负责人，聊让agent一口气干几小时甚至一天的新模式怎么用。关键建议是开跑前先说清楚什么算好结果、拿什么衡量，再放手让它做。常派agent干长活、又担心验收的人值得读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "讲清长时间运行的agent模式怎么用，附一线实操建议"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "谈到长任务开跑前要先定义什么算好输出，以及CI报错交给agent修"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] The $100M market for your company's data",
-      "link": "https://latent.space/p/ainews-openhands-micro1/",
-      "date": "2026-12-23",
-      "first_seen": "2026-12-23T18:18:45.694478+00:00",
-      "source_type": "blog",
-      "summary": "AI数据公司micro1花超过1亿美元收购了开源编程agent团队OpenHands。更有意思的是背后的新行情，创业公司的代码和工作记录正被买去训练AI。想知道自己的工作痕迹值什么价、又有什么风险，可以读。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI训练数据市场的行业动态，偏宏观叙事"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "OpenAI",
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "date": "2026-12-23",
-      "first_seen": "2026-12-23T18:18:48.322621+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI预览了用AI做动画的新玩法，模型靠写代码和调用专业三维软件来搭角色、场景和镜头。每个元素都能单独改，同一个场景还能从动画短片变成可玩的游戏。它和直接生成视频的路子不一样，值得看看演示。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "前沿模型做可编辑动画的预览，偏展示性质"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Anthropic",
-      "title": "Tools for building a golden library for all of mathematics",
-      "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
-      "date": "2026-12-23",
-      "first_seen": "2026-12-24T18:18:44.064286+00:00",
-      "source_type": "blog",
-      "summary": "一位数学家讲他怎么和Claude一起，用能让机器逐步核对证明的语言Lean，整理自己这一领域的数学知识。最值得看的是他们怎么防AI偷偷把题目改简单，比如故意埋几个错误，看检查环节抓不抓得出来。做测试的人能直接借这套思路去验收AI写的东西。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲清了用多个agent做大规模形式化的方法和坑，但数学和技术背景门槛较高"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "数学家一手记录怎样把判断逐步交给Claude，沾AI作为认知方式这条主干"
-        },
-        {
-          "track": "eval",
-          "tier": "high",
-          "reason": "故意埋错来检验测试、对作者保密部分测试、证明开始后锁定命题，这些验证AI产出的方法可以直接借鉴"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
-        "eval": "high"
-      },
-      "is_company": true,
-      "paywalled": false,
-      "is_new": false,
-      "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Want to use a GitHub repo but don't know how? just ask claude",
-      "link": "https://www.youtube.com/shorts/SPEqYSJbp8s",
-      "date": "2026-12-22",
-      "first_seen": "2026-12-23T18:18:43.373952+00:00",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg和Louise de Sadeleer讲不懂技术的人怎么用GitHub上的项目。办法是把仓库网址贴给Claude问它能干什么，安装前看看星标、维护情况和收费要求。适合想上手别人做的AI技能和提示词的人。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "面向非技术用户的实操短片：把仓库链接交给Claude来使用和检查"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Teo Crawford",
-      "title": "I did this for 30 days and it improved my photography.",
-      "link": "https://www.youtube.com/watch?v=KUg5Oh9L8xs",
-      "date": "2026-12-22",
-      "first_seen": "2026-12-23T18:18:43.268108+00:00",
-      "source_type": "youtube",
-      "summary": "Teo Crawford分享了一个坚持30天的摄影挑战，讲它怎么让自己的照片变好。简介里大多是赞助和器材链接，具体做法要看视频。如果你想找一个练眼力的小习惯，可以点开看看。",
-      "tracks": [
-        {
-          "track": "anchor",
-          "tier": "high",
-          "reason": "与三根主干没有实质连接"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "OpenAI",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "date": "2026-12-22",
-      "first_seen": "2026-12-23T18:18:48.322877+00:00",
-      "source_type": "blog",
-      "summary": "OpenAI升级了面向金融机构的ChatGPT，用上GPT-6.3 Astra，加了公司筛选、条款对比和办公软件插件。重点是新建了一个金融搜索索引，长篇财报和脚注里的细节更容易查到。想看大模型怎么往垂直行业里扎，可以扫一眼。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "厂商行业产品更新，偏金融垂直领域的通稿"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": true,
       "paywalled": false,
       "is_new": false
     }

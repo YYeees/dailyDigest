@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Craig Mod",
+      "title": "[RIDGELINE] A Colossus Complete",
+      "link": "https://craigmod.com/ridgeline/240/",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-30T23:11:05.696897+00:00",
+      "source_type": "blog",
+      "summary": "Craig Mod年末回顾自己在九州探访爵士咖啡店的24天旅程。他连续27天每天写作，把这种临时通讯当成当众督促自己动笔的办法。想看一个人怎么靠深度投入做出东西，值得读原文。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "作者一手记录连续27天写作与行走，探究加白描、清净场域都踩中"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
       "link": "https://latent.space/p/ainews-declaude/",
@@ -15,7 +32,7 @@
           "reason": "讲清Anthropic客户端设备检查事件的经过和开发者反应，直接关系日常用什么工具"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -66,7 +83,7 @@
           "reason": "讲清多个智能体并行时人的注意力成了瓶颈，并给出可直接上手的界面做法和提示词"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -151,7 +168,7 @@
           "reason": "多位一线评测实践者给出具体方法和坑，比如怎么发现评分器本身错了"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Anthropic",
