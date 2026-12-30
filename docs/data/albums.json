@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:20:03+00:00",
+ "updated_at": "2026-12-30T23:12:21+00:00",
  "albums": [
   {
    "person": "Thorsten Ball",
@@ -45,6 +45,13 @@
    "home": "https://craigmod.com",
    "bio": "住在日本的作家、摄影师。常年徒步穿越日本的乡间小路，把一路遇到的人和店写进 Ridgeline 和 Roden 两份 newsletter，出过《Kissa by Kissa》《Things Become Other Things》。慢、长、专注，是他对抗速度的方式。",
    "tracks": [
+    {
+     "title": "[RIDGELINE] A Colossus Complete",
+     "link": "https://craigmod.com/ridgeline/240/",
+     "date": "2026-12-30",
+     "kind": "blog",
+     "note": "Craig Mod年末回顾自己在九州探访爵士咖啡店的24天旅程。他连续27天每天写作，把这种临时通讯当成当众督促自己动笔的办法。想看一个人怎么靠深度投入做出东西，值得读原文。"
+    },
     {
      "title": "[RODEN] A Jazz Walk Incoming",
      "link": "https://craigmod.com/roden/120/",
@@ -107,18 +114,11 @@
      "date": "2026-09-10",
      "kind": "blog",
      "note": "Craig Mod在伦敦到挪威的旅途中，反思AI生成文本（他称之为“Claude Voice”）正让写作变得清晰易读却“无源可循”；他主张作家应深挖自己生活中与主流话语不重叠的部分，靠数万小时的输入与输出磨出独有声音，并强调不必技术恐惧，而是要主动拥抱怪异与个体性来对抗文本同质化。挪威徒步在文中更像一种对抗数字饱和的“最人类”活动隐喻。"
-    },
-    {
-     "title": "[RIDGELINE] A Few London Strolls",
-     "link": "https://craigmod.com/ridgeline/233/",
-     "date": "2026-09-08",
-     "kind": "blog",
-     "note": "Craig Mod记录了在伦敦东北角十天的漫步生活：早上读写到眼花，下午反复走同一片街区，享受方向感尽失带来的迷离乐趣；文末因一颗尼古丁袋剧烈不适，意外冲淡了他此前对伦敦建筑审美的评判，成了一则关于“批判总在代价之前”的自嘲反思。"
     }
    ],
-   "latest": "2026-11-22",
-   "latest_title": "[RODEN] A Jazz Walk Incoming",
-   "latest_link": "https://craigmod.com/roden/120/"
+   "latest": "2026-12-30",
+   "latest_title": "[RIDGELINE] A Colossus Complete",
+   "latest_link": "https://craigmod.com/ridgeline/240/"
   },
   {
    "person": "Dan Koe",

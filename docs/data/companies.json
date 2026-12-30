@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:20:04+00:00",
+ "updated_at": "2026-12-30T23:12:21+00:00",
  "window_days": 7,
  "companies": [
   {
@@ -11,46 +11,5 @@
    "key": "openai"
   }
  ],
- "items": [
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "Animating worlds",
-   "link": "https://openai.com/index/animating-worlds",
-   "date": "2026-12-23",
-   "summary": "OpenAI预览了用AI做动画的新玩法，模型靠写代码和调用专业三维软件来搭角色、场景和镜头。每个元素都能单独改，同一个场景还能从动画短片变成可玩的游戏。它和直接生成视频的路子不一样，值得看看演示。",
-   "image": null,
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  },
-  {
-   "company": "Anthropic",
-   "key": "anthropic",
-   "title": "Tools for building a golden library for all of mathematics",
-   "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
-   "date": "2026-12-23",
-   "summary": "一位数学家讲他怎么和Claude一起，用能让机器逐步核对证明的语言Lean，整理自己这一领域的数学知识。最值得看的是他们怎么防AI偷偷把题目改简单，比如故意埋几个错误，看检查环节抓不抓得出来。做测试的人能直接借这套思路去验收AI写的东西。",
-   "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-   "priority": "high",
-   "tags": [
-    "AI",
-    "Eval"
-   ]
-  },
-  {
-   "company": "OpenAI",
-   "key": "openai",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "link": "https://openai.com/index/chatgpt-financial-services-updates",
-   "date": "2026-12-22",
-   "summary": "OpenAI升级了面向金融机构的ChatGPT，用上GPT-6.3 Astra，加了公司筛选、条款对比和办公软件插件。重点是新建了一个金融搜索索引，长篇财报和脚注里的细节更容易查到。想看大模型怎么往垂直行业里扎，可以扫一眼。",
-   "image": null,
-   "priority": "medium",
-   "tags": [
-    "AI"
-   ]
-  }
- ]
+ "items": []
 }
