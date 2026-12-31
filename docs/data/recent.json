@@ -195,7 +195,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://craigmod.com/ridgeline/images/240/240.jpg"
     },
     {
       "person": "Greg Isenberg",
@@ -272,7 +273,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png"
     },
     {
       "person": "Greg Isenberg",
