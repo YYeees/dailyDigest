@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "person": "Dan Koe",
+      "title": "How to build a personal brand as an introvert",
+      "link": "https://letters.thedankoe.com/p/how-to-build-a-personal-brand-as",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31T18:18:54.045176+00:00",
+      "source_type": "blog",
+      "summary": "Dan Koe讲内向的人怎么做个人品牌，核心是先想清楚自己反复在讲什么，围绕少数几个观点换着角度写。文章给了新手每天可照做的步骤：攒点子、拆解别人的好帖子、多打几版草稿再发。想开始公开写东西可以参考，但里面夹着他自家产品的推广。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "沾写作与表达的边，但偏流量和变现技巧"
+        }
+      ],
+      "is_new": true
+    },
+    {
+      "person": "Craig Mod",
+      "title": "[RODEN] Goodbye 2026, Building Audiences in 2027",
+      "link": "https://craigmod.com/roden/121/",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31T18:18:54.428053+00:00",
+      "source_type": "blog",
+      "summary": "Craig Mod的年终信，重头是回答读者的问题：最初的读者是怎么来的，换作今天会怎么起步。他的答案是做费工夫的作品，主动联系欣赏的人，把生活成本压低然后坚持下去，邮件和当面结交比社交媒体管用。想靠一手作品慢慢积累影响力的话很值得读，信里还附带几条对明年AI的大胆预测。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "一手回顾自己怎么靠认真做作品、主动结识人积累读者，踩中“一手换得成”和“进一个领域的门是人”"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Craig Mod",
       "title": "[RIDGELINE] A Colossus Complete",
       "link": "https://craigmod.com/ridgeline/240/",
@@ -15,7 +49,7 @@
           "reason": "作者一手记录连续27天写作与行走，探究加白描、清净场域都踩中"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
