@@ -1,6 +1,242 @@
 {
   "items": [
     {
+      "person": "Teo Crawford",
+      "title": "It's ordinary to love the beautiful, but is beautiful to love the ordinary.",
+      "link": "https://www.youtube.com/watch?v=jJiFsoXqfIc",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01T18:18:32.936832+00:00",
+      "source_type": "youtube",
+      "summary": "Teo Crawford把自己2026年最喜欢的镜头剪成了一支年终合集。标题在问，爱美的东西很平常，爱平常的东西是不是也很美。想安静看一会儿画面，感受普通日子的质感，可以点开。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "用影像回看一年，沾热爱平凡与自然质朴的边"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "link": "https://latent.space/p/ainews-grok-5/",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01T18:18:35.659660+00:00",
+      "source_type": "blog",
+      "summary": "AINews详细梳理了Grok 5发布后的各项榜单成绩，它在不少任务上追回到了前沿水平。文章还提到Anthropic限制新模型协助训练类研究引发争议，让不设限成了竞品卖点。和Simon Willison那篇讲的是同一件事，想看成绩细节再点。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与Grok 5发布重复，择一看即可，侧重榜单成绩"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01T18:18:34.899581+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison转引了Ben Collins的一个新年决心：被什么作品打动了，就认真告诉作者。很多人以为创作者天天被夸，其实不然，一句真诚的话可能让对方继续做下去。新年第一天读很合适，也是个马上能做的小动作。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与AI无关"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "沾人与创作者真实连接、靠共振的边，属转引的短引语"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T18:18:34.899801+00:00",
+      "source_type": "blog",
+      "summary": null,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "浏览器里运行Linux内核的开源项目，主题是沙箱技术，与AI关系弱"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "清单外的技术小品"
+        }
+      ],
+      "tiers": {
+        "ai": "low",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T18:18:34.899856+00:00",
+      "source_type": "blog",
+      "summary": "2026年最后一天，两家实验室赶着发了新模型，一个是Grok 5，一个是新公司River的开放权重模型。第三方评测把Grok 5排到第一梯队附近，但还略落后于最好的OpenAI和Anthropic模型。想快速知道年底模型格局有什么变化，这篇短而清楚。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "两个前沿模型新发布，讲清参数与定位，并附亲手测试"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "与三根主干无实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Lex Fridman",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "link": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T18:18:32.735942+00:00",
+      "source_type": "podcast",
+      "summary": "Lex Fridman请来密码学家Bruce Schneier，聊AI会不会攻破加密、怎样改变黑客攻防和大规模监控。节目后段还谈到密码习惯、社会系统被钻空子，以及人到底特别在哪。想从安全老手那里理解AI带来的风险，值得按章节挑着听。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "资深密码学家谈AI对安全与隐私的冲击，偏宏观访谈"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "沾AI如何改变认知与人的独特性的边，二手访谈"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "link": "https://latent.space/p/2026-recap/",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T18:18:35.661348+00:00",
+      "source_type": "blog",
+      "summary": "Latent Space主播swyx做年终回顾，反过来接受Gergely Orosz采访，聊自己怎么创造运气、把AI工程师这个叫法做起来。后半段盘点了这一年最受欢迎的节目和文章。想看一个人怎么靠公开分享打开局面，可以挑前半段。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI播客年终回顾与个人成长故事，偏社区叙事"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Sell local AI to businesses",
+      "link": "https://www.youtube.com/shorts/LMwuGYBamsE",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T18:18:33.157817+00:00",
+      "source_type": "youtube",
+      "summary": "这期从创业角度聊怎么把本地运行的AI卖给企业，比如给不能用大公司模型的律所单独训练一个。对方的数据不用出门，还能按月收维护费。想知道AI落地能怎么赚钱，可以看个大概。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创业向短视频，谈给企业部署本地AI，与同期数据生意一条重复度高，偏轻量"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Start a data brokering businesses",
+      "link": "https://www.youtube.com/shorts/RvuCK8t9o7Y",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T18:18:33.158061+00:00",
+      "source_type": "youtube",
+      "summary": "两位主持人按入行门槛盘点2027年的几个创业方向，包括帮企业微调小模型、出售行业专有数据和做手机应用。里面提到一个小模型针对单一任务反复调几轮，可以做到比大模型更合适。想找AI创业思路的话值得翻一下，但偏泛泛而谈。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创业向短视频，谈小模型微调和卖专有数据的机会，偏轻量推广"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Greg Isenberg",
       "title": "Build apps for normal people",
       "link": "https://www.youtube.com/shorts/FmCkfcsKK74",
@@ -22,7 +258,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Dan Koe",
@@ -46,7 +282,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -70,7 +306,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Craig Mod",
@@ -99,7 +335,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -195,8 +431,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://craigmod.com/ridgeline/images/240/240.jpg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -273,8 +508,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -487,35 +721,6 @@
       "tiers": {
         "ai": "medium",
         "anchor": "medium",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Latent Space",
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "link": "https://latent.space/p/greptile/",
-      "date": "2026-12-24",
-      "first_seen": "2026-12-25T18:18:36.864886+00:00",
-      "source_type": "blog",
-      "summary": "这期播客请做AI代码审查工具的Greptile负责人，聊哪些代码改动敢让机器自己放行，答案很大程度看改动碰没碰到收费部分。里面有个值得注意的点：人能无视吹毛求疵的意见，AI却可能照着把好好的代码改掉，所以评价审查工具要换一套看法。做测试的人可以听听他们怎么衡量抓错和漏掉的问题。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "讲AI代码审查工具怎么做、怎么衡量好坏，偏工程背景，正文只是播客节目简介"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "涉及怎么评价审查机器人抓错的准确度和漏报，但正文只有节目提要，细节在音频里"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "low",
         "eval": "medium"
       },
       "is_company": false,

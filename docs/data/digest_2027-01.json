@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "person": "Teo Crawford",
+      "title": "It's ordinary to love the beautiful, but is beautiful to love the ordinary.",
+      "link": "https://www.youtube.com/watch?v=jJiFsoXqfIc",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01T18:18:32.936832+00:00",
+      "source_type": "youtube",
+      "summary": "Teo Crawford把自己2026年最喜欢的镜头剪成了一支年终合集。标题在问，爱美的东西很平常，爱平常的东西是不是也很美。想安静看一会儿画面，感受普通日子的质感，可以点开。",
+      "tracks": [
+        {
+          "track": "anchor",
+          "tier": "high",
+          "reason": "用影像回看一年，沾热爱平凡与自然质朴的边"
+        }
+      ],
+      "is_new": true
+    }
+  ],
+  "letters": [],
+  "github_track": []
+}

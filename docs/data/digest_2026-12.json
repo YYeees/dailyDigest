@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01T18:18:34.899856+00:00",
+      "source_type": "blog",
+      "summary": "2026年最后一天，两家实验室赶着发了新模型，一个是Grok 5，一个是新公司River的开放权重模型。第三方评测把Grok 5排到第一梯队附近，但还略落后于最好的OpenAI和Anthropic模型。想快速知道年底模型格局有什么变化，这篇短而清楚。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "两个前沿模型新发布，讲清参数与定位，并附亲手测试"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Dan Koe",
       "title": "How to build a personal brand as an introvert",
       "link": "https://letters.thedankoe.com/p/how-to-build-a-personal-brand-as",
@@ -15,7 +32,7 @@
           "reason": "沾写作与表达的边，但偏流量和变现技巧"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Craig Mod",
@@ -32,7 +49,7 @@
           "reason": "一手回顾自己怎么靠认真做作品、主动结识人积累读者，踩中“一手换得成”和“进一个领域的门是人”"
         }
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Craig Mod",
