@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "No more trivial problems",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "date": "2027-01-02",
+      "first_seen": "2027-01-02T18:18:37.336165+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison的一则短记，借程序员的老玩笑说事：以前把会做的问题叫小问题，不会做的才算难题。现在最新一代模型让几乎所有问题都成了小问题，这个玩笑也就不好笑了。几十秒能读完，想深究可以看他同期的年度回顾。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "关于模型能力跃迁的短评，观点轻巧，背景在同一作者的年度回顾里，信息量有限"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "程序员圈的一句感想，与三根主干没有实质连接"
+        }
+      ],
+      "tiers": {
+        "ai": "medium",
+        "anchor": "low",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
+      "person": "Simon Willison",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-02T18:18:37.336453+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison的年度回顾，主线是2026年AI学会了为一个目标反复调用工具，编程这行因此几乎变了样。里面最值得看的是他怎么划分几代模型的能力，以及没人细看的代码到底怎么验证。想花一篇文章补齐这一年的大事和来龙去脉，读它很合适。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "年度大盘点，系统梳理编程agent、模型能力跃迁、费用和安全事件，讲清是什么和为什么重要"
+        },
+        {
+          "track": "anchor",
+          "tier": "medium",
+          "reason": "有作者对编程手艺被冲击的一手感受，沾AI作为认知方式的边，但主体是行业回顾"
+        }
+      ],
+      "tiers": {
+        "ai": "high",
+        "anchor": "medium",
+        "eval": "low"
+      },
+      "is_company": false,
+      "paywalled": false,
+      "is_new": true
+    },
+    {
       "person": "Teo Crawford",
       "title": "It's ordinary to love the beautiful, but is beautiful to love the ordinary.",
       "link": "https://www.youtube.com/watch?v=jJiFsoXqfIc",
@@ -22,7 +80,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -46,65 +104,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Quoting Ben Collins",
-      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-      "date": "2027-01-01",
-      "first_seen": "2027-01-01T18:18:34.899581+00:00",
-      "source_type": "blog",
-      "summary": "Simon Willison转引了Ben Collins的一个新年决心：被什么作品打动了，就认真告诉作者。很多人以为创作者天天被夸，其实不然，一句真诚的话可能让对方继续做下去。新年第一天读很合适，也是个马上能做的小动作。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "与AI无关"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "沾人与创作者真实连接、靠共振的边，属转引的短引语"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "medium",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
-    },
-    {
-      "person": "Simon Willison",
-      "title": "unkernel",
-      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "date": "2026-12-31",
-      "first_seen": "2027-01-01T18:18:34.899801+00:00",
-      "source_type": "blog",
-      "summary": null,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "浏览器里运行Linux内核的开源项目，主题是沙箱技术，与AI关系弱"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "清单外的技术小品"
-        }
-      ],
-      "tiers": {
-        "ai": "low",
-        "anchor": "low",
-        "eval": "low"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Simon Willison",
@@ -119,11 +119,6 @@
           "track": "ai",
           "tier": "high",
           "reason": "两个前沿模型新发布，讲清参数与定位，并附亲手测试"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "与三根主干无实质连接"
         }
       ],
       "tiers": {
@@ -133,8 +128,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true,
-      "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
+      "is_new": false
     },
     {
       "person": "Lex Fridman",
@@ -163,7 +157,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Latent Space",
@@ -187,7 +181,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -211,7 +205,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -235,7 +229,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -432,8 +426,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://craigmod.com/ridgeline/images/240/240.jpg"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -510,8 +503,7 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false,
-      "image": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png"
+      "is_new": false
     },
     {
       "person": "Greg Isenberg",
@@ -666,64 +658,6 @@
       "tiers": {
         "ai": "medium",
         "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "date": "2026-12-26",
-      "first_seen": "2026-12-26T18:18:33.246322+00:00",
-      "source_type": "blog",
-      "summary": "Anthropic的Sholto Douglas承认，5.6模型虽然最聪明，但对规则和限制过于紧张，很拖效率，这个问题还没修好。他建议定期清掉模型给自己立的规矩，并让它检查有没有把你随口一提的要求当成硬约束。起因是有用户抱怨它悄悄删掉了训练数据里的内容，经常让agent干活的人值得看看。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Anthropic员工直接指出当前模型过度拘泥规则，并给出影响日常使用的实操建议"
-        }
-      ],
-      "tiers": {
-        "ai": "high",
-        "anchor": "low",
-        "eval": "medium"
-      },
-      "is_company": false,
-      "paywalled": false,
-      "is_new": false
-    },
-    {
-      "person": "Eugene Yan",
-      "title": "2026 Year in Review",
-      "link": "https://eugeneyan.com/writing/2026-review",
-      "date": "2026-12-26",
-      "first_seen": "2026-12-26T18:18:34.807858+00:00",
-      "source_type": "blog",
-      "summary": "Eugene Yan的2026年终回顾，这一年他加入Anthropic，也有了第一个孩子。工作上主要在做模型评测和安全，还写了几篇评测方法的文章，同时坦言工作充实但强度很大。想找评测方向的好文章，或者看一个工程师怎么平衡工作和生活，可以点开。",
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "个人年终总结，涉及在Anthropic做模型安全与评测的经历，偏个人回顾"
-        },
-        {
-          "track": "anchor",
-          "tier": "medium",
-          "reason": "一手的年度反思，谈工作节奏与家庭的取舍，沾自我认识的边"
-        },
-        {
-          "track": "eval",
-          "tier": "medium",
-          "reason": "提到自己做评测、读大量对话记录并写过评测方法文章，本篇只是回顾"
-        }
-      ],
-      "tiers": {
-        "ai": "medium",
-        "anchor": "medium",
         "eval": "medium"
       },
       "is_company": false,

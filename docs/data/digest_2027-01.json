@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-02T18:18:37.336453+00:00",
+      "source_type": "blog",
+      "summary": "Simon Willison的年度回顾，主线是2026年AI学会了为一个目标反复调用工具，编程这行因此几乎变了样。里面最值得看的是他怎么划分几代模型的能力，以及没人细看的代码到底怎么验证。想花一篇文章补齐这一年的大事和来龙去脉，读它很合适。",
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "年度大盘点，系统梳理编程agent、模型能力跃迁、费用和安全事件，讲清是什么和为什么重要"
+        }
+      ],
+      "is_new": true
+    },
+    {
       "person": "Teo Crawford",
       "title": "It's ordinary to love the beautiful, but is beautiful to love the ordinary.",
       "link": "https://www.youtube.com/watch?v=jJiFsoXqfIc",
@@ -15,7 +32,7 @@
           "reason": "用影像回看一年，沾热爱平凡与自然质朴的边"
         }
       ],
-      "is_new": true
+      "is_new": false
     }
   ],
   "letters": [],
