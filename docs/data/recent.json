@@ -56,7 +56,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": true
+      "is_new": true,
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp"
     },
     {
       "person": "Teo Crawford",
@@ -128,7 +129,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
     },
     {
       "person": "Lex Fridman",
@@ -426,7 +428,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://craigmod.com/ridgeline/images/240/240.jpg"
     },
     {
       "person": "Greg Isenberg",
@@ -503,7 +506,8 @@
       },
       "is_company": false,
       "paywalled": false,
-      "is_new": false
+      "is_new": false,
+      "image": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png"
     },
     {
       "person": "Greg Isenberg",
